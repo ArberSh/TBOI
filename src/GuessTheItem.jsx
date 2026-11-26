@@ -474,14 +474,20 @@ useEffect(() => {
       setShowConfetti(true);
       if (isToday) {
         saveStreak(streak, playedToday, true);
-        const session = JSON.parse(localStorage.getItem('tboiSession') || '{}');
-        if (session.date === todayKey && session.rowId) {
-          await supabase.from('daily_guesses').update({ result: 'win', attempts: attemptsMade }).eq('id', session.rowId);
-        } else {
-          await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'win', attempts: attemptsMade });
+        // A Supabase/network hiccup here must never block the local win
+        // state or the cleanup below — it's just best-effort stat tracking.
+        try {
+          const session = JSON.parse(localStorage.getItem('tboiSession') || '{}');
+          if (session.date === todayKey && session.rowId) {
+            await supabase.from('daily_guesses').update({ result: 'win', attempts: attemptsMade }).eq('id', session.rowId);
+          } else {
+            await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'win', attempts: attemptsMade });
+          }
+          await new Promise(r => setTimeout(r, 300));
+          await fetchStats();
+        } catch {
+          // best-effort only
         }
-        await new Promise(r => setTimeout(r, 300));
-        await fetchStats();
         if (typeof window.gtag === 'function') {
           window.gtag('event', 'game_completed', { result: 'win', attempts: attemptsMade });
         }
@@ -498,14 +504,18 @@ useEffect(() => {
         if (nextIndex === PIXEL_STEPS.length - 1) {
           if (isToday) {
             saveStreak(streak, playedToday, false);
-            const session = JSON.parse(localStorage.getItem('tboiSession') || '{}');
-            if (session.date === todayKey && session.rowId) {
-              await supabase.from('daily_guesses').update({ result: 'loss', attempts: PIXEL_STEPS.length }).eq('id', session.rowId);
-            } else {
-              await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'loss', attempts: PIXEL_STEPS.length });
+            try {
+              const session = JSON.parse(localStorage.getItem('tboiSession') || '{}');
+              if (session.date === todayKey && session.rowId) {
+                await supabase.from('daily_guesses').update({ result: 'loss', attempts: PIXEL_STEPS.length }).eq('id', session.rowId);
+              } else {
+                await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'loss', attempts: PIXEL_STEPS.length });
+              }
+              await new Promise(r => setTimeout(r, 300));
+              await fetchStats();
+            } catch {
+              // best-effort only
             }
-            await new Promise(r => setTimeout(r, 300));
-            await fetchStats();
             if (typeof window.gtag === 'function') {
               window.gtag('event', 'game_completed', { result: 'loss', attempts: PIXEL_STEPS.length });
             }
@@ -513,7 +523,6 @@ useEffect(() => {
         }
       }
     }
-    
 
     setUserGuess("");
     setHighlightedIndex(-1);
@@ -534,14 +543,23 @@ useEffect(() => {
       e.preventDefault();
       setHighlightedIndex(prev => (prev <= 0 ? suggestions.length - 1 : prev - 1));
     } else if (e.key === 'Enter') {
+      const typed = userGuess.trim().toLowerCase();
       setUserGuess("");
       if (highlightedIndex >= 0) {
         handleCheckGuess(suggestions[highlightedIndex].name);
         setHighlightedIndex(-1);
-      } else if (suggestions.length > 0) {
-        handleCheckGuess(suggestions[0].name);
       } else {
-        handleCheckGuess();
+        // Some item names are exact prefixes of others (e.g. "D1" vs
+        // "D10"/"D100"), so suggestions[0] isn't always what was typed —
+        // prefer an exact match over the dropdown's first entry.
+        const exactMatch = suggestions.find(item => item.name.toLowerCase() === typed);
+        if (exactMatch) {
+          handleCheckGuess(exactMatch.name);
+        } else if (suggestions.length > 0) {
+          handleCheckGuess(suggestions[0].name);
+        } else {
+          handleCheckGuess();
+        }
       }
     } else if (e.key === 'Escape') {
       setHighlightedIndex(-1);

@@ -277,8 +277,19 @@ export default function BossFinder() {
     else if (e.key === 'ArrowUp') { e.preventDefault(); setHlIndex(i => Math.max(i - 1, -1)); }
     else if (e.key === 'Enter') {
       e.preventDefault();
-      if (hlIndex >= 0 && suggestions[hlIndex]) submitGuess(suggestions[hlIndex].name);
-      else if (suggestions.length > 0) submitGuess(suggestions[0].name);
+      if (hlIndex >= 0 && suggestions[hlIndex]) {
+        submitGuess(suggestions[hlIndex].name);
+      } else {
+        // Some boss names are exact prefixes of others (e.g. "Loki" vs
+        // "Lokii"), so suggestions[0] isn't always what was typed —
+        // prefer an exact match over the dropdown's first entry.
+        const typed = input.trim().toLowerCase();
+        const exactMatch = suggestions.find(b =>
+          [b.name, ...(b.alt_names ?? [])].some(n => n.toLowerCase() === typed)
+        );
+        if (exactMatch) submitGuess(input.trim());
+        else if (suggestions.length > 0) submitGuess(suggestions[0].name);
+      }
     } else if (e.key === 'Escape') { setInput(''); setHlIndex(-1); }
   };
 
