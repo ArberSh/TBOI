@@ -340,6 +340,11 @@ export default function BossFinder() {
       <div className="bf-card-wrapper">
         <div className="bf-card">
           <h1 className="bf-title">Boss Finder</h1>
+          <p className="bf-intro">
+            Today's boss is described one combat clue at a time — never by
+            name or sprite. Figure out who it is from how it actually fights,
+            before your guesses run out.
+          </p>
 
           {/* Date nav */}
           <div className="bf-date-nav">

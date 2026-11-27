@@ -652,6 +652,11 @@ useEffect(() => {
       <div className="card">
         <h1 className="title">Guess the Item</h1>
         <p className="subtitle">Daily TBOI Challenge</p>
+        <p className="intro-text">
+          One Binding of Isaac collectible is hidden behind a pixelated reveal
+          every day. Each wrong guess sharpens the image a little more — name
+          it before the picture fully clears.
+        </p>
 
         <div className="date-nav">
           <button

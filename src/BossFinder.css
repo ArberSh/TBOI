@@ -129,6 +129,16 @@ a:has(.bf-logo) {
   text-shadow: 0 0 18px rgba(240,184,64,0.4);
 }
 
+.bf-intro {
+  font-family: 'Upheaval', Arial, sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.55);
+  text-align: center;
+  margin: -0.5rem 0 0;
+  max-width: 400px;
+}
+
 /* ── Date nav ── */
 .bf-date-nav {
   display: flex;
