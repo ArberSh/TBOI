@@ -810,7 +810,7 @@ useEffect(() => {
 
       </div>
 
-      {suggestions.length > 0 && (
+      {!hasGuessedCorrectly && !gameOver && suggestions.length > 0 && (
         <ul className="suggestions-list" ref={suggestionsRef}>
           {suggestions.map((item, i) => (
             <li
