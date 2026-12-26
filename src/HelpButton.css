@@ -1,0 +1,59 @@
+.game-title {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.btn.help-btn {
+  padding: 0.25rem 0.75rem 0.35rem;
+}
+
+.help {
+  width: min(620px, calc(100vw - 1.5rem));
+  max-height: min(720px, calc(100dvh - 1.5rem));
+  margin: auto;
+  border: 8px solid var(--wall);
+  background: var(--floor-dark);
+  color: var(--bone);
+  overflow: hidden;
+}
+
+.help::backdrop {
+  background: rgba(12, 8, 7, 0.85);
+}
+
+.help-body {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+}
+
+.help-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1rem 0.75rem 1.5rem;
+}
+
+.help-title {
+  font-family: var(--pixel);
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.help-text {
+  padding-bottom: 1.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+html:has(.help[open]) {
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .help-head {
+    padding-left: 0.75rem;
+  }
+}

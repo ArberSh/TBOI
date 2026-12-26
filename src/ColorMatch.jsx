@@ -4,6 +4,7 @@ import { loadColorPuzzle, rgbToHex, hslToRgb, scoreSingleGuess } from './colorEx
 import HslPicker from './HslPicker';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import GameGuide from './GameGuide';
+import HelpButton from './HelpButton';
 import CmIntroModal from './CmIntroModal';
 import './ColorMatch.css';
 
@@ -288,7 +289,10 @@ export default function ColorMatch() {
 
       <Room>
         <div className="game-head">
-          <h1 className="title">Color Match</h1>
+          <div className="game-title">
+            <h1 className="title">Color Match</h1>
+            <HelpButton game="cm" title="Color Match" />
+          </div>
           <DateNav
             dateKey={selectedDateKey}
             isToday={isToday}

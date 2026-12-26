@@ -4,6 +4,7 @@ import { HINT_ICONS } from './BossHintIcons';
 import ALL_BOSSES from './bosses.json';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import GameGuide from './GameGuide';
+import HelpButton from './HelpButton';
 import BfIntroModal from './BfIntroModal';
 import './BossFinder.css';
 
@@ -316,7 +317,10 @@ export default function BossFinder() {
 
       <Room>
         <div className="game-head">
-          <h1 className="title">Boss Finder</h1>
+          <div className="game-title">
+            <h1 className="title">Boss Finder</h1>
+            <HelpButton game="bf" title="Boss Finder" />
+          </div>
           <DateNav
             dateKey={selectedDateKey}
             isToday={isToday}

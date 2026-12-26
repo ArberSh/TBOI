@@ -4,6 +4,7 @@ import ITEMS_DATABASE from "./itemsData.json";
 import { supabase } from './supabase';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import GameGuide from './GameGuide';
+import HelpButton from './HelpButton';
 import GtiIntroModal from './GtiIntroModal';
 
 const PIXEL_STEPS = [4, 8, 12, 16, 24, 32, 64];
@@ -570,7 +571,10 @@ useEffect(() => {
 
       <Room>
         <div className="game-head">
-          <h1 className="title">Guess the Item</h1>
+          <div className="game-title">
+            <h1 className="title">Guess the Item</h1>
+            <HelpButton game="gti" title="Guess the Item" />
+          </div>
           <DateNav
             dateKey={selectedDateKey}
             isToday={isToday}
