@@ -4,6 +4,9 @@ import { HINT_ICONS } from './BossHintIcons';
 import ALL_BOSSES from './bosses.json';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import HelpButton from './HelpButton';
+import { createDailyPicker } from './dailyOrder';
+import { selectDailyHints } from './bossClues';
+import { GuideRoom } from './GameGuide';
 import BfIntroModal from './BfIntroModal';
 import './BossFinder.css';
 
@@ -29,6 +32,7 @@ function createParticles(W, H) {
 
 const BOSS_POOL = ALL_BOSSES.filter(b => !b.needs_review);
 const MAX_GUESSES = 6;
+const getBossForDay = createDailyPicker(BOSS_POOL, 'boss-finder', day => BOSS_POOL[day % BOSS_POOL.length]);
 
 function getTodayKey() {
   const now = new Date();
@@ -46,48 +50,6 @@ function shiftDate(dateKey, delta) {
   const next = new Date(Date.UTC(y, m - 1, d + delta));
   const pad = n => String(n).padStart(2, '0');
   return `${next.getUTCFullYear()}-${pad(next.getUTCMonth() + 1)}-${pad(next.getUTCDate())}`;
-}
-
-function hashStr(str) {
-  let h = 5381;
-  for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0;
-  return h >>> 0;
-}
-
-function mulberry32(seed) {
-  let s = seed;
-  return () => {
-    s |= 0; s = s + 0x6D2B79F5 | 0;
-    let t = Math.imul(s ^ (s >>> 15), 1 | s);
-    t = t + Math.imul(t ^ (t >>> 7), 61 | t) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-// Returns exactly 6 hints: 5 from pool (type-capped at 2, order-preserved) + flavor last.
-function selectDailyHints(hints, dateKey) {
-  const pool   = hints.slice(0, -1);
-  const flavor = hints[hints.length - 1];
-  if (pool.length <= 5) return hints;
-
-  const rng   = mulberry32(hashStr(dateKey + '|hints'));
-  const order = pool.map((_, i) => i);
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
-
-  const typeCounts = {};
-  const picks = [];
-  for (const idx of order) {
-    if (picks.length >= 5) break;
-    const h = pool[idx];
-    const n = typeCounts[h.type] ?? 0;
-    if (n < 2) { picks.push({ h, idx }); typeCounts[h.type] = n + 1; }
-  }
-
-  picks.sort((a, b) => a.idx - b.idx);
-  return [...picks.map(p => p.h), flavor];
 }
 
 function getTimeUntilMidnightUTC() {
@@ -125,11 +87,11 @@ export default function BossFinder() {
   const todayKey = getTodayKey();
   const [selectedDateKey, setSelectedDateKey] = useState(todayKey);
 
-  const boss = BOSS_POOL[getDayIndex(selectedDateKey) % BOSS_POOL.length];
+  const boss = getBossForDay(getDayIndex(selectedDateKey));
   const isToday = selectedDateKey === todayKey;
 
   const selectedHints = useMemo(
-    () => selectDailyHints(boss.hints, selectedDateKey),
+    () => selectDailyHints(boss, selectedDateKey, getDayIndex(selectedDateKey)),
     [boss, selectedDateKey]
   );
   const earliestKey = useMemo(() => shiftDate(todayKey, -15), [todayKey]);
@@ -419,6 +381,8 @@ export default function BossFinder() {
           </div>
         </div>
       </Room>
+
+      <GuideRoom game="bf" />
 
       <SiteFooter />
     </div>

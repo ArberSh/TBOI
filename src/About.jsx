@@ -5,7 +5,7 @@ export default function About() {
   return (
     <div className="page">
       <SiteHeader />
-      <Room>
+      <Room quiet>
         <article className="prose">
         <h1 className="title">About Isaac Arcade</h1>
         <p>Three free daily puzzles for Binding of Isaac fans</p>
@@ -48,7 +48,7 @@ export default function About() {
           <h2>Color Match</h2>
           <p>
             Each day one color is missing from an item. Set its hue,
-            vividness and lightness with three bars (the gray area repaints
+            vividness and lightness with three bars (the outlined area repaints
             live as you drag) and lock in your guess to reveal the real one.
             Scoring is computed straight from the sprite's own pixels, so
             there's a real, objective answer behind every percentage, not a

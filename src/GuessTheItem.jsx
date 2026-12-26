@@ -4,6 +4,8 @@ import ITEMS_DATABASE from "./itemsData.json";
 import { supabase } from './supabase';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import HelpButton from './HelpButton';
+import { createDailyPicker } from './dailyOrder';
+import { GuideRoom } from './GameGuide';
 import GtiIntroModal from './GtiIntroModal';
 
 const PIXEL_STEPS = [4, 8, 12, 16, 24, 32, 64];
@@ -55,7 +57,7 @@ function getDayIndex(dateKey) {
   return Math.floor((target - startDate) / (1000 * 60 * 60 * 24));
 }
 
-function getItemForDay(dayIndex) {
+function getOldItemForDay(dayIndex) {
   const todayIdx = dayIndex % ITEMS_DATABASE.length;
   const yesterdayIdx = (dayIndex - 1 + ITEMS_DATABASE.length) % ITEMS_DATABASE.length;
   if (ITEMS_DATABASE[todayIdx].name === ITEMS_DATABASE[yesterdayIdx].name) {
@@ -63,6 +65,8 @@ function getItemForDay(dayIndex) {
   }
   return ITEMS_DATABASE[todayIdx];
 }
+
+const getItemForDay = createDailyPicker(ITEMS_DATABASE, 'guess-the-item', getOldItemForDay);
 
 function loadGameState(dateKey) {
   const perDateKey = `tboiGameState_${dateKey}`;
@@ -419,12 +423,8 @@ useEffect(() => {
         // A Supabase/network hiccup here must never block the local win
         // state or the cleanup below — it's just best-effort stat tracking.
         try {
-          const session = JSON.parse(localStorage.getItem('tboiSession') || '{}');
-          if (session.date === todayKey && session.rowId) {
-            await supabase.from('daily_guesses').update({ result: 'win', attempts: attemptsMade }).eq('id', session.rowId);
-          } else {
-            await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'win', attempts: attemptsMade });
-          }
+          // A new row, because the database ignores updates to the 'started' one.
+          await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'win', attempts: attemptsMade });
           await new Promise(r => setTimeout(r, 300));
           await fetchStats();
         } catch {
@@ -447,12 +447,7 @@ useEffect(() => {
           if (isToday) {
             saveStreak(streak, playedToday, false);
             try {
-              const session = JSON.parse(localStorage.getItem('tboiSession') || '{}');
-              if (session.date === todayKey && session.rowId) {
-                await supabase.from('daily_guesses').update({ result: 'loss', attempts: PIXEL_STEPS.length }).eq('id', session.rowId);
-              } else {
-                await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'loss', attempts: PIXEL_STEPS.length });
-              }
+              await supabase.from('daily_guesses').insert({ item_name: dailyItem.name, date: todayKey, result: 'loss', attempts: PIXEL_STEPS.length });
               await new Promise(r => setTimeout(r, 300));
               await fetchStats();
             } catch {
@@ -668,7 +663,7 @@ useEffect(() => {
                   <button className="btn btn--quiet" onClick={() => setHintRevealed(true)}>Show hint</button>
                 )}
 
-                <label className="gti-hard">
+                <label className="check">
                   <input type="checkbox" checked={hardMode} onChange={() => setHardMode(v => !v)} />
                   Hard mode: hide the colors
                 </label>
@@ -683,6 +678,8 @@ useEffect(() => {
           </div>
         </div>
       </Room>
+
+      <GuideRoom game="gti" />
 
       <SiteFooter />
     </div>

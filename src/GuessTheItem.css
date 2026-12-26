@@ -51,16 +51,3 @@
 .gti-facts dd::first-letter {
   text-transform: uppercase;
 }
-
-.gti-hard {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  cursor: pointer;
-}
-
-.gti-hard input {
-  width: 1.2rem;
-  height: 1.2rem;
-  accent-color: var(--blood);
-}

@@ -72,7 +72,53 @@
   text-align: center;
 }
 
+/* Below the games: one example and a short introduction */
+.home-try {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.home-try p {
+  max-width: 46ch;
+  margin-top: 0.4rem;
+}
+
+.home-example {
+  display: flex;
+  flex: none;
+  gap: 1rem;
+}
+
+.home-example img {
+  width: 128px;
+  height: 128px;
+  background: var(--floor);
+  image-rendering: pixelated;
+}
+
+.home-about {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 2rem;
+  margin-top: 1.75rem;
+}
+
+.room--quiet a {
+  color: var(--tear);
+}
+
 @media (max-width: 720px) {
+  .home-try {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .home-about {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .home-logo {
     width: 8rem;
   }

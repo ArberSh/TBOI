@@ -41,22 +41,25 @@
   margin-top: 0.5rem;
 }
 
+.guide-bosses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
 .guide-boss {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 1.25rem;
-  margin-top: 2rem;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 1rem;
   scroll-margin-top: 1rem;
 }
 
-.guide-boss > div {
-  grid-column: 2;
-  max-width: 68ch;
-}
-
-.guide-boss img {
-  width: 112px;
-  height: 112px;
+.guide-portrait img {
+  display: block;
+  width: 96px;
+  height: 96px;
   object-fit: contain;
   image-rendering: pixelated;
 }
@@ -72,19 +75,36 @@
   color: var(--bone-dim);
 }
 
+.guide-boss .fold {
+  border: 0;
+}
+
+.guide-boss .fold > summary {
+  justify-content: flex-start;
+  gap: 0.6rem;
+  padding: 0.35rem 0;
+  color: var(--tear);
+}
+
 .guide-boss ul {
-  margin: 0.5rem 0;
-  padding-left: 1.25rem;
+  padding-left: 1.1rem;
+}
+
+.guide-boss li + li {
+  margin-top: 0.35rem;
 }
 
 @media (max-width: 720px) {
-  .guide-boss {
-    grid-template-columns: 64px minmax(0, 1fr);
-    gap: 0.75rem;
+  .guide-bosses {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .guide-boss img {
-    width: 64px;
-    height: 64px;
+  .guide-boss {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+
+  .guide-portrait img {
+    width: 72px;
+    height: 72px;
   }
 }

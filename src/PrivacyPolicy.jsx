@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
   return (
     <div className="page">
       <SiteHeader />
-      <Room>
+      <Room quiet>
         <article className="prose">
         <h1 className="title">Privacy Policy</h1>
         <p>Last updated: December 2026</p>
@@ -33,8 +33,8 @@ export default function PrivacyPolicy() {
 
         <section>
           <h2>Guess the Item results</h2>
-          <p>When you play today's Guess the Item puzzle, the site saves one record in our database, hosted by Supabase. It holds the item name, the date, whether the game was started, won or lost, and the number of attempts. We use it to show what share of players solved the puzzle.</p>
-          <p>We do not add your name, email or an advertising ID to that record. Your browser keeps the record's number so the same game is not counted twice. As with any website, our hosting and database providers receive your IP address when your browser connects to them.</p>
+          <p>When you play today's Guess the Item puzzle, the site saves one record when you start and one when you finish, in our database hosted by Supabase. They hold the item name, the date, whether the game was started, won or lost, and the number of attempts. We use it to show what share of players solved the puzzle.</p>
+          <p>We do not add your name, email or an advertising ID to these records. Your browser remembers that you started, so the same game is not counted twice. As with any website, our hosting and database providers receive your IP address when your browser connects to them.</p>
           <p>Boss Finder, Color Match and puzzles from the archive do not send results to this database.</p>
         </section>
 

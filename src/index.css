@@ -98,6 +98,7 @@ button {
   justify-self: end;
   width: 58px;
   height: 64px;
+  overflow: clip;
 }
 
 .streak img {
@@ -106,6 +107,13 @@ button {
   object-fit: contain;
   object-position: bottom;
   image-rendering: pixelated;
+}
+
+/* This image has empty space around the flame, so enlarge it to match the
+   burnt-out one. */
+.streak .streak-lit {
+  transform: translateY(8%) scale(1.48);
+  transform-origin: bottom;
 }
 
 .streak-num {
@@ -472,4 +480,73 @@ button {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ── Reading rooms: a bare floor, so text has nothing behind it ── */
+.room--quiet .room-floor {
+  background: var(--floor-dark);
+}
+
+.subtitle {
+  font-family: var(--pixel);
+  font-size: 1.5rem;
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+/* A line that opens to show more */
+.fold {
+  max-width: 68ch;
+  border-bottom: 4px solid rgba(0, 0, 0, 0.25);
+}
+
+.fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold > summary::after {
+  content: '+';
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.fold[open] > summary::after {
+  content: '−';
+}
+
+.fold > summary:hover {
+  color: #fff;
+}
+
+.fold-body {
+  padding-bottom: 1rem;
+}
+
+.fold-body > * + * {
+  margin-top: 0.6rem;
+}
+
+/* A checkbox with its label */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.check input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--blood);
 }

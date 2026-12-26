@@ -1,7 +1,12 @@
 import { Link } from 'react-router-dom';
 import { GAMES, readDailyState } from './dailyState';
 import { Pedestal, Room, SiteFooter } from './Room';
+import DonationBar from './DonationBar';
+import pastPuzzles from './pastPuzzles.json';
 import './Home.css';
+
+// Sorted hardest first.
+const EXAMPLE = pastPuzzles[0];
 
 export default function Home() {
   const state = readDailyState();
@@ -43,6 +48,35 @@ export default function Home() {
           {done === 3 ? 'All three done. Come back after midnight UTC.' : `${done} of 3 done today`}
         </p>
       )}
+
+      <DonationBar />
+
+      <Room as="section" quiet>
+        <div className="home-try">
+          <div className="home-example">
+            <img src={EXAMPLE.firstLook} alt="A few blue and black squares" />
+            <img src={EXAMPLE.image} alt={EXAMPLE.name} />
+          </div>
+          <div>
+            <h2 className="subtitle">Would you have known?</h2>
+            <p>
+              Only {EXAMPLE.firstTry} of {EXAMPLE.players} players named {EXAMPLE.name} from the
+              picture on the left. <Link to="/past-puzzles">Try {pastPuzzles.length - 1} more</Link>.
+            </p>
+          </div>
+        </div>
+        <div className="home-about">
+          <p>
+            Isaac Arcade is a free fan site for <em>The Binding of Isaac</em>. Everyone gets the
+            same three puzzles each day, and you don&apos;t need an account.
+          </p>
+          <p>
+            Know the sprites? Start with Guess the Item. Know the fights? Try Boss Finder, or
+            study the <Link to="/boss-guide">boss guide</Link> first. Color Match only needs a good
+            eye.
+          </p>
+        </div>
+      </Room>
 
       <SiteFooter />
     </div>

@@ -22,23 +22,57 @@ const groups = CHAPTERS.map((chapter, i) => ({
     .sort((a, b) => a.name.localeCompare(b.name)),
 }));
 
+// Summaries too long to cut at a dash or semicolon.
+const SHORT = {
+  the_heretic: 'A demon that five Exorcists summon at the start of the fight',
+  the_visage: 'A mask and a heart joined by a chain',
+  clutch: 'A spirit from the Ashpit that takes over Clickety Clacks',
+  colostomia: 'A poop boss that fills the room with explosive gas',
+  the_matriarch: 'A Womb boss that turns into a Chub near the end',
+  turdlet: 'A five-part worm that launches itself tail first',
+  mega_fatty: 'A large creature from the Caves that pulls you in, then vomits',
+  fistula: 'A giant blob from the Caves that keeps breaking apart',
+  blighted_ovum: 'A two-bodied Cellar boss, half of it a ghost',
+};
+
+// Summaries read "what it is — what stands out". The first part is the short
+// line under the name, and the rest opens with the attacks.
+function split(boss) {
+  const summary = boss.hints[boss.intro].text;
+  if (SHORT[boss.id]) return [SHORT[boss.id], summary];
+  const at = summary.search(/ — |; /);
+  if (at < 0) return [summary, null];
+  const more = summary.slice(at).replace(/^( — |; )/, '');
+  return [summary.slice(0, at), more[0].toUpperCase() + more.slice(1)];
+}
+
 function Boss({ boss }) {
+  const [short, more] = split(boss);
   const facts = boss.hints.filter((_, i) => i !== boss.intro).slice(0, FACTS_PER_BOSS);
   return (
     <article className="guide-boss" id={boss.id}>
-      {boss.image && !boss.image_missing && (
-        <img src={boss.image} alt="" loading="lazy" decoding="async" />
-      )}
+      <div className="guide-portrait">
+        {boss.image && !boss.image_missing && (
+          <img src={boss.image} alt="" loading="lazy" decoding="async" />
+        )}
+      </div>
       <div>
         <h3>{boss.name}</h3>
-        <p className="guide-where">
-          {boss.location.join(', ')}. First appeared in {VERSIONS[boss.dlc]}.
-        </p>
-        <p>{boss.hints[boss.intro].text}</p>
-        <ul>
-          {facts.map((fact) => <li key={fact.text}>{fact.text}</li>)}
-        </ul>
-        <a href={boss.wiki} target="_blank" rel="noopener noreferrer">{boss.name} on the wiki</a>
+        <p className="guide-where">{boss.location.length > 8 ? 'Any floor up to Sheol' : boss.location.join(', ')}</p>
+        <p>{short}.</p>
+        <details className="fold">
+          <summary>How it fights</summary>
+          <div className="fold-body">
+            <ul>
+              {more && <li>{more}</li>}
+              {facts.map((fact) => <li key={fact.text}>{fact.text}</li>)}
+            </ul>
+            <p>
+              First appeared in {VERSIONS[boss.dlc]}.{' '}
+              <a href={boss.wiki} target="_blank" rel="noopener noreferrer">{boss.name} on the wiki</a>
+            </p>
+          </div>
+        </details>
       </div>
     </article>
   );
@@ -48,7 +82,7 @@ export default function BossGuide() {
   return (
     <div className="page">
       <SiteHeader />
-      <Room>
+      <Room quiet>
         <div className="guide">
           <h1 className="title">Boss guide</h1>
           <p className="lead">
@@ -65,25 +99,34 @@ export default function BossGuide() {
             {groups.map((g) => <a key={g.id} href={`#${g.id}`}>{g.title}</a>)}
           </nav>
 
-          <section className="prose">
-            <h2>How to read a boss fight</h2>
-            <p>
-              Most bosses repeat a small set of attacks. Learn how a boss moves first, because
-              movement decides where you can stand. Then learn which attack leaves it still for a
-              moment, because that is your time to shoot.
-            </p>
-            <p>
-              Floors listed here follow the Repentance version of the game. In older versions some
-              bosses appear on other floors. Bosses can also return later as part of a double fight,
-              in the Boss Rush, or in The Void, and those extra places are not listed.
-            </p>
-          </section>
+          <details className="fold">
+            <summary>How to read a boss fight</summary>
+            <div className="fold-body">
+              <p>
+                Most bosses repeat a small set of attacks. Learn how a boss moves first, because
+                movement decides where you can stand. Then learn which attack leaves it still for a
+                moment, because that is your time to shoot.
+              </p>
+            </div>
+          </details>
+          <details className="fold">
+            <summary>Which floors are listed?</summary>
+            <div className="fold-body">
+              <p>
+                The ones in the Repentance version of the game. Older versions place some bosses
+                elsewhere. Bosses can also return in a double fight, in the Boss Rush or in The Void,
+                and those extra places are not listed.
+              </p>
+            </div>
+          </details>
 
           {groups.map((g) => (
             <section key={g.id} id={g.id} className="guide-chapter">
               <h2>{g.title}</h2>
               <p>{g.text}</p>
-              {g.bosses.map((b) => <Boss key={b.id} boss={b} />)}
+              <div className="guide-bosses">
+                {g.bosses.map((b) => <Boss key={b.id} boss={b} />)}
+              </div>
             </section>
           ))}
         </div>

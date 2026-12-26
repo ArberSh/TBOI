@@ -1,9 +1,10 @@
 import { useState, useEffect, useRef, useMemo } from 'react';
 import ITEMS_DATABASE from './itemsData.json';
-import { loadColorPuzzle, rgbToHex, hslToRgb, scoreSingleGuess } from './colorExtraction';
+import { explainGuess, hexToRgb, hslToRgb, loadColorPuzzle, rgbToHex, scoreSingleGuess } from './colorExtraction';
 import HslPicker from './HslPicker';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import HelpButton from './HelpButton';
+import { GuideRoom } from './GameGuide';
 import CmIntroModal from './CmIntroModal';
 import './ColorMatch.css';
 
@@ -114,6 +115,7 @@ export default function ColorMatch() {
 
   // Until a slider moves, the hidden spot stays gray and can't be submitted.
   const [touched, setTouched] = useState(false);
+  const [showOutline, setShowOutline] = useState(true);
   const [hue, setHue] = useState(DEFAULT_HUE);
   const [saturation, setSaturation] = useState(DEFAULT_SATURATION);
   const [lightness, setLightness] = useState(DEFAULT_LIGHTNESS);
@@ -130,6 +132,7 @@ export default function ColorMatch() {
   });
 
   const canvasRef = useRef(null);
+  const outlineRef = useRef(null);
   const confettiRef = useRef(null);
   const endRef = useRef(null);
   const rafRef = useRef(null);
@@ -149,6 +152,7 @@ export default function ColorMatch() {
     const saved = loadState(dateKey);
     setGuess(saved?.guess ?? null);
     setTouched(false);
+    setShowOutline(true);
     setSubmitted(saved?.submitted ?? false);
     setFinalScore(saved?.finalScore ?? null);
     setHue(DEFAULT_HUE);
@@ -238,6 +242,36 @@ export default function ColorMatch() {
     canvas.getContext('2d').putImageData(frame, -crop.x, -crop.y);
   }, [puzzle, submitted, touched, hue, saturation, lightness]);
 
+  // A bright outline around the hidden spot, on its own canvas so it can blink.
+  useEffect(() => {
+    const canvas = outlineRef.current;
+    if (!canvas || !puzzle || submitted) return;
+    const { pixels, crop } = puzzle;
+    const grid = puzzle.imageData.width;
+    const hidden = new Set(pixels);
+    const cell = 12;
+    canvas.width = canvas.height = crop.size * cell;
+    const ctx = canvas.getContext('2d');
+    const trace = (color, line) => {
+      ctx.fillStyle = color;
+      for (const p of pixels) {
+        const col = p % grid, row = Math.floor(p / grid);
+        const x = (col - crop.x) * cell, y = (row - crop.y) * cell;
+        if (row === 0 || !hidden.has(p - grid)) ctx.fillRect(x - line, y - line, cell + 2 * line, line);
+        if (row === grid - 1 || !hidden.has(p + grid)) ctx.fillRect(x - line, y + cell, cell + 2 * line, line);
+        if (col === 0 || !hidden.has(p - 1)) ctx.fillRect(x - line, y - line, line, cell + 2 * line);
+        if (col === grid - 1 || !hidden.has(p + 1)) ctx.fillRect(x + cell, y - line, line, cell + 2 * line);
+      }
+    };
+    // The dark edge keeps the yellow visible on yellow and white sprites.
+    trace('#1a1210', 9);
+    trace('#ffe600', 6);
+    // Corners reach into the hidden spot, so clear it again.
+    for (const p of pixels) {
+      ctx.clearRect((p % grid - crop.x) * cell, (Math.floor(p / grid) - crop.y) * cell, cell, cell);
+    }
+  }, [puzzle, submitted]);
+
   const guessRgb = hslToRgb(hue, saturation, lightness);
   const guessHex = rgbToHex(guessRgb);
 
@@ -301,8 +335,8 @@ export default function ColorMatch() {
           />
         </div>
         <p className="lead">
-          One color is missing from this item. Move the three bars to repaint
-          the gray area from memory. You get one guess, and {WIN_THRESHOLD}% or
+          One color is missing from this item. Move the three bars to repaint the
+          outlined area from memory. You get one guess, and {WIN_THRESHOLD}% or
           better wins.
         </p>
 
@@ -316,6 +350,14 @@ export default function ColorMatch() {
                 role="img"
                 aria-label={submitted ? item.name : `${item.name} with one color hidden`}
               />
+              {!submitted && (
+                <canvas
+                  ref={outlineRef}
+                  className={`cm-outline${touched ? '' : ' cm-outline--blink'}`}
+                  hidden={!showOutline}
+                  aria-hidden="true"
+                />
+              )}
             </Pedestal>
 
             <div className="panel">
@@ -331,6 +373,10 @@ export default function ColorMatch() {
                     onSaturationChange={pick(setSaturation)}
                     onLightnessChange={pick(setLightness)}
                   />
+                  <label className="check">
+                    <input type="checkbox" checked={showOutline} onChange={() => setShowOutline(v => !v)} />
+                    Show outline
+                  </label>
                   <button className="btn" onClick={handleConfirm} disabled={!touched}>
                     {touched ? 'Lock in color' : 'Move a bar first'}
                   </button>
@@ -347,6 +393,7 @@ export default function ColorMatch() {
                       <span><i className="cm-compare-swatch" style={{ background: rgbToHex(puzzle.color) }} />Real color</span>
                     </div>
                   )}
+                  {puzzle && guess && <p>{explainGuess(puzzle.color, hexToRgb(guess))}</p>}
                   {isToday && <p>Next item in <strong>{countdown}</strong></p>}
                   <div className="btn-row">
                     <button ref={endRef} className="btn" onClick={handleShare}>
@@ -362,6 +409,8 @@ export default function ColorMatch() {
           </div>
         )}
       </Room>
+
+      <GuideRoom game="cm" />
 
       <SiteFooter />
     </div>

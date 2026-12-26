@@ -1,0 +1,44 @@
+.donate {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Ten dollar items, one for each dollar of the goal */
+.donate-bar {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 0.25rem;
+  padding: 0.5rem;
+  background: var(--pit);
+}
+
+.donate-bar img {
+  width: 100%;
+  max-width: 64px;
+  margin: 0 auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.donate-empty {
+  filter: grayscale(1) brightness(0.55);
+}
+
+.donate-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.room--quiet .donate .btn {
+  color: #fff;
+}
+
+@media (max-width: 720px) {
+  .donate-bar {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}

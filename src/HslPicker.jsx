@@ -26,7 +26,7 @@ function useBarDrag(toValue, onChange) {
   return [ref, handleDown];
 }
 
-function Bar({ label, value, max, inverted, className, style, onChange }) {
+function Bar({ label, top, bottom, value, max, inverted, className, style, onChange }) {
   const [ref, handleDown] = useBarDrag(
     (ratio) => (inverted ? 1 - ratio : ratio) * max, onChange
   );
@@ -44,6 +44,8 @@ function Bar({ label, value, max, inverted, className, style, onChange }) {
 
   return (
     <div className="hsl-col">
+      <span className="hsl-label">{label}</span>
+      <span className="hsl-end">{top}</span>
       <div
         ref={ref}
         className={`hsl-bar ${className}`}
@@ -60,7 +62,7 @@ function Bar({ label, value, max, inverted, className, style, onChange }) {
       >
         <div className="hsl-thumb" style={{ top: `${(inverted ? 1 - ratio : ratio) * 100}%` }} />
       </div>
-      <span className="hsl-label">{label}</span>
+      <span className="hsl-end">{bottom}</span>
     </div>
   );
 }
@@ -74,13 +76,13 @@ export default function HslPicker({
 }) {
   return (
     <div className="hsl-picker">
-      <Bar label="Hue" className="hsl-hue-bar" value={hue} max={360} onChange={onHueChange} />
+      <Bar label="Hue" top="Red" bottom="Red" className="hsl-hue-bar" value={hue} max={360} onChange={onHueChange} />
       <Bar
-        label="Vivid" className="hsl-sat-bar" value={saturation} max={1} inverted
+        label="Vivid" top="Colorful" bottom="Gray" className="hsl-sat-bar" value={saturation} max={1} inverted
         style={{ background: `linear-gradient(to bottom, hsl(${hue},100%,50%), hsl(${hue},0%,50%))` }}
         onChange={onSaturationChange}
       />
-      <Bar label="Light" className="hsl-light-bar" value={lightness} max={1} inverted onChange={onLightnessChange} />
+      <Bar label="Light" top="White" bottom="Black" className="hsl-light-bar" value={lightness} max={1} inverted onChange={onLightnessChange} />
     </div>
   );
 }

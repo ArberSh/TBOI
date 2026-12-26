@@ -168,11 +168,62 @@ function colorDistance(a, b) {
   return Math.sqrt((a.r - b.r) ** 2 + (a.g - b.g) ** 2 + (a.b - b.b) ** 2);
 }
 
-// Distance past which a guess counts as a total miss. Tuned to be generous
-// to "same ballpark" guesses rather than matching human perception exactly.
-const SCORE_DISTANCE_CAP = 170;
+// OKLab spaces colors by how different they look, unlike RGB.
+function toOklab({ r, g, b }) {
+  const [lr, lg, lb] = [r, g, b].map(v => {
+    const c = v / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  const l = Math.cbrt(0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb);
+  const m = Math.cbrt(0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb);
+  const s = Math.cbrt(0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb);
+  return {
+    L: 0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+    a: 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+    b: 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s,
+  };
+}
+
+// Splits the gap between two colors into brightness, colorfulness and hue.
+// The three add up like the sides of a box: distance² = light² + vivid² + hue².
+function compareColors(actual, guess) {
+  const a = toOklab(actual), g = toOklab(guess);
+  const vividActual = Math.hypot(a.a, a.b), vividGuess = Math.hypot(g.a, g.b);
+  const light = g.L - a.L;
+  const vivid = vividGuess - vividActual;
+  const hue = Math.sqrt(Math.max(0, (g.a - a.a) ** 2 + (g.b - a.b) ** 2 - vivid ** 2));
+  return { light, vivid, hue, vividActual, distance: Math.hypot(light, vivid, hue) };
+}
+
+// OKLab distance that scores 0%. A 70% win allows 0.108, which is a little
+// kinder than the RGB scoring it replaced (that matched about 0.09).
+const SCORE_DISTANCE_CAP = 0.36;
 
 export function scoreSingleGuess(actual, guess) {
-  const d = colorDistance(actual, guess);
-  return Math.round(Math.max(0, 1 - d / SCORE_DISTANCE_CAP) * 100);
+  const { distance } = compareColors(actual, guess);
+  return Math.round(Math.max(0, 1 - distance / SCORE_DISTANCE_CAP) * 100);
+}
+
+const NOTICEABLE = 0.04;   // smaller gaps are hard to see
+const NEARLY_GRAY = 0.03;  // below this, hue is barely visible
+
+// One or two short sentences on what was off, biggest gap first.
+export function explainGuess(actual, guess) {
+  const { light, vivid, hue, vividActual } = compareColors(actual, guess);
+  const gaps = [
+    [Math.abs(light), light > 0 ? 'too light' : 'too dark'],
+    [Math.abs(vivid), vivid > 0 ? 'too colorful' : 'too gray'],
+    [hue, 'the wrong hue'],
+  ].filter(([size]) => size >= NOTICEABLE).sort((x, y) => y[0] - x[0]).slice(0, 2);
+  const text = gaps.length
+    ? `Your color was ${gaps.map(([, words]) => words).join(' and ')}.`
+    : 'Hue, vivid and light were all close.';
+  return vividActual < NEARLY_GRAY
+    ? `${text} The real color is almost gray, so hue hardly counted.`
+    : text;
+}
+
+export function hexToRgb(hex) {
+  const n = parseInt(hex.slice(1), 16);
+  return { r: n >> 16, g: (n >> 8) & 255, b: n & 255 };
 }

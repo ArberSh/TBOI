@@ -14,7 +14,7 @@ export default function CmIntroModal() {
         <h2 className="wm-title">Color Match</h2>
         <p className="wm-text">
           Every day one color is missing from an <em>Isaac</em> item. Use the
-          three bars (hue, vividness and lightness) to repaint the gray area.
+          three bars (hue, vividness and lightness) to repaint the outlined area.
           It updates live as you drag.
         </p>
 

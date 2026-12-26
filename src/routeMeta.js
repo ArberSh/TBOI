@@ -28,6 +28,11 @@ export const ROUTES = {
     title: 'Binding of Isaac Boss Guide: Where Bosses Appear and How They Fight',
     description: 'All 94 bosses from Boss Finder by chapter: the floors they appear on, their attacks, and how each fight changes. Contains puzzle spoilers.',
   },
+  '/past-puzzles': {
+    source: 'src/PastPuzzles.jsx',
+    title: 'Hardest Isaac Items to Guess: Results from Past Puzzles',
+    description: 'How players did on 30 past Guess the Item puzzles: the blurry first picture, the real sprite, the share who solved it and what gave it away.',
+  },
   '/about': {
     source: 'src/About.jsx',
     title: 'About Isaac Arcade: How the Daily Puzzles Work',

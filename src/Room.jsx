@@ -12,7 +12,7 @@ export function SiteHeader({ currentPage, current, streak }) {
       <DailyProgress currentPage={currentPage} current={current} />
       {streak !== undefined && (
         <div className="streak" role="img" aria-label={`${streak} day streak`} title={`${streak} day streak`}>
-          <img src={streak > 0 ? fireLit : fireOut} alt="" />
+          <img className={streak > 0 ? 'streak-lit' : undefined} src={streak > 0 ? fireLit : fireOut} alt="" />
           <span className="streak-num">{streak}</span>
         </div>
       )}
@@ -24,6 +24,7 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <Link to="/boss-guide">Boss guide</Link>
+      <Link to="/past-puzzles">Past puzzles</Link>
       <Link to="/about">About</Link>
       <Link to="/privacy">Privacy policy</Link>
       <a className="kofi" href="https://ko-fi.com/E1E81M8I3S" target="_blank" rel="noopener noreferrer">
@@ -33,11 +34,12 @@ export function SiteFooter() {
   );
 }
 
-export function Room({ children }) {
+export function Room({ children, as = 'main', quiet = false }) {
+  const Tag = as;
   return (
-    <main className="room">
+    <Tag className={quiet ? 'room room--quiet' : 'room'}>
       <div className="room-floor">{children}</div>
-    </main>
+    </Tag>
   );
 }
 
