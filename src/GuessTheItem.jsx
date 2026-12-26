@@ -3,7 +3,6 @@ import "./GuessTheItem.css";
 import ITEMS_DATABASE from "./itemsData.json";
 import { supabase } from './supabase';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
-import GameGuide from './GameGuide';
 import HelpButton from './HelpButton';
 import GtiIntroModal from './GtiIntroModal';
 
@@ -685,7 +684,6 @@ useEffect(() => {
         </div>
       </Room>
 
-      <GameGuide game="gti" />
       <SiteFooter />
     </div>
   );

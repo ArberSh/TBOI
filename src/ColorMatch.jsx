@@ -3,7 +3,6 @@ import ITEMS_DATABASE from './itemsData.json';
 import { loadColorPuzzle, rgbToHex, hslToRgb, scoreSingleGuess } from './colorExtraction';
 import HslPicker from './HslPicker';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
-import GameGuide from './GameGuide';
 import HelpButton from './HelpButton';
 import CmIntroModal from './CmIntroModal';
 import './ColorMatch.css';
@@ -364,7 +363,6 @@ export default function ColorMatch() {
         )}
       </Room>
 
-      <GameGuide game="cm" />
       <SiteFooter />
     </div>
   );

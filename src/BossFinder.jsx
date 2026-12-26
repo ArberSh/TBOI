@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { HINT_ICONS } from './BossHintIcons';
 import ALL_BOSSES from './bosses.json';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
-import GameGuide from './GameGuide';
 import HelpButton from './HelpButton';
 import BfIntroModal from './BfIntroModal';
 import './BossFinder.css';
@@ -421,7 +420,6 @@ export default function BossFinder() {
         </div>
       </Room>
 
-      <GameGuide game="bf" />
       <SiteFooter />
     </div>
   );
