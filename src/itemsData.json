@@ -424,7 +424,7 @@
   },
   {
     "id": 49,
-    "name": "Shoop Da Whoop!",
+    "name": "Shoop da Whoop!",
     "image": "/images/items/collectibles_049_shoopdawhoop.png",
     "difficulty": "easy",
     "type": "Active",
@@ -721,7 +721,7 @@
   },
   {
     "id": 84,
-    "name": "We Need to Go Deeper!",
+    "name": "We Need To Go Deeper!",
     "image": "/images/items/collectibles_084_weneedtogodeeper.png",
     "difficulty": "easy",
     "type": "Active",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": 121,
-    "name": "Odd Mushroom (Thick)",
+    "name": "Odd Mushroom (Large)",
     "image": "/images/items/collectibles_121_oddmushroomlarge.png",
     "difficulty": "hard",
     "type": "Passive",
@@ -1117,7 +1117,7 @@
   },
   {
     "id": 128,
-    "name": "Forever Alone",
+    "name": "Forever alone",
     "image": "/images/items/collectibles_128_foreveralone.png",
     "difficulty": "hard",
     "type": "Familiar",
@@ -1306,7 +1306,7 @@
   },
   {
     "id": 149,
-    "name": "IPECAC",
+    "name": "Ipecac",
     "image": "/images/items/collectibles_149_ipecac.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -1693,7 +1693,7 @@
   },
   {
     "id": 192,
-    "name": "Telepathy for Dummies",
+    "name": "Telepathy For Dummies",
     "image": "/images/items/collectibles_192_telepathyfordummies.png",
     "difficulty": "medium",
     "type": "Active",
@@ -1720,7 +1720,7 @@
   },
   {
     "id": 195,
-    "name": "Coin Purse",
+    "name": "Mom's Coin Purse",
     "image": "/images/items/collectibles_195_momscoinpurse.png",
     "difficulty": "medium",
     "type": "Passive",
@@ -1792,7 +1792,7 @@
   },
   {
     "id": 203,
-    "name": "Humbling Bundle",
+    "name": "Humbleing Bundle",
     "image": "/images/items/collectibles_203_humblingbundle.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -2125,7 +2125,7 @@
   },
   {
     "id": 241,
-    "name": "Contract from Below",
+    "name": "Contract From Below",
     "image": "/images/items/collectibles_241_contractfrombelow.png",
     "difficulty": "medium",
     "type": "Passive",
@@ -2206,7 +2206,7 @@
   },
   {
     "id": 250,
-    "name": "Bogo Bombs",
+    "name": "BOGO Bombs",
     "image": "/images/items/collectibles_250_bogobombs.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -3349,7 +3349,7 @@
   },
   {
     "id": 378,
-    "name": "Number Two",
+    "name": "No. 2",
     "image": "/images/items/collectibles_378_numbertwo.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -3367,7 +3367,7 @@
   },
   {
     "id": 380,
-    "name": "Pay to Play",
+    "name": "Pay To Play",
     "image": "/images/items/collectibles_380_paytoplay.png",
     "difficulty": "medium",
     "type": "Passive",
@@ -3538,7 +3538,7 @@
   },
   {
     "id": 399,
-    "name": "Maw of the Void",
+    "name": "Maw Of The Void",
     "image": "/images/items/collectibles_399_mawofthevoid.png",
     "difficulty": "hard",
     "type": "Passive",
@@ -3547,7 +3547,7 @@
   },
   {
     "id": 400,
-    "name": "Spear of Destiny",
+    "name": "Spear Of Destiny",
     "image": "/images/items/collectibles_400_spearofdestiny.png",
     "difficulty": "medium",
     "type": "Passive",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": 404,
-    "name": "Fart Baby",
+    "name": "Farting Baby",
     "image": "/images/items/collectibles_404_fartbaby.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -3682,7 +3682,7 @@
   },
   {
     "id": 415,
-    "name": "Crown of Light",
+    "name": "Crown Of Light",
     "image": "/images/items/collectibles_415_crownoflight.png",
     "difficulty": "hard",
     "type": "Passive",
@@ -3745,7 +3745,7 @@
   },
   {
     "id": 422,
-    "name": "Glowing Hour Glass",
+    "name": "Glowing Hourglass",
     "image": "/images/items/collectibles_422_glowinghourglass.png",
     "difficulty": "medium",
     "type": "Active",
@@ -3871,7 +3871,7 @@
   },
   {
     "id": 436,
-    "name": "Milk",
+    "name": "Milk!",
     "image": "/images/items/collectibles_436_milk.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -4051,7 +4051,7 @@
   },
   {
     "id": 456,
-    "name": "Moldy Bread",
+    "name": "Midnight Snack",
     "image": "/images/items/collectibles_456_moldybread.png",
     "difficulty": "easy",
     "type": "Passive",
@@ -4348,7 +4348,7 @@
   },
   {
     "id": 489,
-    "name": "D Infinity",
+    "name": "D infinity",
     "difficulty": "hard",
     "type": "Active",
     "quality": 4,
@@ -4609,7 +4609,7 @@
   },
   {
     "id": 518,
-    "name": "Buddy Box",
+    "name": "Buddy in a Box",
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
@@ -5012,7 +5012,7 @@
   },
   {
     "id": 564,
-    "name": "Bar of Soap",
+    "name": "A Bar of Soap",
     "image": "/images/items/collectibles_564_barofsoap.png",
     "type": "Passive",
     "quality": 3,
@@ -5628,7 +5628,7 @@
   },
   {
     "id": 645,
-    "name": "Tiny Toma",
+    "name": "Tinytoma",
     "image": "/images/items/collectibles_645_tinytoma.png",
     "type": "Passive",
     "quality": 1,
@@ -5820,7 +5820,7 @@
   },
   {
     "id": 672,
-    "name": "Pound of Flesh",
+    "name": "A Pound of Flesh",
     "image": "/images/items/collectibles_672_poundofflesh.png",
     "type": "Passive",
     "quality": 1,
@@ -6204,7 +6204,7 @@
   },
   {
     "id": 721,
-    "name": "T.M. Trainer",
+    "name": "TMTRAINER",
     "image": "/images/items/collectibles_721_tmtrainer.png",
     "type": "Passive",
     "quality": 0,
@@ -6220,7 +6220,7 @@
   },
   {
     "id": 723,
-    "name": "Spin Down Dice",
+    "name": "Spindown Dice",
     "image": "/images/items/collectibles_723_spindowndice.png",
     "type": "Active",
     "quality": 4,
@@ -6815,7 +6815,7 @@
   },
   {
     "id": 797,
-    "name": "Tapeworm",
+    "name": "Tape Worm",
     "image": "/images/items/trinket_065_tapeworm.png",
     "difficulty": "hard",
     "type": "Trinket",
@@ -6951,7 +6951,7 @@
   },
   {
     "id": 814,
-    "name": "Golden Horseshoe",
+    "name": "Golden Horse Shoe",
     "image": "/images/items/trinket_082_goldenhorseshoe.png",
     "difficulty": "easy",
     "type": "Trinket",
@@ -7199,7 +7199,7 @@
   },
   {
     "id": 845,
-    "name": "Locust of Wrath",
+    "name": "Locust of War",
     "image": "/images/items/trinket_113_locustofwrath.png",
     "difficulty": "medium",
     "type": "Trinket",
@@ -7287,7 +7287,7 @@
   },
   {
     "id": 856,
-    "name": "Wooden Doorstop",
+    "name": "Door Stop",
     "image": "/images/items/trinket_124_woodendoorstop.png",
     "difficulty": "medium",
     "type": "Trinket",
@@ -7311,7 +7311,7 @@
   },
   {
     "id": 859,
-    "name": "Baby Bender",
+    "name": "Baby-Bender",
     "image": "/images/items/trinket_127_babybender.png",
     "difficulty": "medium",
     "type": "Trinket",
@@ -7319,7 +7319,7 @@
   },
   {
     "id": 860,
-    "name": "Fingerbone",
+    "name": "Finger Bone",
     "image": "/images/items/trinket_128_fingerbone.png",
     "difficulty": "medium",
     "type": "Trinket",
