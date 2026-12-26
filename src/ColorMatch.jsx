@@ -1,11 +1,8 @@
 import { useState, useEffect, useRef, useMemo } from 'react';
-import { Link } from 'react-router-dom';
 import ITEMS_DATABASE from './itemsData.json';
 import { loadColorPuzzle, rgbToHex, hslToRgb, scoreSingleGuess } from './colorExtraction';
 import HslPicker from './HslPicker';
-import firegif from './assets/fire.webp';
-import fireimg from './assets/fireimg.png';
-import DailyProgress from './DailyProgress';
+import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import GameGuide from './GameGuide';
 import CmIntroModal from './CmIntroModal';
 import './ColorMatch.css';
@@ -281,67 +278,48 @@ export default function ColorMatch() {
       .catch(() => {});
   };
 
+  const won = finalScore !== null && finalScore >= WIN_THRESHOLD;
+
   return (
-    <div className="cm-page">
+    <div className="page">
       <CmIntroModal />
-      <canvas ref={confettiRef} className="cm-confetti-canvas" />
+      <canvas ref={confettiRef} className="confetti" />
+      <SiteHeader currentPage="cm" current={{ done: submitted, won }} streak={streak} />
 
-      <div className="cm-header">
-        <div className="cm-top">
-          <Link to="/"><img className="cm-logo" src="/logo.png" alt="Isaac Arcade" /></Link>
-          <div className={`cm-streak-top${streak === 0 ? ' cm-streak-zero' : ''}`} title="Daily streak">
-            <img className="cm-fire" src={streak > 0 ? firegif : fireimg} alt="fire" />
-            <p className="cm-streak-num">{streak}</p>
-          </div>
+      <Room>
+        <div className="game-head">
+          <h1 className="title">Color Match</h1>
+          <DateNav
+            dateKey={selectedDateKey}
+            isToday={isToday}
+            isEarliest={selectedDateKey <= earliestKey}
+            onMove={navigateDay}
+            onToday={() => goToDate(todayKey)}
+          />
         </div>
-        <DailyProgress
-          currentPage="cm"
-          cmOverride={{ done: submitted, won: finalScore !== null && finalScore >= WIN_THRESHOLD }}
-        />
-      </div>
+        <p className="lead">
+          One color is missing from this item. Move the three bars to repaint
+          the gray area from memory. You get one guess, and {WIN_THRESHOLD}% or
+          better wins.
+        </p>
 
-      <div className="cm-card-wrapper">
-        <div className="cm-card">
-          <h1 className="cm-title">Color Match</h1>
-          <p className="cm-intro">
-            One color is missing from this Isaac item. Move the three bars
-            to repaint the gray area from memory. You get one guess, and{' '}
-            {WIN_THRESHOLD}% or better wins.
-          </p>
+        {extractError ? (
+          <p className="lost cm-error">This item's picture didn't load. Check your connection and reload, or try another day.</p>
+        ) : (
+          <div className="game">
+            <Pedestal lit>
+              <canvas
+                ref={canvasRef}
+                role="img"
+                aria-label={submitted ? item.name : `${item.name} with one color hidden`}
+              />
+            </Pedestal>
 
-          <div className="cm-date-nav">
-            <button
-              className="cm-date-nav-btn"
-              onClick={() => navigateDay(-1)}
-              disabled={selectedDateKey <= earliestKey}
-            >‹</button>
-            <span className="cm-date-label">{isToday ? 'Today' : selectedDateKey}</span>
-            <button
-              className="cm-date-nav-btn"
-              onClick={() => navigateDay(1)}
-              disabled={isToday}
-            >›</button>
-          </div>
-
-          {extractError && (
-            <p className="cm-error">This item's image couldn't be read — try another day.</p>
-          )}
-
-          {!submitted && <p className="cm-item-name">{item.name}</p>}
-
-          {!extractError && (
-            <div className="cm-game-row">
-              <div className="cm-image-wrapper">
-                <canvas
-                  ref={canvasRef}
-                  className="cm-item-canvas"
-                  role="img"
-                  aria-label={submitted ? item.name : `${item.name} with one color hidden`}
-                />
-              </div>
+            <div className="panel">
+              <p className="answer">{item.name}</p>
 
               {!submitted && puzzle && (
-                <div className="cm-picker-panel">
+                <>
                   <HslPicker
                     hue={hue}
                     saturation={saturation}
@@ -350,87 +328,40 @@ export default function ColorMatch() {
                     onSaturationChange={pick(setSaturation)}
                     onLightnessChange={pick(setLightness)}
                   />
-                  <button
-                    className="cm-confirm-btn"
-                    onClick={handleConfirm}
-                    disabled={!touched}
-                  >
-                    {touched && <span className="cm-confirm-swatch" style={{ background: guessHex }} />}
-                    {touched ? 'Lock in color' : 'Move a bar'}
+                  <button className="btn" onClick={handleConfirm} disabled={!touched}>
+                    {touched ? 'Lock in color' : 'Move a bar first'}
                   </button>
-                </div>
+                </>
               )}
 
-              {!puzzle && !extractError && (
-                <div className="cm-picker-panel">
-                  <p className="cm-loading-text">Reading sprite…</p>
-                </div>
+              {submitted && finalScore !== null && (
+                <>
+                  <p className={`cm-score ${won ? 'won' : 'lost'}`}>{finalScore}%</p>
+                  <p>{scoreLabel(finalScore)}</p>
+                  {puzzle && guess && (
+                    <div className="cm-compare">
+                      <span><i className="cm-compare-swatch" style={{ background: guess }} />Your guess</span>
+                      <span><i className="cm-compare-swatch" style={{ background: rgbToHex(puzzle.color) }} />Real color</span>
+                    </div>
+                  )}
+                  {isToday && <p>Next item in <strong>{countdown}</strong></p>}
+                  <div className="btn-row">
+                    <button ref={endRef} className="btn" onClick={handleShare}>
+                      {copied ? 'Copied' : 'Copy result'}
+                    </button>
+                    <button className="btn btn--quiet" onClick={() => navigateDay(-1)} disabled={selectedDateKey <= earliestKey}>
+                      Previous day
+                    </button>
+                  </div>
+                </>
               )}
             </div>
-          )}
-
-          {submitted && finalScore !== null && (
-            <div className="cm-reveal">
-              <p className="cm-score">{finalScore}%</p>
-              <p className="cm-score-label">{scoreLabel(finalScore)}</p>
-
-              {puzzle && guess && (
-                <div className="cm-compare">
-                  <div className="cm-compare-col">
-                    <span className="cm-compare-swatch" style={{ background: guess }} />
-                    <span className="cm-compare-label">Your guess</span>
-                  </div>
-                  <div className="cm-compare-col">
-                    <span className="cm-compare-swatch" style={{ background: rgbToHex(puzzle.color) }} />
-                    <span className="cm-compare-label">Actual color</span>
-                  </div>
-                </div>
-              )}
-
-              <p className="cm-item-name">{item.name}</p>
-
-              {isToday && (
-                <p className="cm-countdown">
-                  Next item in <strong>{countdown}</strong>
-                </p>
-              )}
-
-              <button ref={endRef} className="cm-share-btn" onClick={handleShare}>
-                {copied ? '✅ Copied!' : '📋 Share Result'}
-              </button>
-
-              {isToday && (
-                <button className="cm-prev-btn" onClick={() => navigateDay(-1)}>
-                  ‹ Play Previous Days
-                </button>
-              )}
-
-              <p className="cm-also-play">
-                Also try <Link className="cm-also-link" to="/guess-the-item">Guess The Item</Link>
-                {' '}and <Link className="cm-also-link" to="/boss-finder">Boss Finder</Link>
-              </p>
-            </div>
-          )}
-
-          {!isToday && !submitted && (
-            <button className="cm-prev-btn" onClick={() => goToDate(todayKey)}>
-              ▶ Play Today
-            </button>
-          )}
-        </div>
-      </div>
+          </div>
+        )}
+      </Room>
 
       <GameGuide game="cm" />
-
-      <div className="cm-buttons-container">
-        <div className="cm-footer-links">
-          <Link className="cm-footer-link" to="/about">About</Link>
-          <Link className="cm-footer-link" to="/privacy">Privacy Policy</Link>
-        </div>
-        <a href="https://ko-fi.com/E1E81M8I3S" target="_blank" rel="noopener noreferrer">
-          <img className="cm-kofi" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" border="0" alt="Buy Me a Coffee at ko-fi.com" />
-        </a>
-      </div>
+      <SiteFooter />
     </div>
   );
 }

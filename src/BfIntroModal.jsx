@@ -23,7 +23,9 @@ export default function BfIntroModal() {
           <li>Use the ‹ › arrows to replay bosses from the last two weeks.</li>
         </ul>
 
-        <button className="wm-btn" onClick={dismiss}>Let's find it!</button>
+        <div className="wm-actions">
+          <button className="btn" onClick={dismiss}>Play</button>
+        </div>
       </div>
     </div>
   );

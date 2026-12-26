@@ -1,11 +1,8 @@
-import React, { useState, useMemo, useEffect, useRef, useCallback} from 'react';
-import { Link } from 'react-router-dom';
+import { useState, useMemo, useEffect, useRef, useCallback} from 'react';
 import "./GuessTheItem.css";
 import ITEMS_DATABASE from "./itemsData.json";
-import firegif from "./assets/fire.webp"
-import fireimg from "./assets/fireimg.png"
 import { supabase } from './supabase';
-import DailyProgress from './DailyProgress';
+import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import GameGuide from './GameGuide';
 import GtiIntroModal from './GtiIntroModal';
 
@@ -83,52 +80,6 @@ function loadGameState(dateKey) {
 
 function GuessTheItem() {
 
-  const [loadProgress, setLoadProgress] = useState(0);
-  const [loadingVisible, setLoadingVisible] = useState(true);
-  const [loadingFading, setLoadingFading] = useState(false);
-
-  useEffect(() => {
-    const items = ITEMS_DATABASE.filter(item => item.image);
-    const total = items.length;
-    if (total === 0) {
-      setLoadingFading(true);
-      setTimeout(() => setLoadingVisible(false), 600);
-      return;
-    }
-
-    // Always preload today's daily item first so the canvas is ready immediately.
-    const todayItem = getItemForDay(getDayIndex(getTodayKey()));
-    const tenPercent = Math.max(1, Math.ceil(total * 0.1));
-    const firstBatch = items.slice(0, tenPercent);
-    // Ensure today's item is in the first batch
-    if (todayItem?.image && !firstBatch.find(i => i.image === todayItem.image)) {
-      firstBatch.push(todayItem);
-    }
-    const firstSet = new Set(firstBatch.map(i => i.image));
-    const secondBatch = items.filter(i => !firstSet.has(i.image));
-
-    let loaded = 0;
-    const batchSize = firstBatch.length;
-    firstBatch.forEach(item => {
-      const img = new Image();
-      img.onload = img.onerror = () => {
-        loaded++;
-        setLoadProgress(Math.round((loaded / batchSize) * 100));
-        if (loaded === batchSize) {
-          setLoadingFading(true);
-          setTimeout(() => {
-            setLoadingVisible(false);
-            secondBatch.forEach(item2 => {
-              const img2 = new Image();
-              img2.src = item2.image;
-            });
-          }, 600);
-        }
-      };
-      img.src = item.image;
-    });
-  }, []);
-
   const [todayKey, setTodayKey] = useState(getTodayKey);
   const [selectedDateKey, setSelectedDateKey] = useState(getTodayKey);
 
@@ -141,7 +92,6 @@ function GuessTheItem() {
   const [showConfetti, setShowConfetti] = useState(false);
   const [shake, setShake] = useState(false);
   const [highlightedIndex, setHighlightedIndex] = useState(-1);
-  const [showNameReveal, setShowNameReveal] = useState(() => loadGameState(getTodayKey())?.hasGuessedCorrectly ?? false);
   const [streak, setStreak] = useState(() => {
     const stored = JSON.parse(localStorage.getItem('tboiStreak') || '{}');
     const { lastPlayedDate, streak: saved = 0 } = stored;
@@ -217,13 +167,11 @@ function GuessTheItem() {
       setStepIndex(saved.stepIndex ?? 0);
       setWrongGuesses(saved.wrongGuesses ?? []);
       setHintRevealed(saved.hintRevealed ?? false);
-      setShowNameReveal(saved.hasGuessedCorrectly ?? false);
     } else {
       setHasGuessedCorrectly(false);
       setStepIndex(0);
       setWrongGuesses([]);
       setHintRevealed(false);
-      setShowNameReveal(false);
     }
     setShowConfetti(false);
     setUserGuess("");
@@ -377,13 +325,6 @@ useEffect(() => {
     return () => cancelAnimationFrame(rafRef.current);
   }, [showConfetti]);
 
-  // Trigger the name-reveal animation shortly after winning
-  useEffect(() => {
-    if (!hasGuessedCorrectly) return;
-    const t = setTimeout(() => setShowNameReveal(true), 200);
-    return () => clearTimeout(t);
-  }, [hasGuessedCorrectly]);
-
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -527,7 +468,7 @@ useEffect(() => {
 
     setUserGuess("");
     setHighlightedIndex(-1);
-    inputRef.current?.focus();
+    inputRef.current?.focus({ preventScroll: true });
   };
 
   
@@ -613,232 +554,135 @@ useEffect(() => {
     })
     .catch(() => {});
 
-    console.log('gameOver:', gameOver, 'stepIndex:', stepIndex, 'hasGuessedCorrectly:', hasGuessedCorrectly);
   };
+
+  const finished = hasGuessedCorrectly || gameOver;
 
   return (
     <div className="page">
       <GtiIntroModal />
-      {loadingVisible && (
-        <div className={`loading-screen${loadingFading ? ' loading-fading' : ''}`}>
-          <img className="loading-logo" src="/logo.png" alt="logo" />
-          <div className="loading-bar-container">
-            <div className="loading-bar-fill" style={{ width: `${loadProgress}%` }} />
-          </div>
-          <p className="loading-text">Loading... {loadProgress}%</p>
-          <p className="loading-subtext">Preloading all item images for a smooth experience</p>
-        </div>
-      )}
-      <div className="gti-header">
-        <div className='Top'>
-          <div>
-            <Link to="/"><img className='logo' src="/logo.png" alt="logo" /></Link>
-          </div>
-          <div
-            className={`streak-top ${streak === 0 || gameOver ? 'streak-zero' : ''}`}
-            title="Daily streak"
-          >
-            <img className='firepng' src={streak > 0 ? firegif : fireimg} alt="fire" />
-            <p className='centered'>{streak}</p>
-          </div>
-        </div>
-        <DailyProgress
-          currentPage="gti"
-          gtiOverride={{ done: hasGuessedCorrectly || gameOver, won: hasGuessedCorrectly }}
-        />
-      </div>
-      <canvas ref={confettiRef} className="confetti-canvas" />
+      <canvas ref={confettiRef} className="confetti" />
+      <SiteHeader
+        currentPage="gti"
+        current={{ done: finished, won: hasGuessedCorrectly }}
+        streak={streak}
+      />
 
-      <div className="card-wrapper">
-      <div className="card">
-        <h1 className="title">Guess the Item</h1>
-        <p className="subtitle">Daily TBOI Challenge</p>
-        <p className="intro-text">
-          One Binding of Isaac collectible is hidden behind a pixelated reveal
-          every day. Each wrong guess sharpens the image a little more — name
-          it before the picture fully clears.
+      <Room>
+        <div className="game-head">
+          <h1 className="title">Guess the Item</h1>
+          <DateNav
+            dateKey={selectedDateKey}
+            isToday={isToday}
+            isEarliest={selectedDateKey <= earliestKey}
+            onMove={navigateDay}
+            onToday={() => goToDate(todayKey)}
+          />
+        </div>
+        <p className="lead">
+          One Binding of Isaac item, heavily pixelated. Each wrong guess
+          sharpens the picture a little more.
         </p>
 
-        <div className="date-nav">
-          <button
-            className="date-nav-btn"
-            onClick={() => navigateDay(-1)}
-            disabled={selectedDateKey <= earliestKey}
-          >‹</button>
-          <span className="date-nav-label">
-            {isToday ? 'Today' : selectedDateKey}
-          </span>
-          <button
-            className="date-nav-btn"
-            onClick={() => navigateDay(1)}
-            disabled={isToday}
-          >›</button>
-        </div>
-
-        {!isToday && (
-          <button className="back-to-today-btn" onClick={() => goToDate(todayKey)}>
-            ▶ Play Today
-          </button>
-        )}
-
-        <div className="top-row">
-          <span className={`difficulty-badge diff-${dailyItem.difficulty}`}>{dailyItem.difficulty}</span>
-        </div>
-
-        <div className="steps">
-          {PIXEL_STEPS.slice(1).map((px, i) => (
-            <div
-              key={i}
-              className={`step-dot ${i < stepIndex ? 'step-done' : i === stepIndex ? 'step-active' : 'step-future'}`}
-              title={`${px}px`}
+        <div className="game">
+          <Pedestal lit className={shake ? 'shake' : ''}>
+            <canvas
+              ref={canvasRef}
+              className={hardMode && !finished ? 'gti-canvas--gray' : ''}
+              role="img"
+              aria-label={finished ? dailyItem.name : 'Pixelated item'}
             />
-          ))}
-        </div>
+          </Pedestal>
 
-        <div className={`image-wrapper ${shake ? 'shake' : ''} ${hasGuessedCorrectly ? 'glow-correct' : ''}`}>
-          <canvas ref={canvasRef} className={`item-canvas ${hardMode ? 'item-canvas--bw' : ''}`} />
-        </div>
-
-        {hasGuessedCorrectly && (
-          <div className={`name-reveal ${showNameReveal ? 'name-reveal--visible' : ''}`}>
-            {dailyItem.name}
-          </div>
-        )}
-
-        {!hasGuessedCorrectly && !gameOver && (
-          <p className="hint-text">{attemptsLeft} attempt{attemptsLeft !== 1 ? 's' : ''} remaining</p>
-        )}
-        {hasGuessedCorrectly && (
-          <p className="result-text correct">Correct!</p>
-        )}
-        {gameOver && (
-          <p className="result-text wrong">It was: {dailyItem.name}</p>
-        )}
-
-        {/* Stats card as hint */}
-{!hasGuessedCorrectly && !gameOver && (
-  <div className="hint-row">
-    {hintRevealed ? (
-       <div className='stats-row'>
-                <div className='stat-description'>
-                  <h2 className='stat-subtitle'>Type</h2>
-                  <p className='stat-value'>{dailyItem.type ?? '—'}</p>
+          <div className="panel">
+            {finished ? (
+              <>
+                <p className={hasGuessedCorrectly ? 'won' : 'lost'}>
+                  {hasGuessedCorrectly ? 'Correct! It is' : 'Out of guesses. It was'}
+                </p>
+                <p className="answer">{dailyItem.name}</p>
+                {guessStats.total > 0 && (
+                  <p>{`${Math.round((guessStats.wins / guessStats.total) * 100)}% of ${guessStats.total} players solved ${isToday ? "today's" : "that day's"} item.`}</p>
+                )}
+                {isToday && <p>Next item in <strong>{countdown}</strong></p>}
+                <div className="btn-row">
+                  <button ref={endRef} className="btn" onClick={handleShare}>
+                    {copied ? 'Copied' : 'Copy result'}
+                  </button>
+                  <button className="btn btn--quiet" onClick={() => navigateDay(-1)} disabled={selectedDateKey <= earliestKey}>
+                    Previous day
+                  </button>
                 </div>
-                <div className='stat-description'>
-                  <h2 className='stat-subtitle'>Quality</h2>
-                  <p className='stat-value'>{dailyItem.quality ?? '—'}</p>
+              </>
+            ) : (
+              <>
+                <div className="gti-tries">
+                  <span className="gti-pips" aria-hidden="true">
+                    {PIXEL_STEPS.slice(1).map((px, i) => (
+                      <span key={px} className={i < stepIndex ? 'gti-pip gti-pip--used' : 'gti-pip'} />
+                    ))}
+                  </span>
+                  <span>{attemptsLeft} {attemptsLeft === 1 ? 'guess' : 'guesses'} left</span>
                 </div>
-                <div className='stat-description'>
-                  <h2 className='stat-subtitle'>Unlock.</h2>
-                  <p className='stat-value'>{dailyItem.unlockable ? 'Yes' : 'No'}</p>
-                </div>
-              </div>
-    ) : (
-      <button className="hint-btn" onClick={() => setHintRevealed(true)}>
-        Show Hint
-      </button>
-    )}
-  </div>
-)}
 
-        <div className="hard-mode-row">
-          <span className="hard-mode-label">Hard Mode</span>
-          <button
-            className={`hard-mode-toggle ${hardMode ? 'hard-mode-toggle--on' : ''}`}
-            onClick={() => setHardMode(v => !v)}
-            aria-pressed={hardMode}
-          >
-            <span className="hard-mode-toggle-thumb" />
-          </button>
+                <div className="field">
+                  <input
+                    ref={inputRef}
+                    type="text"
+                    value={userGuess}
+                    onChange={(e) => { setUserGuess(e.target.value); setHighlightedIndex(-1); }}
+                    onKeyDown={handleKeyDown}
+                    placeholder="Type an item name"
+                    aria-label="Item name"
+                    autoComplete="off"
+                  />
+                  <button onClick={() => handleCheckGuess()} className="btn">Guess</button>
+                  {suggestions.length > 0 && (
+                    <ul className="options" ref={suggestionsRef}>
+                      {suggestions.map((item, i) => (
+                        <li
+                          key={item.id}
+                          className={`option${i === highlightedIndex ? ' option--on' : ''}`}
+                          onMouseDown={() => handleCheckGuess(item.name)}
+                          onMouseEnter={() => setHighlightedIndex(i)}
+                        >
+                          <img src={item.image} alt="" className="gti-option-img" />
+                          {item.name}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+
+                {hintRevealed ? (
+                  <dl className="gti-facts">
+                    {dailyItem.difficulty && <div><dt>Difficulty</dt><dd>{dailyItem.difficulty}</dd></div>}
+                    <div><dt>Type</dt><dd>{dailyItem.type}</dd></div>
+                    {dailyItem.quality !== undefined && <div><dt>Quality</dt><dd>{dailyItem.quality} of 4</dd></div>}
+                    <div><dt>Unlock needed</dt><dd>{dailyItem.unlockable ? 'Yes' : 'No'}</dd></div>
+                  </dl>
+                ) : (
+                  <button className="btn btn--quiet" onClick={() => setHintRevealed(true)}>Show hint</button>
+                )}
+
+                <label className="gti-hard">
+                  <input type="checkbox" checked={hardMode} onChange={() => setHardMode(v => !v)} />
+                  Hard mode: hide the colors
+                </label>
+              </>
+            )}
+
+            {wrongGuesses.length > 0 && (
+              <ul className="wrong-list" aria-label="Wrong guesses">
+                {wrongGuesses.map((g, i) => <li key={i}>{g}</li>)}
+              </ul>
+            )}
+          </div>
         </div>
-        <p className="hard-mode-desc">
-          {hardMode ? 'image is black & white' : 'removes all color from the image'}
-        </p>
-
-        {wrongGuesses.length > 0 && (
-          <div className="wrong-guesses">
-            {wrongGuesses.map((g, i) => (
-              <span key={i} className="wrong-tag">{g}</span>
-            ))}
-          </div>
-        )}
-
-        {!hasGuessedCorrectly && !gameOver && (
-          <div className="input-wrapper">
-            <div className="input-row">
-              <input
-                ref={inputRef}
-                type="text"
-                value={userGuess}
-                onChange={(e) => { setUserGuess(e.target.value); setHighlightedIndex(-1); }}
-                onKeyDown={handleKeyDown}
-                placeholder="Type item name..."
-                className="guess-input"
-                autoComplete="off"
-                autoFocus
-              />
-              <button onClick={() => handleCheckGuess()} className="guess-btn">Submit</button>
-            </div>
-          </div>
-        )}
-
-      {(hasGuessedCorrectly || gameOver) && (
-  <div className="guess-stats">
-    <p style={{color:'gray', textAlign:'center', fontSize:'18px'}}>
-      {guessStats.total === 0 ? (
-        'No players have tried yet'
-      ) : (
-        <>
-          <span style={{ color: '#ffffff' }}>
-            {Math.round((guessStats.wins / guessStats.total) * 100)}%
-          </span> of {guessStats.total} players who tried solved {isToday ? "today's" : "that day's"} item
-        </>
-      )}
-    </p>
-  </div>
-)}
-        {(hasGuessedCorrectly || gameOver) && isToday && (
-          <p className="next-item-text" style={{ textAlign: "center" }}>
-            Next item in <strong style={{ color: "#f0b840", letterSpacing: "1px" }}>{countdown}</strong>
-          </p>
-        )}
-
-        {(hasGuessedCorrectly || gameOver) && (
-          <button ref={endRef} className="share-btn" onClick={handleShare}>
-            {copied ? '✅ Copied!' : '📋 Share Result'}
-          </button>
-        )}
-
-      </div>
-
-      {!hasGuessedCorrectly && !gameOver && suggestions.length > 0 && (
-        <ul className="suggestions-list" ref={suggestionsRef}>
-          {suggestions.map((item, i) => (
-            <li
-              key={item.name}
-              className={`suggestion-item ${i === highlightedIndex ? 'suggestion-highlighted' : ''}`}
-              onMouseDown={() => handleCheckGuess(item.name)}
-              onMouseEnter={() => setHighlightedIndex(i)}
-            >
-              <img src={item.image} alt="" className="suggestion-img" />
-              {item.name}
-            </li>
-          ))}
-        </ul>
-      )}
-      </div>
+      </Room>
 
       <GameGuide game="gti" />
-
-      <div className="Buttons_Container">
-        <div className="gti-footer-links">
-          <Link className="gti-footer-link" to="/about">About</Link>
-          <Link className="gti-footer-link" to="/privacy">Privacy Policy</Link>
-        </div>
-        <a href='https://ko-fi.com/E1E81M8I3S' target='_blank' rel='noopener noreferrer'>
-          <img className='logoko-fi' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' />
-        </a>
-      </div>
+      <SiteFooter />
     </div>
   );
 }

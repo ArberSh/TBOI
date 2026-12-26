@@ -24,7 +24,9 @@ export default function CmIntroModal() {
           <li>Use the ‹ › arrows to replay items from the last two weeks.</li>
         </ul>
 
-        <button className="wm-btn" onClick={dismiss}>Let's match!</button>
+        <div className="wm-actions">
+          <button className="btn" onClick={dismiss}>Play</button>
+        </div>
       </div>
     </div>
   );

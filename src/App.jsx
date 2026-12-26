@@ -2,7 +2,6 @@ import { lazy, Suspense, useEffect } from 'react'
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import WelcomeModal from './WelcomeModal'
 import { ROUTES, NOT_FOUND, canonicalUrl } from './routeMeta'
-import './App.css'
 
 const BOSS_ROUTE    = '/boss-finder'
 const Home          = lazy(() => import('./Home'))

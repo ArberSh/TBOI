@@ -2,9 +2,7 @@ import { useState, useMemo, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { HINT_ICONS } from './BossHintIcons';
 import ALL_BOSSES from './bosses.json';
-import firegif from './assets/fire.webp';
-import fireimg from './assets/fireimg.png';
-import DailyProgress from './DailyProgress';
+import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import GameGuide from './GameGuide';
 import BfIntroModal from './BfIntroModal';
 import './BossFinder.css';
@@ -311,177 +309,116 @@ export default function BossFinder() {
   };
 
   return (
-    <div className="bf-page">
-
+    <div className="page">
       <BfIntroModal />
-      <canvas ref={confettiRef} className="bf-confetti-canvas" />
+      <canvas ref={confettiRef} className="confetti" />
+      <SiteHeader currentPage="bf" current={{ done: gameOver, won }} streak={streak} />
 
-      {/* ── Header: logo + streak + daily progress ── */}
-      <div className="bf-header">
-        <div className="bf-top">
-          <Link to="/"><img className="bf-logo" src="/logo.png" alt="Isaac Arcade" /></Link>
-          <div className={`bf-streak-top${streak === 0 ? ' bf-streak-zero' : ''}`} title="Daily streak">
-            <img className="bf-fire" src={streak > 0 ? firegif : fireimg} alt="fire" />
-            <p className="bf-streak-num">{streak}</p>
-          </div>
+      <Room>
+        <div className="game-head">
+          <h1 className="title">Boss Finder</h1>
+          <DateNav
+            dateKey={selectedDateKey}
+            isToday={isToday}
+            isEarliest={selectedDateKey <= earliestKey}
+            onMove={navigateDay}
+            onToday={() => setSelectedDateKey(todayKey)}
+          />
         </div>
-        <DailyProgress
-          currentPage="bf"
-          bfOverride={{ done: gameOver, won }}
-        />
-      </div>
+        <p className="lead">
+          Name the boss from how it fights. Each wrong guess gives you another
+          clue.
+        </p>
 
-      {/* ── Card ── */}
-      <div className="bf-card-wrapper">
-        <div className="bf-card">
-          <h1 className="bf-title">Boss Finder</h1>
-          <p className="bf-intro">
-            Today's boss is described one combat clue at a time — never by
-            name or sprite. Figure out who it is from how it actually fights,
-            before your guesses run out.
-          </p>
+        <div className="game">
+          <Pedestal lit={gameOver} className="bf-pedestal">
+            {gameOver && boss.image
+              ? <img src={boss.image} alt={boss.name} />
+              : <span className="bf-unknown" aria-hidden="true">?</span>}
+          </Pedestal>
 
-          {/* Date nav */}
-          <div className="bf-date-nav">
-            <button
-              className="bf-date-nav-btn"
-              onClick={() => navigateDay(-1)}
-              disabled={selectedDateKey <= earliestKey}
-            >‹</button>
-            <span className="bf-date-label">{isToday ? 'Today' : selectedDateKey}</span>
-            <button
-              className="bf-date-nav-btn"
-              onClick={() => navigateDay(1)}
-              disabled={isToday}
-            >›</button>
-          </div>
-
-          {/* Hints */}
-          <section className="bf-hints">
-            {selectedHints.slice(0, hintsRevealed).map((hint, i) => {
-              const icon = HINT_ICONS[hint.type] ?? { label: hint.type, color: '#666' };
-              return (
-                <div key={i} className="bf-hint bf-hint-in">
-                  <span className="bf-hint-badge" style={{ background: icon.color }}>
-                    {icon.label}
-                  </span>
-                  <span className="bf-hint-text">{hint.text}</span>
+          <div className="panel">
+            {gameOver && (
+              <>
+                <p className={won ? 'won' : 'lost'}>
+                  {!won ? 'Out of guesses. It was'
+                    : wrongGuesses.length === 0 ? 'First try! It is'
+                    : `Solved in ${wrongGuesses.length + 1} guesses. It is`}
+                </p>
+                <p className="answer">{boss.name}</p>
+                {isToday && <p>Next boss in <strong>{countdown}</strong></p>}
+                <div className="btn-row">
+                  <button ref={endRef} className="btn" onClick={handleShare}>
+                    {copied ? 'Copied' : 'Copy result'}
+                  </button>
+                  <a className="btn btn--quiet" href={boss.wiki} target="_blank" rel="noreferrer">Wiki page</a>
+                  <button className="btn btn--quiet" onClick={() => navigateDay(-1)} disabled={selectedDateKey <= earliestKey}>
+                    Previous day
+                  </button>
                 </div>
-              );
-            })}
-            {!gameOver && hintsRevealed > 0 && (
-              <p className="bf-hints-left">
-                {MAX_GUESSES - hintsRevealed} hint{MAX_GUESSES - hintsRevealed !== 1 ? 's' : ''} left
-              </p>
+              </>
             )}
-          </section>
 
-          {/* Input */}
-          {!gameOver && (
-            <div className="bf-input-area">
-              <div className={`bf-input-wrap${shake ? ' bf-shake' : ''}`}>
+            {!gameOver && (
+              <div className={`field${shake ? ' shake' : ''}`}>
                 <input
                   ref={inputRef}
-                  className="bf-input"
                   value={input}
                   onChange={e => { setInput(e.target.value); setHlIndex(-1); }}
                   onKeyDown={handleKeyDown}
-                  placeholder="Type a boss name…"
+                  placeholder="Type a boss name"
+                  aria-label="Boss name"
                   autoComplete="off"
                   autoCorrect="off"
                   spellCheck={false}
                 />
                 {suggestions.length > 0 && (
-                  <ul className="bf-suggestions">
+                  <ul className="options">
                     {suggestions.map((b, i) => (
                       <li
                         key={b.id}
-                        className={`bf-suggestion${i === hlIndex ? ' bf-suggestion--hl' : ''}`}
+                        className={`option${i === hlIndex ? ' option--on' : ''}`}
                         onMouseDown={e => { e.preventDefault(); submitGuess(b.name); }}
                       >
-                        <span className="bf-sug-name">{b.name}</span>
-                        {b.alt_names?.length ? (
-                          <span className="bf-sug-alt"> / {b.alt_names.join(' / ')}</span>
-                        ) : null}
+                        {b.name}
+                        {b.alt_names?.length ? <small>also {b.alt_names.join(', ')}</small> : null}
                       </li>
                     ))}
                   </ul>
                 )}
               </div>
-            </div>
-          )}
+            )}
 
-          {/* Wrong guesses */}
-          {wrongGuesses.length > 0 && (
-            <div className="bf-wrong-area">
-              <p className="bf-wrong-label">Guesses · {wrongGuesses.length}/{MAX_GUESSES}</p>
-              <div className="bf-wrong-tags">
-                {wrongGuesses.map((g, i) => (
-                  <span key={i} className="bf-wrong-tag">{g}</span>
-                ))}
-              </div>
-            </div>
-          )}
+            <ul className="bf-clues">
+              {selectedHints.slice(0, hintsRevealed).map((hint, i) => {
+                const icon = HINT_ICONS[hint.type] ?? { label: hint.type, color: '#999' };
+                return (
+                  <li key={i} style={{ '--clue': icon.color }}>
+                    <strong>{icon.label}</strong>
+                    <span>{hint.text}</span>
+                  </li>
+                );
+              })}
+            </ul>
 
-          {/* Reveal */}
-          {gameOver && (
-            <div className="bf-reveal">
-              {boss.image ? (
-                <img
-                  className="bf-boss-img"
-                  src={boss.image}
-                  alt={boss.name}
-                  style={{ imageRendering: 'pixelated' }}
-                />
-              ) : (
-                <div className="bf-boss-img-missing">{boss.name}</div>
-              )}
-              <p className="bf-boss-name">{boss.name}</p>
-              <p className={`bf-result-line ${won ? 'bf-result-won' : 'bf-result-lost'}`}>
-                {won
-                  ? wrongGuesses.length === 0 ? 'First try!' : `Got it in ${wrongGuesses.length + 1}.`
-                  : 'Better luck tomorrow.'}
+            {!gameOver && (
+              <p>
+                {MAX_GUESSES - wrongGuesses.length}{' '}
+                {MAX_GUESSES - wrongGuesses.length === 1 ? 'guess' : 'guesses'} left
               </p>
-              {isToday && (
-                <p className="bf-countdown">
-                  Next boss in <strong>{countdown}</strong>
-                </p>
-              )}
-              <div className="bf-end-btns">
-                <a className="bf-wiki-btn" href={boss.wiki} target="_blank" rel="noreferrer">
-                  Wiki ↗
-                </a>
-                <button ref={endRef} className="bf-share-btn" onClick={handleShare}>
-                  {copied ? '✅ Copied!' : '📋 Share'}
-                </button>
-              </div>
-              {isToday && (
-                <button className="bf-prev-btn" onClick={() => navigateDay(-1)}>
-                  ‹ Play Previous Days
-                </button>
-              )}
-              <p className="bf-also-play">
-                Also try <Link className="bf-also-link" to="/guess-the-item">Guess The Item</Link>
-                {' '}and <Link className="bf-also-link" to="/color-match">Color Match</Link>
-              </p>
-            </div>
-          )}
+            )}
+
+            {wrongGuesses.length > 0 && (
+              <ul className="wrong-list" aria-label="Wrong guesses">
+                {wrongGuesses.map((g, i) => <li key={i}>{g}</li>)}
+              </ul>
+            )}
+          </div>
         </div>
-      </div>
+      </Room>
 
       <GameGuide game="bf" />
-
-      {/* ── Ko-fi ── */}
-      <div className="bf-buttons-container">
-        <div className="bf-footer-links">
-          <Link className="bf-footer-link" to="/about">About</Link>
-          <Link className="bf-footer-link" to="/privacy">Privacy Policy</Link>
-        </div>
-        <a href="https://ko-fi.com/E1E81M8I3S" target="_blank" rel="noopener noreferrer">
-          <img className="bf-kofi" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" border="0" alt="Buy Me a Coffee at ko-fi.com" />
-        </a>
-      </div>
-
+      <SiteFooter />
     </div>
   );
 }

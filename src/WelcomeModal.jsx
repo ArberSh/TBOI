@@ -19,15 +19,17 @@ export default function WelcomeModal() {
         </p>
 
         <ul className="wm-list">
-          <li><strong>Guess the Item</strong> — name the daily item before it fully sharpens from a pixelated blur.</li>
-          <li><strong>Boss Finder</strong> — name the daily boss from clues about how it fights, not what it looks like.</li>
-          <li><strong>Color Match</strong> — guess the daily item's real colors before they're revealed.</li>
+          <li><strong>Guess the Item</strong>: name the daily item before it fully sharpens from a pixelated blur.</li>
+          <li><strong>Boss Finder</strong>: name the daily boss from clues about how it fights, not what it looks like.</li>
+          <li><strong>Color Match</strong>: guess the daily item's real colors before they're revealed.</li>
         </ul>
 
         <p className="wm-text">Miss a day? The last two weeks are always in the archive.</p>
 
-        <button className="wm-btn" onClick={dismiss}>Let's go!</button>
-        <Link to="/about" className="wm-link" onClick={dismiss}>Read more about this site</Link>
+        <div className="wm-actions">
+          <button className="btn" onClick={dismiss}>Play</button>
+          <Link to="/about" onClick={dismiss}>About this site</Link>
+        </div>
       </div>
     </div>
   );

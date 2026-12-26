@@ -1,29 +1,9 @@
 .guide {
-  box-sizing: border-box;
-  width: calc(100% - 2rem);
-  max-width: 680px;
-  margin: 2rem auto 0;
-  padding: 1.5rem;
-  background: rgba(15, 10, 20, 0.92);
-  border-radius: 10px;
-  color: rgba(255, 255, 255, 0.82);
-  font-family: Arial, sans-serif;
-  font-size: 0.95rem;
-  line-height: 1.65;
-  text-align: left;
+  padding: 0.75rem 1.5rem;
 }
 
-.guide h2 {
-  color: #f0b840;
-  font-family: 'Upheaval', Arial, sans-serif;
-  font-size: 1.2rem;
-  font-weight: normal;
-}
-
-.guide p + h2 {
-  margin-top: 1.4rem;
-}
-
-.guide p {
-  margin-top: 0.6rem;
+@media (max-width: 720px) {
+  .guide {
+    padding: 0.75rem;
+  }
 }

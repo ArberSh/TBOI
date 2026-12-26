@@ -99,5 +99,5 @@ const GUIDES = {
 };
 
 export default function GameGuide({ game }) {
-  return <section className="guide">{GUIDES[game]}</section>;
+  return <section className="guide prose">{GUIDES[game]}</section>;
 }
