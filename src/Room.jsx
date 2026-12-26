@@ -23,6 +23,7 @@ export function SiteHeader({ currentPage, current, streak }) {
 export function SiteFooter() {
   return (
     <footer className="site-footer">
+      <Link to="/boss-guide">Boss guide</Link>
       <Link to="/about">About</Link>
       <Link to="/privacy">Privacy policy</Link>
       <a className="kofi" href="https://ko-fi.com/E1E81M8I3S" target="_blank" rel="noopener noreferrer">

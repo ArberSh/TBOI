@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
       <Room>
         <article className="prose">
         <h1 className="title">Privacy Policy</h1>
-        <p>Last updated: July 2026</p>
+        <p>Last updated: December 2026</p>
 
         <section>
           <h2>Overview</h2>
@@ -24,11 +24,18 @@ export default function PrivacyPolicy() {
           <h2>Cookies</h2>
           <p>We use the following types of cookies:</p>
           <ul>
-            <li><strong>Game state cookies / localStorage</strong> — store your daily game progress locally in your browser. No personal information is sent to our servers.</li>
+            <li><strong>Game state cookies / localStorage</strong> — store your daily game progress locally in your browser. We do not ask for your name, email or an account.</li>
             <li><strong>Google Analytics cookies</strong> — help us understand how visitors use the site (page views, session duration). This data is aggregated and anonymous.</li>
             <li><strong>Google AdSense cookies</strong> — used by Google to deliver and personalize advertisements. These cookies may track browsing activity across sites to serve relevant ads.</li>
           </ul>
           <p>You can control or disable cookies through your browser settings. Disabling cookies may affect some site functionality and the relevance of ads shown.</p>
+        </section>
+
+        <section>
+          <h2>Guess the Item results</h2>
+          <p>When you play today's Guess the Item puzzle, the site saves one record in our database, hosted by Supabase. It holds the item name, the date, whether the game was started, won or lost, and the number of attempts. We use it to show what share of players solved the puzzle.</p>
+          <p>We do not add your name, email or an advertising ID to that record. Your browser keeps the record's number so the same game is not counted twice. As with any website, our hosting and database providers receive your IP address when your browser connects to them.</p>
+          <p>Boss Finder, Color Match and puzzles from the archive do not send results to this database.</p>
         </section>
 
         <section>

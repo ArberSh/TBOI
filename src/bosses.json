@@ -3,37 +3,39 @@
     "id": "monstro",
     "name": "Monstro",
     "chapters": [1],
-    "location": ["Basement", "Cellar", "Burning Basement"],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/monstro.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Monstro",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "chase",       "text": "Between big leaps, makes small hops toward the player to close distance" },
       { "type": "jump",        "text": "Launches into the air and crashes down on the player's position" },
-      { "type": "jump",        "text": "Its entire moveset: small hops to close in, then an off-screen leap aimed at the player — nothing else" },
+      { "type": "jump",        "text": "Its whole moveset is small hops, a cough of scattered shots, and an off-screen leap aimed at the player" },
       { "type": "tears_burst", "text": "The landing releases a spread of projectiles fanning outward" },
-      { "type": "tears_burst", "text": "Standing behind the landing point after its jump avoids the burst entirely" },
+      { "type": "tears_burst", "text": "The landing burst goes in every direction, so distance is the best protection" },
       { "type": "chase",       "text": "A grotesque mouth-shaped creature; one of the first bosses of the Basement" },
-      { "type": "multi_phase", "text": "Sometimes attacks with two consecutive off-screen leaps in rapid succession — the double-jump variant leaves no recovery window between the two landings" },
-      { "type": "tears_aimed", "text": "The projectile spread from each landing fires in a fixed forward-facing arc — standing behind the impact point avoids the entire burst" }
+      { "type": "multi_phase", "text": "Coughs up a large, disorganized burst of projectiles toward the player" },
+      { "type": "tears_aimed", "text": "After an off-screen leap it comes down exactly where the player is standing — keep moving until it lands" }
     ]
   },
   {
     "id": "larry_jr",
     "name": "Larry Jr.",
     "chapters": [1],
-    "location": ["Basement", "Cellar", "Burning Basement"],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/larry_jr.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Larry_Jr.",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "splits",       "text": "Its body is composed of multiple segments, each with its own HP" },
       { "type": "splits",       "text": "Hitting the body at the right junction can split it into two independent enemies" },
       { "type": "floor_hazard", "text": "Randomly drops poop while moving, cluttering the room with obstacles" },
-      { "type": "chase",        "text": "Chases the player around the room with no projectile attacks" },
-      { "type": "chase",        "text": "Each split-off piece continues chasing independently — one threat becomes several" },
+      { "type": "chase",        "text": "Wanders in the four cardinal directions, turning at walls and obstacles — no projectile attacks" },
+      { "type": "chase",        "text": "Each split-off piece keeps moving on its own — one threat becomes several" },
       { "type": "splits",       "text": "A segmented worm from the Basement; multiple copies can be present in a fight from the start" },
-      { "type": "floor_hazard", "text": "Each dropped poop pile is permanent — repeated splits compound the clutter, progressively shrinking navigable space" },
+      { "type": "floor_hazard", "text": "Destroys any poop it bumps into and turns away from it, so its path is hard to predict" },
       { "type": "multi_phase",  "text": "Body segments trailing the head all deal contact damage — the entire chain is a threat, not just the leading piece" }
     ]
   },
@@ -45,6 +47,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/duke_of_flies.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Duke_of_Flies",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "orbit",   "text": "The spawned flies orbit around it, physically blocking the player's shots" },
       { "type": "flight",  "text": "Hovers diagonally around the room, never touching the floor" },
@@ -61,10 +64,11 @@
     "name": "Gemini",
     "alt_names": ["Steven"],
     "chapters": [1],
-    "location": ["Basement", "Cellar", "Burning Basement"],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/gemini.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Gemini",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "tears_aimed", "text": "A smaller second body fires projectiles at the player while tethered" },
       { "type": "tears_aimed", "text": "Killing the large body first leaves only the fast-charging small body" },
@@ -72,18 +76,19 @@
       { "type": "charge",      "text": "If the small body detaches, it charges furiously with high momentum" },
       { "type": "multi_phase", "text": "The fight changes based on which of the two bodies is killed first" },
       { "type": "charge",      "text": "A conjoined twin boss from the Basement — two bodies, one fight" },
-      { "type": "multi_phase", "text": "Staying near the large body keeps the tether taut, preventing the small body from gaining the slack needed to begin charging independently" },
+      { "type": "multi_phase", "text": "Killing the small body first changes nothing about how the large body behaves" },
       { "type": "chase",       "text": "The small body's momentum during a charge carries it into walls and back — its ricochet trajectory can catch players who dodge into corners" }
     ]
   },
   {
     "id": "pin",
     "name": "Pin",
-    "chapters": [1, 2, 3, 4, 6],
-    "location": ["Cellar", "Caves", "Catacombs", "Flooded Caves", "Depths", "Necropolis", "Dank Depths", "Womb", "Utero", "Scarred Womb", "The Chest"],
+    "chapters": [1],
+    "location": ["Cellar"],
     "image": "/images/items/boss-portraits/boss-portraits/pin.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Pin",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "explosive",    "text": "Can partially surface to fire a single red Ipecac shot before diving back under" },
       { "type": "floor_hazard", "text": "Spends most of the fight underground, surfacing only to strike" },
@@ -92,7 +97,7 @@
       { "type": "tears_burst",  "text": "Longer leaps fire diagonal projectiles on takeoff and mid-air" },
       { "type": "jump",         "text": "A worm-like boss that stays burrowed between attacks; one of the most widely-distributed bosses in the game" },
       { "type": "tears_aimed",  "text": "Targets the player's current position at the moment of launching from underground — moving immediately after hearing the burrowing sound shifts the surface point" },
-      { "type": "explosive",    "text": "The Ipecac shot has a pronounced arc; it always detonates ahead of and below the player's position at firing time, not at the player's feet" }
+      { "type": "explosive",    "text": "After the Ipecac shot, it always jumps out from the same spot where it went under" }
     ]
   },
   {
@@ -103,16 +108,17 @@
     "image": "/images/items/boss-portraits/boss-portraits/famine.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Famine",
     "dlc": "rebirth",
+    "intro": 5,
     "is_harbinger": true,
     "hints": [
-      { "type": "tears_aimed", "text": "The charging head also spits shots at the player during its passes" },
+      { "type": "tears_aimed", "text": "The severed head stops now and then to fire a spread of three shots" },
       { "type": "charge",      "text": "Charges across the room at high speed" },
-      { "type": "charge",      "text": "In phase two the severed head makes repeated horizontal charge passes" },
+      { "type": "charge",      "text": "In phase two only the head remains, and it drifts slowly toward the player" },
       { "type": "multi_phase", "text": "Loses its lower body at half health, fundamentally changing how it moves" },
-      { "type": "summons",     "text": "Spawns flies throughout the fight" },
+      { "type": "summons",     "text": "Spawns Pooters, with up to two alive at once" },
       { "type": "multi_phase", "text": "First of the four Horsemen — a gaunt rider whose horse is destroyed midway through the fight" },
       { "type": "chase",       "text": "The horizontal charges always run the full room width — never curving, angling, or cutting the path short" },
-      { "type": "summons",     "text": "Fly spawns continue through both phases; the severed head must still be dodged while clearing persistent minions at the same time" }
+      { "type": "summons",     "text": "Any Pooters caught in the path of a charge are killed by it" }
     ]
   },
   {
@@ -123,6 +129,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/peep.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Peep",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "orbit",        "text": "Detached parts bounce diagonally off walls forever, invulnerable, dealing contact damage — they do not fire" },
       { "type": "spawns_creep", "text": "Periodically oozes yellow creep puddles that deal contact damage" },
@@ -138,10 +145,11 @@
     "id": "chub",
     "name": "Chub",
     "chapters": [2],
-    "location": ["Caves", "Catacombs", "Flooded Caves"],
+    "location": ["Caves", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/chub.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Chub",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "charge",  "text": "Charges in a straight line when aligned cardinally with the player" },
       { "type": "charge",  "text": "Her own charges can run over and kill the Chargers she spawned" },
@@ -161,6 +169,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/widow.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Widow",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "spawns_creep", "text": "Leaves a white creep puddle at each landing point" },
       { "type": "jump",         "text": "Makes large leaps across the room toward the player" },
@@ -168,7 +177,7 @@
       { "type": "summons",      "text": "Spawns a Sack on each landing; up to three alive at once" },
       { "type": "summons",      "text": "Can spit spiders directly at the player" },
       { "type": "spawns_creep", "text": "A spider-like boss; white creep and persistent Sacks define the late-fight arena" },
-      { "type": "floor_hazard", "text": "Creep puddles from each landing are permanent — the arena shrinks progressively as each jump deposits another contaminated zone" },
+      { "type": "floor_hazard", "text": "She can crush her own Spiders and Sacks by landing on them" },
       { "type": "splits",       "text": "Killing Sacks releases additional spiders — the minions themselves compound the hazard on death" }
     ]
   },
@@ -180,14 +189,15 @@
     "image": "/images/items/boss-portraits/boss-portraits/gurdy.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Gurdy",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "tears_burst", "text": "Fires a spread of 5 projectiles in a wide arc" },
       { "type": "tears_burst", "text": "Can direct the spread in multiple directions — but never directly behind herself" },
       { "type": "summons",     "text": "Spawns Pooters during the fight" },
       { "type": "summons",     "text": "Spawns pairs of weak Attack Flies behind herself" },
       { "type": "summons",     "text": "Also summons pairs of Boils in front of herself" },
-      { "type": "tears_burst", "text": "A large stationary creature anchored to the top of the Caves room — the only boss that never moves" },
-      { "type": "tears_aimed", "text": "Positioning directly along the bottom wall is safer — the spread fires from its mouth and cannot reach directly behind it" },
+      { "type": "tears_burst", "text": "A large stationary creature anchored in the upper middle of a Caves boss room" },
+      { "type": "tears_aimed", "text": "She fires below her and to her sides, but never when the player is behind her" },
       { "type": "multi_phase", "text": "The Pooters, Attack Flies, and Boils each behave differently after spawn — managing three simultaneous enemy types with different movement patterns defines the late-fight challenge" }
     ]
   },
@@ -199,6 +209,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/gurdy_jr.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Gurdy_Jr.",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "charge",     "text": "Charges at the player, bouncing off walls and obstacles until losing momentum" },
       { "type": "jump",       "text": "Jumps and fires a ring of 8 tears in all directions on landing" },
@@ -207,17 +218,18 @@
       { "type": "summons",    "text": "Spawns a Pooter during the fight" },
       { "type": "charge",     "text": "A smaller, mobile version of a Caves boss; trades immobility for charge-and-leap aggression" },
       { "type": "tears_ring",  "text": "The 8-projectile ring is tied to the landing, not a stationary cooldown — the jump arc is the reliable telegraph for when to dodge outward" },
-      { "type": "multi_phase", "text": "Charge momentum varies with room size — in smaller rooms, wall ricochets are more frequent and the path becomes significantly harder to predict" }
+      { "type": "multi_phase", "text": "Below half health, she uses her charge attack continuously" }
     ]
   },
   {
     "id": "chad",
     "name": "C.H.A.D.",
     "chapters": [2],
-    "location": ["Caves", "Catacombs", "Flooded Caves"],
+    "location": ["Caves", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/chad.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/C.H.A.D.",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "charge",      "text": "Charges in a straight line when aligned cardinally with the player" },
       { "type": "charge",      "text": "The smaller it gets, the faster and more frequent its charges become" },
@@ -226,7 +238,7 @@
       { "type": "summons",     "text": "Spawns Suckers to assist in the fight" },
       { "type": "multi_phase", "text": "A large creature from the Caves similar to another boss; uniquely, dealing damage actively makes it more dangerous" },
       { "type": "chase",       "text": "At minimum size, it moves almost continuously with near-zero pause between attacks — the fight shifts from clear dodge-windows to near-constant pressure" },
-      { "type": "summons",     "text": "Suckers fire single aimed projectiles; managing them while continuously dodging charges requires staying in motion and never committing to a corner" }
+      { "type": "summons",     "text": "Suckers arrive one or two at a time, so the room fills up while the charges continue" }
     ]
   },
   {
@@ -237,6 +249,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_hollow.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Hollow",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "flight",       "text": "Flies diagonally around the room, bouncing off walls" },
       { "type": "splits",       "text": "Splits into smaller copies when its segments take damage" },
@@ -252,10 +265,11 @@
     "id": "monstro_ii",
     "name": "Monstro II",
     "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "location": ["Depths", "Dank Depths"],
     "image": "/images/items/boss-portraits/boss-portraits/monstro_ii.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Monstro_II",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "chase",      "text": "Also hops toward the player between off-screen leaps" },
       { "type": "laser",      "text": "Fires a horizontal Brimstone beam when the player is to its left or right" },
@@ -271,10 +285,11 @@
     "id": "gish",
     "name": "Gish",
     "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "location": ["Depths", "Dank Depths"],
     "image": "/images/items/boss-portraits/boss-portraits/gish.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Gish",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "explosive",    "text": "Fires an arcing black Ipecac shot that leaves a large black creep puddle on impact" },
       { "type": "spawns_creep", "text": "First landing creates a large black creep puddle that persists for the entire fight" },
@@ -282,7 +297,7 @@
       { "type": "jump",         "text": "Leaps off-screen and lands on the player's position twice in a row" },
       { "type": "summons",      "text": "Second landing spawns Clots" },
       { "type": "spawns_creep", "text": "A tar-like creature from the Depths; covers the floor with permanent black creep, making the arena shrink over time" },
-      { "type": "summons",      "text": "Clots spawned on the second landing leave additional creep puddles when they die — minion deaths compound the creep coverage throughout the fight" },
+      { "type": "summons",      "text": "No more than two Clots can be alive at once" },
       { "type": "jump",         "text": "Both landings target the player's position — repositioning between the two jumps shifts where the second cluster of Clots appears" }
     ]
   },
@@ -290,10 +305,11 @@
     "id": "mom",
     "name": "Mom",
     "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "location": ["Depths", "Necropolis", "Dank Depths", "Mausoleum", "Gehenna"],
     "image": "/images/items/boss-portraits/boss-portraits/mom.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mom",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "swipe",       "text": "A hand reaches in from a doorway to deal contact damage" },
       { "type": "swipe",       "text": "An eye pokes out from a doorway — it does not fire, but deals contact damage" },
@@ -301,18 +317,19 @@
       { "type": "multi_phase", "text": "Foot, hand, eye, and flesh attacks can arrive from different walls in rapid succession" },
       { "type": "summons",     "text": "A piece of flesh extends from a doorway and spawns an enemy into the room" },
       { "type": "stomp",       "text": "Only her limbs and eye are ever visible — she operates the entire room as her arena" },
-      { "type": "chase",       "text": "Each limb attack independently targets Isaac's current position when it initiates — foot, hand, and eye each track separately before striking" },
-      { "type": "summons",     "text": "The flesh tendril from a doorway deposits a random floor enemy native to the current chapter — the spawned type is not fixed between attempts" }
+      { "type": "chase",       "text": "The hand only reaches out when Isaac is standing near a door" },
+      { "type": "summons",     "text": "The flesh in the doorway can spawn many kinds of enemy, with at most three alive at once" }
     ]
   },
   {
     "id": "mega_satan",
     "name": "Mega Satan",
     "chapters": [6],
-    "location": ["The Chest", "The Dark Room"],
+    "location": ["The Chest", "Dark Room"],
     "image": "/images/items/boss-portraits/boss-portraits/mega_satan.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mega_Satan",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "invincible",   "text": "Three separate invulnerable summon phases trigger as its HP depletes" },
       { "type": "floor_hazard", "text": "Slams its fists into the ground to create expanding rings of fissures" },
@@ -332,6 +349,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/pestilence.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Pestilence",
     "dlc": "rebirth",
+    "intro": 5,
     "is_harbinger": true,
     "hints": [
       { "type": "explosive",    "text": "Fires Ipecac-style shots that leave additional green creep puddles on impact" },
@@ -340,8 +358,8 @@
       { "type": "summons",      "text": "Summons Chargers and Spitties during the fight (up to four at once)" },
       { "type": "summons",      "text": "Second phase spawns Attack Flies instead of ground-based enemies" },
       { "type": "spawns_creep", "text": "Second of the four Horsemen — a plague rider whose entire offense revolves around green creep and disease, found in Chapter 2" },
-      { "type": "multi_phase",  "text": "The phase transition occurs at exactly half health with no visual animation — movement speed halves and fire rate doubles in the same instant" },
-      { "type": "tears_burst",  "text": "Phase 2 Spitties fire projectiles in short rapid bursts, contrasting with the contact-charge behavior of the Chargers they replace" }
+      { "type": "multi_phase",  "text": "The head explodes to begin the second phase, and the body keeps fighting without it" },
+      { "type": "tears_burst",  "text": "Its own Ipecac explosions can kill the Chargers and Spitties it summoned" }
     ]
   },
   {
@@ -352,6 +370,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/war.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/War",
     "dlc": "rebirth",
+    "intro": 5,
     "is_harbinger": true,
     "hints": [
       { "type": "explosive",   "text": "Flies off-screen and drops five Troll Bombs before returning from the side" },
@@ -372,6 +391,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/death.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Death_(Boss)",
     "dlc": "rebirth",
+    "intro": 5,
     "is_harbinger": true,
     "hints": [
       { "type": "effect",      "text": "Uses a time-slowing ability that reduces the player's movement speed for a brief window" },
@@ -380,7 +400,7 @@
       { "type": "homing",      "text": "Spawns large projectile weapons along the walls that accelerate toward the player after a brief delay" },
       { "type": "summons",     "text": "After dismounting, occasionally spawns armored enemies — the horse keeps charging even after the rider is defeated" },
       { "type": "summons",     "text": "Fourth and final Horseman — a grim reaper figure; his scythes and horse remain threats even after he falls, found in Chapter 4" },
-      { "type": "effect",      "text": "The time-slow creates a distinctive screen vignette alongside the movement penalty — one of the few boss abilities that alters both visual presentation and physics simultaneously" },
+      { "type": "effect",      "text": "The slowing effect is the same one Isaac gets from The Hourglass item" },
       { "type": "multi_phase", "text": "After dismounting, the horse charges at three distinct heights — low, mid, and high — each pass targeting a different vertical lane" }
     ]
   },
@@ -388,10 +408,11 @@
     "id": "the_fallen",
     "name": "The Fallen",
     "chapters": [1, 2, 3, 4, 5],
-    "location": ["Any chapter including Sheol — special boss room"],
+    "location": ["Basement", "Cellar", "Burning Basement", "Caves", "Catacombs", "Flooded Caves", "Depths", "Necropolis", "Dank Depths", "Womb", "Utero", "Scarred Womb", "Sheol"],
     "image": "/images/items/boss-portraits/boss-portraits/the_fallen.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Fallen",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "chase",       "text": "Moves in cardinal directions, pursuing the player between attacks" },
       { "type": "laser",       "text": "After taking damage, fires Brimstone lasers in all four cardinal directions simultaneously" },
@@ -406,18 +427,19 @@
   {
     "id": "mega_maw",
     "name": "Mega Maw",
-    "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "chapters": [2],
+    "location": ["Caves", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/mega_maw.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mega_Maw",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "tears_burst", "text": "Fires disorganized bursts of red projectiles outward, similar to an early-game boss" },
       { "type": "tears_burst", "text": "Has no phase changes — the same attacks throughout, with no HP-based escalation" },
       { "type": "tears_ring",  "text": "Releases expanding rings of fire projectiles that rotate as they spread outward" },
       { "type": "multi_phase", "text": "Can release two rings simultaneously rotating in opposite directions, or a single larger ring" },
       { "type": "summons",     "text": "Spits out a Hopper enemy below itself" },
-      { "type": "tears_ring",  "text": "A large stationary creature from the Depths; combines burst fire, rotating flame rings, and a minion" },
+      { "type": "tears_ring",  "text": "A large stationary creature from the Caves; combines burst fire, rotating flame rings, and a minion" },
       { "type": "summons",     "text": "The Hopper it spawns appears directly below Mega Maw's fixed position and begins jumping erratically around the room immediately" }
     ]
   },
@@ -425,17 +447,18 @@
     "id": "the_gate",
     "name": "The Gate",
     "chapters": [3],
-    "location": ["Necropolis", "Dank Depths"],
+    "location": ["Depths", "Dank Depths"],
     "image": "/images/items/boss-portraits/boss-portraits/the_gate.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Gate",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "laser",       "text": "When two or more Leapers are alive, charges up and fires a Brimstone laser that bends to connect through each one" },
       { "type": "tears_ring",  "text": "Fires expanding rings of projectiles that rotate clockwise or counter-clockwise" },
       { "type": "tears_ring",  "text": "Can fire a ring of 11 projectiles straight outward in all directions simultaneously" },
       { "type": "summons",     "text": "Spawns Leaper enemies that land anywhere in the room and immediately attack" },
       { "type": "summons",     "text": "Up to four Leapers can be alive at once" },
-      { "type": "laser",       "text": "A large stationary posthumous creature from the Necropolis — its signature laser hunts the player through its own minions" },
+      { "type": "laser",       "text": "A large stationary creature from the Depths — its signature laser hunts the player through its own minions" },
       { "type": "multi_phase", "text": "The fight has no HP-based escalation — The Gate fires at the same rate and speed at low HP as at full HP; difficulty is determined by Leaper count, not damage phases" }
     ]
   },
@@ -447,6 +470,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_cage.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Cage",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "spawns_creep", "text": "Landing creates a grey creep puddle and sends out lines of rock waves" },
       { "type": "jump",         "text": "Leaps off-screen and tries to land near the player, predicting their movement" },
@@ -454,7 +478,7 @@
       { "type": "tears_burst",  "text": "Fires multiple streams of projectiles in a spiral pattern" },
       { "type": "summons",      "text": "Spawns a Vis that fires Brimstone lasers" },
       { "type": "jump",         "text": "A large rolling creature from the Depths; its predictive leap, spiral fire, and Vis minion combine for a chaotic fight" },
-      { "type": "floor_hazard", "text": "Rock waves from each landing travel outward in four cardinal directions and briefly persist — they layer on top of the creep puddle to make the impact point temporarily impassable from multiple angles" },
+      { "type": "floor_hazard", "text": "Each landing sends out four or five lines of rock waves on top of the creep puddle, so the impact point is dangerous from several angles" },
       { "type": "tears_burst",  "text": "The spiral fire pattern rotates continuously as shots expand outward — the outer ring moves faster than the inner, creating a weaving spread rather than a static pattern" }
     ]
   },
@@ -466,6 +490,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_adversary.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Adversary",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "effect", "text": "Temporarily dims the room during the fight — a localized darkness effect, not a permanent run curse" },
       { "type": "laser",  "text": "Fires a Brimstone laser toward the player in any cardinal direction" },
@@ -485,6 +510,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_husk.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Husk",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "flight",      "text": "Floats around the room like a flying boss, but considerably faster" },
       { "type": "tears_burst", "text": "Fires a spray of projectiles outward, similar to a well-known early boss" },
@@ -493,7 +519,7 @@
       { "type": "summons",     "text": "Also spawns spiders during the fight" },
       { "type": "flight",      "text": "A decayed, skeletal flying boss from the Catacombs — the posthumous counterpart of a Chapter 1 boss" },
       { "type": "orbit",       "text": "The orbiting flies drift in loose, variable paths rather than maintaining a tight ring — the shot-blocking coverage is irregular rather than uniform" },
-      { "type": "tears_burst", "text": "The spray pattern is visually identical to the Duke of Flies' burst attack — an intentional identifier that The Husk is that boss's posthumous counterpart" }
+      { "type": "tears_burst", "text": "Its spray of shots is like Monstro’s, but with fewer projectiles" }
     ]
   },
   {
@@ -504,11 +530,12 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_wretched.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Wretched",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "spawns_creep", "text": "Leaves a large white creep puddle at each landing point" },
       { "type": "jump",         "text": "Makes large leaps across the room toward the player" },
       { "type": "jump",         "text": "Every landing simultaneously creates creep, fires a projectile ring, and spawns minions" },
-      { "type": "tears_ring",   "text": "Fires a ring of 8 projectiles outward on each landing — unlike its Chapter 2 counterpart" },
+      { "type": "tears_ring",   "text": "Fires a ring of 8 projectiles outward on each landing — unlike its Chapter 1 counterpart" },
       { "type": "summons",      "text": "Spawns spiders and larger spider enemies on landing" },
       { "type": "spawns_creep", "text": "A skeletal spider-like boss from the Catacombs — a deadlier version of a Chapter 1 alternate boss" },
       { "type": "summons",      "text": "Spawns full spiders and Trites rather than Widow's Sacks — the minion type is a direct distinguishing marker from its Chapter 1 counterpart" },
@@ -519,17 +546,18 @@
     "id": "teratoma",
     "name": "Teratoma",
     "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "location": ["Utero"],
     "image": "/images/items/boss-portraits/boss-portraits/teratoma.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Teratoma",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "splits",       "text": "Splits into smaller copies when damaged" },
       { "type": "splits",       "text": "Undergoes three splitting stages — large into medium, medium into small" },
       { "type": "summons",      "text": "The smallest fragments spawn spiders on death, adding persistent hazards at the end of the fight" },
       { "type": "chase",        "text": "Slowly bounces off walls, pursuing the player by contact" },
       { "type": "chase",        "text": "Each smaller form moves noticeably faster than the last" },
-      { "type": "summons",      "text": "A blob-like creature from the Womb with no projectile attacks at all — pure contact pressure and spider spawns" },
+      { "type": "summons",      "text": "A blob-like creature from the Utero with no projectile attacks at all — pure contact pressure and spider spawns" },
       { "type": "floor_hazard", "text": "The smallest fragments bounce rapidly off walls at sharp angles — by the final stage the room is filled with fast-moving collision threats from multiple directions simultaneously" },
       { "type": "multi_phase",  "text": "Each of the three splitting stages moves noticeably faster than the last — the fight's pace escalates continuously from the opening split through to the final fragments" }
     ]
@@ -542,6 +570,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/lokii.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Lokii",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "teleport",    "text": "Teleports to random positions around the room" },
       { "type": "teleport",    "text": "Consists of two completely independent halves — both act simultaneously, effectively doubling every attack" },
@@ -561,6 +590,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_bloat.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Bloat",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "orbit",        "text": "Two eyeballs are already bouncing around the room at fight-start — unlike similar bosses, they were never attached during combat" },
       { "type": "spawns_creep", "text": "Creates pools of red creep throughout the fight" },
@@ -580,6 +610,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/mama_gurdy.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mama_Gurdy",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "floor_hazard", "text": "Creates temporary spikes that appear in random locations around the room" },
       { "type": "spawns_creep", "text": "Spews large projectiles that leave slowing orange creep on impact" },
@@ -594,11 +625,12 @@
   {
     "id": "moms_heart",
     "name": "Mom's Heart",
-    "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "chapters": [3, 4],
+    "location": ["Womb", "Utero", "Scarred Womb", "Mausoleum", "Gehenna"],
     "image": "/images/items/boss-portraits/boss-portraits/moms_heart.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mom%27s_Heart",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "invincible",  "text": "Periodically retreats upward and becomes invulnerable, firing diagonal rotating projectile lines while out of reach" },
       { "type": "laser",       "text": "In its final phase, fires four diagonal Brimstone lasers that rotate around the room" },
@@ -618,6 +650,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/it_lives.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/It_Lives",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "invincible",  "text": "Retreats upward periodically, becoming invulnerable, and fires four rotating diagonal lines of red projectiles while hidden" },
       { "type": "tears_ring",  "text": "Fires expanding rings of projectiles outward" },
@@ -625,7 +658,7 @@
       { "type": "summons",     "text": "From the very first phase, spawns multi-headed creatures and segmented worms not native to this floor — Polycephalus and Fistula" },
       { "type": "summons",     "text": "Later phases spawn boss-tier enemies — a segmented worm, a splitting blob, and armored knights" },
       { "type": "multi_phase", "text": "The evolved form of Mom's Heart — appears in the same room only after 11+ victories over its predecessor" },
-      { "type": "laser",       "text": "Fires a Brimstone beam toward Isaac's position in later phases — an attack not present in its predecessor that differentiates the two fights" },
+      { "type": "laser",       "text": "Fights exactly like its predecessor — only the enemies it spawns are different" },
       { "type": "invincible",  "text": "The invulnerable retreat fires the same rotating diagonal projectile lines as its predecessor, but the minion pool during those windows includes boss-tier enemies" }
     ]
   },
@@ -637,15 +670,16 @@
     "image": "/images/items/boss-portraits/boss-portraits/satan.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Satan",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
-      { "type": "stomp",       "text": "A later flying form slams the ground at the player's last position — stomps arrive sequentially and persist briefly" },
-      { "type": "laser",       "text": "Fires two Brimstone lasers simultaneously that curve apart, leaving a navigable gap between them" },
+      { "type": "stomp",       "text": "In the last stage only his feet are seen, stomping one after the other where the player just stood" },
+      { "type": "laser",       "text": "Fires two Brimstone lasers from his hands that curve toward each other, leaving a gap in the middle" },
       { "type": "laser",       "text": "Also fires a single downward Brimstone beam from its mouth" },
       { "type": "tears_burst", "text": "Fires two rapid consecutive projectile spreads toward the player in quick succession" },
       { "type": "multi_phase", "text": "The fight begins by spawning a lesser demon flanked by Kamikaze Leeches that must be killed before the main boss descends" },
-      { "type": "multi_phase", "text": "The lord of Sheol — a three-stage fight: a demonic herald, a descending statue, and a final flying form" },
+      { "type": "multi_phase", "text": "The lord of Sheol — a three-stage fight: a demonic herald, a statue come to life, and a final pair of stomping feet" },
       { "type": "summons",     "text": "The Phase 1 herald is flanked by two Kamikaze Leeches that rush Isaac immediately on spawn — they must be dealt with before the main descent begins" },
-      { "type": "flight",      "text": "The third form abandons the ground entirely, hovering and sweeping across the room — a stark contrast to the grounded statue form that preceded it" }
+      { "type": "flight",      "text": "Kamikaze Leeches keep spawning in the last stage, and his own stomps can kill them — which also hurts him" }
     ]
   },
   {
@@ -656,13 +690,14 @@
     "image": "/images/items/boss-portraits/boss-portraits/isaac_boss.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Isaac_(Boss)",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "homing",      "text": "Some projectile groups curve back toward the boss after their initial outward travel, creating a double-pass threat" },
       { "type": "flight",      "text": "Grows angelic wings in the final phase and begins dashing toward the player's position" },
-      { "type": "laser",       "text": "Calls down diagonal beam strikes at random positions around the room" },
+      { "type": "laser",       "text": "Calls down beams of light at random positions around the room" },
       { "type": "tears_ring",  "text": "Fires many lines of projectiles outward in all directions simultaneously" },
       { "type": "summons",     "text": "Summons Angelic Babies in pairs during the fight" },
-      { "type": "multi_phase", "text": "A weeping child in the Cathedral — the penultimate boss of the divine path, reached only with the Polaroid" },
+      { "type": "multi_phase", "text": "A weeping child found at the end of the Cathedral" },
       { "type": "tears_ring",  "text": "The projectile lines in later phases number in the dozens simultaneously — the safe gaps between them become very narrow at a distance from the origin" },
       { "type": "homing",      "text": "Some projectile groups curve back inward after their initial outward travel — a double-pass pattern that catches players who repositioned to one side to dodge the first wave" }
     ]
@@ -676,6 +711,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/blue_baby_boss.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/%3F%3F%3F_(Boss)",
     "dlc": "rebirth",
+    "intro": 5,
     "hints": [
       { "type": "orbit",      "text": "Summons flies that orbit it, blocking the player's shots and limiting safe approach angles" },
       { "type": "tears_burst","text": "Fires pairs of projectile lines — one straight, one homing — expanding outward together" },
@@ -695,6 +731,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_lamb.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Lamb",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "splits",      "text": "At half health, permanently splits into a head and a body — each half then acts completely independently" },
       { "type": "explosive",   "text": "Unleashes Ipecac-style bursts of projectiles in random directions throughout the fight" },
@@ -714,6 +751,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/hush.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Hush",
     "dlc": "afterbirth",
+    "intro": 5,
     "hints": [
       { "type": "laser",        "text": "In its final sub-phase, fires laser beams from its eyes that leave trails of blue creep along the floor" },
       { "type": "tears_ring",   "text": "Fires rotating rings of projectiles with varying gaps and spacing" },
@@ -733,15 +771,16 @@
     "image": "/images/items/boss-portraits/boss-portraits/delirium.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Delirium",
     "dlc": "afterbirth+",
+    "intro": 5,
     "hints": [
       { "type": "teleport",    "text": "Teleports more frequently and attacks faster as its health decreases" },
       { "type": "explosive",   "text": "Also fires Ipecac-style projectiles in all directions from its base form" },
       { "type": "tears_ring",  "text": "In its base form, fires rings of projectiles in slow expanding rotations" },
       { "type": "multi_phase", "text": "Periodically transforms into other bosses encountered during the run, fully inheriting their attack patterns" },
-      { "type": "summons",     "text": "The transformation pool draws from most bosses defeated during the current run — not all categories of bosses are included" },
-      { "type": "multi_phase", "text": "A shapeshifting abomination in The Void — the post-endgame boss requiring completion of two separate chapter-6 endings" },
-      { "type": "teleport",    "text": "Teleports after every transformation before the inherited attacks begin — the next boss form is not revealed until after the repositioning teleport completes" },
-      { "type": "explosive",   "text": "The base form fires Ipecac shots in four cardinal directions rather than a random scatter — the angles are fixed, though the arcs still produce creep on impact" }
+      { "type": "summons",     "text": "It can turn into bosses met earlier in the run, but keeps its own health when it does" },
+      { "type": "multi_phase", "text": "A shapeshifting abomination that waits in The Void" },
+      { "type": "teleport",    "text": "In rare cases it turns into two or even three bosses at once" },
+      { "type": "explosive",   "text": "Its white projectile patterns overlap and never stop for the whole fight" }
     ]
   },
   {
@@ -752,6 +791,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/dogma.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Dogma",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "laser",       "text": "Fires rays that appear harmless for a moment before snapping into lethal lasers — timing the dodge window is key" },
       { "type": "laser",       "text": "Also fires a static Brimstone beam that bends to track the player's position" },
@@ -759,7 +799,7 @@
       { "type": "tears_ring",  "text": "Fires radial bursts of 8 projectiles; lingering in their auras triggers additional beam strikes" },
       { "type": "multi_phase", "text": "Transforms from a TV-attached form into a winged orb resembling an Ophanim when its first form is destroyed" },
       { "type": "charge",      "text": "A divine entity in the Home floor — Phase 1 is anchored to a television that must be targeted directly; Phase 2 takes flight" },
-      { "type": "tears_ring",  "text": "The 8-projectile radial burst in Phase 2 is preceded by a brief bright flash — approximately one second of warning before the burst expands" },
+      { "type": "tears_ring",  "text": "In Phase 2, summons a ball of light whose harmless spinning rays stop and turn into damaging beams" },
       { "type": "invincible",  "text": "In Phase 1, only the television the boss is attached to can be damaged — the body itself is fully invulnerable until the TV is destroyed" }
     ]
   },
@@ -772,6 +812,7 @@
     "image_missing": true,
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Beast",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "charge",      "text": "Charges across the side-scrolling arena at the player, pushing the screen forward while stalagmites and stalactites advance from both sides" },
       { "type": "laser",       "text": "After inhaling rings of fire, fires a massive Brimstone-like beam covering the bottom and middle portions of the screen" },
@@ -791,6 +832,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/mother.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mother",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "homing",      "text": "Fires trailing waves of projectiles that weave across the arena and eventually home in on the player" },
       { "type": "invincible",  "text": "Retreats upward periodically, becoming invulnerable, and summons a massive horde of walking enemies that march toward her position" },
@@ -798,7 +840,7 @@
       { "type": "tears_burst", "text": "Throws a knife downward that emits horizontal projectiles while traveling, then bursts into a radial spray on hitting the wall" },
       { "type": "summons",     "text": "Ground slams simultaneously release projectile streams and spawn Small Maggots" },
       { "type": "multi_phase", "text": "A massive maternal boss from the Corpse — Phase 1 pins her to the ceiling; Phase 2 tears her loose to pursue the player" },
-      { "type": "invincible",  "text": "In Phase 1, it clings to the ceiling — only upward-angled shots can reach the suspended form; standard horizontal fire passes underneath" },
+      { "type": "invincible",  "text": "In Phase 1, her face and both hands can all be attacked to damage her" },
       { "type": "homing",      "text": "The wave projectiles don't home immediately — they travel in loose arcs that gradually bend toward Isaac's position over their full flight distance" }
     ]
   },
@@ -810,6 +852,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/lil_blub.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Lil_Blub",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "jump",        "text": "Once damaged sufficiently, starts leaping toward the player and firing bursts of arcing projectiles on landing" },
       { "type": "jump",        "text": "Below 25% HP, chains 3–5 consecutive jumps while firing in all cardinal and diagonal directions on each landing" },
@@ -829,6 +872,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/wormwood.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Wormwood",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "floor_hazard", "text": "Spends most of the fight in pits underground, surfacing only to attack" },
       { "type": "multi_phase",  "text": "At 33% HP, repeatedly stabs the ground at the player's position 3–6 times, permanently creating new pits that shrink the safe arena" },
@@ -848,6 +892,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/reap_creep.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Reap_Creep",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "floor_hazard", "text": "In the final form, slams against the walls to dislodge rock projectiles and spiders from the ceiling" },
       { "type": "laser",        "text": "Final form also fires a single wide Brimstone laser with a moderate charge-up time" },
@@ -863,10 +908,11 @@
     "id": "tuff_twins",
     "name": "Tuff Twins",
     "chapters": [2],
-    "location": ["Mines", "Ashpit"],
+    "location": ["Mines"],
     "image": "/images/items/boss-portraits/boss-portraits/tuff_twins.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Tuff_Twins",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "invincible",   "text": "Armored head segments are immune to all non-explosive damage — only explosives can destroy the rock casing" },
       { "type": "chase",        "text": "Roams the room randomly like a segmented worm; becomes progressively faster as more armor is destroyed" },
@@ -882,10 +928,11 @@
     "id": "the_rainmaker",
     "name": "The Rainmaker",
     "chapters": [1],
-    "location": ["Downpour", "Dross"],
+    "location": ["Downpour"],
     "image": "/images/items/boss-portraits/boss-portraits/the_rainmaker.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Rainmaker",
     "dlc": "repentance",
+    "intro": 5,
     "hints": [
       { "type": "effect",      "text": "Defeating it stops rain that was falling throughout the entire fight" },
       { "type": "chase",       "text": "Follows the player while twirling and accumulating hovering projectiles, then releases them in an 8-way radial burst" },
@@ -900,11 +947,12 @@
   {
     "id": "blighted_ovum",
     "name": "Blighted Ovum",
-    "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "chapters": [1],
+    "location": ["Cellar"],
     "image": "/images/items/boss-portraits/boss-portraits/blighted_ovum.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Blighted_Ovum",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",   "text": "Suture, the ghost half, is completely invulnerable throughout — it can only die when its physical counterpart Contusion is defeated first" },
       { "type": "laser",        "text": "Suture fires a horizontal Brimstone laser whenever Isaac is to its left or right" },
@@ -913,17 +961,18 @@
       { "type": "tears_ring",   "text": "Defeating Contusion triggers a burst of tears from both bodies simultaneously before Suture expires" },
       { "type": "chase",        "text": "Contusion does not fully pause between attacks — it slows to base speed rather than stopping, keeping pressure continuous" },
       { "type": "laser",        "text": "Suture's laser fires strictly horizontally — vertical separation from the ghost is the reliable safe position while hunting Contusion" },
-      { "type": "multi_phase",  "text": "A two-bodied Womb boss: Suture is a floating invulnerable ghost with a Brimstone laser; Contusion is its physical creep-trailing chaser — the ghost can't be targeted directly" }
+      { "type": "multi_phase",  "text": "A two-bodied Cellar boss: Suture is a floating invulnerable ghost with a Brimstone laser; Contusion is its physical creep-trailing chaser — the ghost can't be targeted directly" }
     ]
   },
   {
     "id": "fistula",
     "name": "Fistula",
-    "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "chapters": [2],
+    "location": ["Caves", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/fistula.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Fistula",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "splits",      "text": "The large form splits into four medium copies on death — not two, making the first split the most sudden escalation in the fight" },
       { "type": "multi_phase", "text": "Each medium form in turn splits into two small forms — the fight can escalate from one body to eight active pieces across two splitting stages" },
@@ -932,17 +981,18 @@
       { "type": "splits",      "text": "Each successive size tier moves noticeably faster than the last — the small forms are difficult to track individually in a crowded room" },
       { "type": "summons",     "text": "Chargers spawned on small-form death persist after all pieces are gone — the encounter extends if they aren't cleared alongside the final fragments" },
       { "type": "multi_phase", "text": "All forms deal one full heart of contact damage regardless of size — a small fragment is as punishing as the original large body" },
-      { "type": "chase",       "text": "A giant Womb blob that fragments across three splitting stages (1 → 4 → up to 8); no ranged attacks at any stage makes it a pure crowd-navigation fight" }
+      { "type": "chase",       "text": "A giant blob from the Caves that breaks apart in stages (1 → 4 → up to 8); no ranged attacks at any stage makes it a pure crowd-navigation fight" }
     ]
   },
   {
     "id": "polycephalus",
     "name": "Polycephalus",
-    "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "chapters": [2],
+    "location": ["Catacombs"],
     "image": "/images/items/boss-portraits/boss-portraits/polycephalus.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Polycephalus",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Completely invulnerable while underground — only briefly vulnerable during and immediately after surfacing to attack" },
       { "type": "floor_hazard","text": "Burrows and follows the player's position underground before choosing where to surface — moving after hearing the burrow sound shifts the emergence point" },
@@ -951,7 +1001,7 @@
       { "type": "summons",     "text": "Can surface to summon a Round Worm rather than firing projectiles — the worm persists in the room after re-burrowing" },
       { "type": "invincible",  "text": "The post-attack vulnerability window is brief and collapses quickly — pre-aimed shots are more reliable than reactive ones" },
       { "type": "tears_aimed", "text": "The spread-of-3 surface attack aims at Isaac's position at the moment of emergence — moving between the burrow sound and the surface shifts the spread direction" },
-      { "type": "floor_hazard","text": "A multi-headed burrowing worm from the Womb; its four distinct surface attacks — cluster, spread, 8-way ring, or Round Worm summon — are chosen at random each emergence" }
+      { "type": "floor_hazard","text": "A multi-headed burrowing worm from the Catacombs; it has four surface attacks — cluster, spread, 8-way ring, or Round Worm summon" }
     ]
   },
   {
@@ -962,6 +1012,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/loki.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Loki",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "teleport",    "text": "Teleports to a new position before each attack — never charges or chases; repositioning is its only form of movement" },
       { "type": "tears_aimed", "text": "Fires three consecutive 4-shot volleys: first cardinal, then diagonal, then cardinal again — the three-volley sequence is fixed, not random" },
@@ -977,10 +1028,11 @@
     "id": "mask_of_infamy",
     "name": "Mask of Infamy",
     "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "location": ["Necropolis"],
     "image": "/images/items/boss-portraits/boss-portraits/mask_of_infamy.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mask_of_Infamy",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "The mask is completely invulnerable in Phase 1 — only the Heart of Infamy can take damage" },
       { "type": "charge",      "text": "When Isaac crosses the mask's cardinal axis, it charges directly at him — the Heart actively retreats while the mask actively pursues" },
@@ -989,26 +1041,27 @@
       { "type": "invincible",  "text": "In Phase 2, the crack on the mask's back is the only stated damage target — the fight's Phase 2 challenge is staying behind the mask as it moves faster" },
       { "type": "chase",       "text": "The Heart actively moves away from Isaac while the mask moves toward him — the two halves work in opposition, making it difficult to isolate the Heart" },
       { "type": "charge",      "text": "In Phase 2, the mask charges more aggressively without the Heart to coordinate around — the fight becomes a pure back-targeting exercise" },
-      { "type": "multi_phase", "text": "A two-component boss from the Depths: an indestructible front-facing mask escorts a shootable Heart — destroying the Heart exposes a crack on the mask's back" }
+      { "type": "multi_phase", "text": "A two-component boss from the Necropolis: an indestructible front-facing mask escorts a shootable Heart — destroying the Heart exposes a crack on the mask's back" }
     ]
   },
   {
     "id": "daddy_long_legs",
     "name": "Daddy Long Legs",
-    "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "chapters": [4],
+    "location": ["Utero"],
     "image": "/images/items/boss-portraits/boss-portraits/daddy_long_legs.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Daddy_Long_Legs",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "stomp",       "text": "Raises its head off-screen and stomps the ground 4 times at Isaac's position in succession, then slams the head down firing 8 projectiles outward in all directions" },
-      { "type": "invincible",  "text": "The head hangs stationary and invulnerable during most of the fight — the 4 limbs (2 hands, 2 legs) used for stomps are the primary damage targets" },
+      { "type": "invincible",  "text": "The head hangs in place between attacks and cannot be hurt while it is raised — the stomping limbs can be shot too" },
       { "type": "stomp",       "text": "Also performs a mass stomp: raises the head making it invulnerable, then stomps 4 random room locations; in Repentance, one stomp always targets Isaac's position" },
       { "type": "summons",     "text": "Spits out 2–3 Spiders during the fight — its own stomp and slam attacks can kill them" },
       { "type": "tears_ring",  "text": "The head-slam at the end of the targeted stomp sequence fires 8 projectiles outward in all directions" },
       { "type": "tears_aimed", "text": "The targeted stomp sequence aims at Isaac's position at each individual stomp — moving between stomps shifts subsequent landing points" },
       { "type": "summons",     "text": "Has 2 hands and 2 legs; each limb is used exactly once per stomp sequence — tracking which limbs have struck indicates when the slam is coming" },
-      { "type": "invincible",  "text": "A massive spider boss from the Depths whose body hangs suspended and can only slam horizontally at the room's center — the dangling limbs are the primary damage targets throughout" }
+      { "type": "invincible",  "text": "A massive spider boss from the Utero whose body hangs from above; its stomping limbs can be shot to damage it" }
     ]
   },
   {
@@ -1019,6 +1072,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/carrion_queen.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Carrion_Queen",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Only the flesh segment on its behind is vulnerable — all other contact points are invulnerable, requiring positional play to deal any damage" },
       { "type": "charge",      "text": "Charges in a straight line when Isaac aligns with it cardinally — destroys its own Red Poop obstacles during charges" },
@@ -1033,30 +1087,32 @@
   {
     "id": "triachnid",
     "name": "Triachnid",
-    "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "chapters": [4],
+    "location": ["Utero", "Scarred Womb"],
     "image": "/images/items/boss-portraits/boss-portraits/triachnid.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Triachnid",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "spawns_creep", "text": "Every stomp landing deposits a permanent white creep puddle — both attack types progressively coat the arena with slowing hazards" },
       { "type": "stomp",        "text": "Stomps the ground 3 times at Isaac's position in succession, each leaving white creep, then slams its head down to the room center firing 8 white projectiles outward" },
       { "type": "stomp",        "text": "Also performs a mass stomp: strikes 3 random room locations each leaving white creep; in Repentance one stomp always targets Isaac's position" },
       { "type": "tears_ring",   "text": "The head-slam fires 8 white projectiles outward; occasionally fires only 4 cardinal projectiles with a larger creep puddle instead" },
-      { "type": "invincible",   "text": "The head hangs stationary and invulnerable between attacks — the limbs used for stomping are the primary damage targets throughout" },
+      { "type": "invincible",   "text": "The head hangs in place between attacks and cannot be hurt while it is raised — the stomping limbs can be shot too" },
       { "type": "spawns_creep", "text": "Unlike its cousin, stomps 3 times (not 4) in the targeted attack, and slams its head to the room center rather than along a horizontal plane" },
       { "type": "tears_aimed",  "text": "The targeted stomp sequence aims at Isaac's position at each individual stomp — moving between stomps shifts subsequent landing points, but each creep puddle stays permanently" },
-      { "type": "summons",      "text": "A cousin of a Depths spider-boss — same stomp-and-slam structure but every attack leaves white slowing creep, the head slams center (not horizontal), and Trites replace Spiders" }
+      { "type": "summons",      "text": "A cousin of another Utero spider-boss — the same stomp-and-slam structure, but its stomps leave white slowing creep and the head slams the center of the room" }
     ]
   },
   {
     "id": "dark_one",
     "name": "Dark One",
     "chapters": [2],
-    "location": ["Catacombs", "Caves", "Flooded Caves"],
+    "location": ["Catacombs"],
     "image": "/images/items/boss-portraits/boss-portraits/dark_one.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Dark_One",
-    "dlc": "afterbirth",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "effect",      "text": "Temporarily dims the room, applying the Curse of Darkness effect for a period — a fight-specific condition, not a run curse" },
       { "type": "laser",       "text": "Fires a Brimstone laser directly downward when Isaac is positioned below it" },
@@ -1071,11 +1127,12 @@
   {
     "id": "scolex",
     "name": "Scolex",
-    "chapters": [2],
-    "location": ["Flooded Caves"],
+    "chapters": [4],
+    "location": ["Womb", "Scarred Womb"],
     "image": "/images/items/boss-portraits/boss-portraits/scolex.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Scolex",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Only the blinking tail segment can take damage — all other body parts are invulnerable, requiring precise targeting during the brief surface windows" },
       { "type": "jump",        "text": "Leaps toward Isaac from underground, dealing contact damage, then immediately re-burrows at the landing point" },
@@ -1090,30 +1147,32 @@
   {
     "id": "the_haunt",
     "name": "The Haunt",
-    "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "chapters": [1],
+    "location": ["Cellar"],
     "image": "/images/items/boss-portraits/boss-portraits/the_haunt.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Haunt",
-    "dlc": "afterbirth",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Completely invulnerable in Phase 1 — can only be harmed after all three accompanying Lil' Haunts are defeated" },
-      { "type": "summons",     "text": "Three Lil' Haunts orbit it initially; they go corporeal and chase Isaac one at a time in sequence, never all at once" },
+      { "type": "summons",     "text": "Three Lil' Haunts circle it at first; one attacks alone, and when it dies the other two join the chase" },
       { "type": "multi_phase", "text": "After all three Lil' Haunts are eliminated, the boss dashes to the upper wall and begins moving left and right along it for the rest of the fight" },
       { "type": "laser",       "text": "In Phase 2, fires a straight Brimstone laser directly downward" },
       { "type": "tears_aimed", "text": "Also fires a spread of 5 blood shots downward in Phase 2" },
-      { "type": "summons",     "text": "The three Lil' Haunts activate sequentially — only after each is defeated does the next go corporeal, compressing the fight into three distinct minion-clearance windows" },
+      { "type": "summons",     "text": "Defeating the first Lil' Haunt wakes the other two, so save room to dodge a pair" },
       { "type": "charge",      "text": "If Isaac stands near the upper wall in Phase 2, the boss dashes horizontally toward him — an incentive to attack from below rather than the same elevation" },
-      { "type": "invincible",  "text": "A ghost-like boss that hides behind three sequentially-corporeal minions; once the last Lil' Haunt falls, it retreats to hug the ceiling and attacks from above with lasers and spreads" }
+      { "type": "invincible",  "text": "A ghost-like boss that hides behind three small ghosts; once the last one falls, it hugs the top wall and attacks from above with lasers and spreads" }
     ]
   },
   {
     "id": "dingle",
     "name": "Dingle",
-    "chapters": [2],
-    "location": ["Caves", "Flooded Caves"],
+    "chapters": [1],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/dingle.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Dingle",
-    "dlc": "afterbirth",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "charge",      "text": "Performs 3 long dashes toward Isaac in rapid succession, bouncing off walls and obstacles, then pauses to catch its breath" },
       { "type": "summons",     "text": "Whistles before summoning 1–3 Dip enemies, then immediately fires 3 projectiles — the whistle is the telegraph for both incoming threats" },
@@ -1128,30 +1187,32 @@
   {
     "id": "dangle",
     "name": "Dangle",
-    "chapters": [2],
-    "location": ["Mines", "Ashpit"],
+    "chapters": [1],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/dangle.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Dangle",
-    "dlc": "repentance",
+    "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "floor_hazard", "text": "Leaves a trail of slippery brown creep during each dash — the creep persists and alters player movement in affected areas" },
-      { "type": "charge",       "text": "Performs 2 long dashes toward Isaac (one fewer than its Chapter 2 counterpart), bouncing off walls, then pauses to recover" },
+      { "type": "charge",       "text": "Performs 2 long dashes toward Isaac (one fewer than its counterpart), bouncing off walls, then pauses to recover" },
       { "type": "spawns_creep", "text": "When poisoned during a dash, leaves green damaging creep instead of the standard brown slippery variety — the color marks the hazard type change" },
       { "type": "summons",      "text": "Whistles before summoning 1–3 Brownie Corns, then fires 3 projectiles — the same whistle-summon-fire sequence as its counterpart, with different summons" },
       { "type": "explosive",    "text": "Occasionally spawns a Corn Mine at the start of a dash; the mine detonates, poisoning it and triggering the green creep behavior for that pass" },
       { "type": "charge",       "text": "The slippery brown creep lingers post-dash — both boss and Isaac slide on it, making subsequent movement in that area unpredictable" },
-      { "type": "tears_aimed",  "text": "The 3-shot fire after summoning aims directly at Isaac's position when triggered — identical firing mechanic to its Chapter 2 counterpart" },
-      { "type": "floor_hazard", "text": "The alt-Chapter 2 counterpart of a poop-themed boss — distinguished by slippery brown creep, 2-dash attacks instead of 3, and a self-poisoning Corn Mine mechanic that switches creep to green" }
+      { "type": "tears_aimed",  "text": "The 3-shot fire after summoning is aimed at Isaac — identical to its counterpart's attack" },
+      { "type": "floor_hazard", "text": "A corn-covered relative of another poop-themed boss — distinguished by slippery brown creep, 2 dashes instead of 3, and a self-poisoning Corn Mine that switches its creep to green" }
     ]
   },
   {
     "id": "rag_man",
     "name": "Rag Man",
     "chapters": [1],
-    "location": ["Basement", "Cellar", "Burning Basement"],
+    "location": ["Cellar", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/rag_man.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Rag_Man",
     "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "summons",     "text": "Throws its own head at Isaac; the head rolls across the floor and transforms into a Ragling enemy, up to 4 alive at once" },
       { "type": "homing",      "text": "Fires 1, 3, or 5 homing projectiles at Isaac in quick succession — the count varies between volleys" },
@@ -1166,11 +1227,12 @@
   {
     "id": "gurglings",
     "name": "Gurglings",
-    "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "chapters": [1],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/gurglings.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Gurglings",
-    "dlc": "afterbirth",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "charge",       "text": "Each rushes toward Isaac when aligned cardinally, leaving a trail of red creep until hitting a wall" },
       { "type": "spawns_creep", "text": "The red creep trail from each rush persists — repeated dashes from two independent bodies progressively contaminate the room" },
@@ -1179,17 +1241,18 @@
       { "type": "spawns_creep", "text": "No projectile attacks — all offense is contact damage during dashes and from accumulated flies" },
       { "type": "summons",      "text": "Attack Flies persist between wall impacts and cluster in areas frequently struck by Gurgling dashes" },
       { "type": "chase",        "text": "Between dashes, both wander the room independently — their uncorrelated paths mean they can approach from opposite directions simultaneously" },
-      { "type": "floor_hazard", "text": "A pair of small gurgling creatures from the Womb — always fought together, launching simultaneous independent cardinal dashes that trail red creep and spawn flies on wall impact" }
+      { "type": "floor_hazard", "text": "A pair of small gurgling creatures from the Basement — always fought together, launching independent cardinal dashes that trail red creep and spawn flies on wall impact" }
     ]
   },
   {
     "id": "brownie",
     "name": "Brownie",
-    "chapters": [2],
-    "location": ["Mines", "Ashpit"],
+    "chapters": [3],
+    "location": ["Depths", "Necropolis", "Dank Depths"],
     "image": "/images/items/boss-portraits/boss-portraits/brownie.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Brownie",
-    "dlc": "repentance",
+    "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",   "text": "At approximately 25% health, degrades into a fully functional Dangle with separate HP — the fight isn't over when it looks nearly dead" },
       { "type": "summons",       "text": "Spawns Corns when taking damage — a single Corn each hit, or occasionally a group at once from larger damage events" },
@@ -1198,17 +1261,18 @@
       { "type": "jump",          "text": "Twirls and jumps 4–6 times around the room, creating a brown creep puddle at each landing and tossing projectiles randomly between jumps" },
       { "type": "charge",        "text": "The spinning dash bounces off walls and finishes with a fart that pushes Isaac back — sometimes leaves brown creep and spawns Corn Mines during the spin" },
       { "type": "summons",       "text": "Corn Mines spawned during the sliding attack can detonate and poison it mid-pass, causing it to leave damaging green creep for the rest of that slide" },
-      { "type": "multi_phase",   "text": "A poop boss from the alt-Chapter 2 floors — self-heals by running over its own Brownie Corn spawns, and ends its life as a Dangle when near death" }
+      { "type": "multi_phase",   "text": "A poop boss from the Depths — self-heals by running over its own Brownie Corn spawns, and ends its life as a Dangle when near death" }
     ]
   },
   {
     "id": "little_horn",
     "name": "Little Horn",
-    "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "chapters": [1],
+    "location": ["Basement", "Cellar", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/little_horn.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Little_Horn",
     "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "floor_hazard",  "text": "Creates pitfalls beneath itself to reposition around the room — the pitfalls persist briefly and deal damage if Isaac steps in them" },
       { "type": "explosive",     "text": "Throws troll bombs or mega troll bombs into created pitfalls — the bombs pop up near Isaac's current position rather than where they were thrown" },
@@ -1224,10 +1288,11 @@
     "id": "mr_fred",
     "name": "Mr. Fred",
     "chapters": [4],
-    "location": ["Womb", "Utero"],
+    "location": ["Womb", "Scarred Womb"],
     "image": "/images/items/boss-portraits/boss-portraits/mr_fred.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mr._Fred",
-    "dlc": "afterbirth",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "summons",      "text": "Begins the fight with 4 chained Homunculi; periodically breaks one chain to release a Homunculus into the room — only one is released at a time" },
       { "type": "tears_aimed",  "text": "Fires 4 large blood projectiles in the cardinal directions — each leaves a red creep trail and bursts into a larger creep pool at the end of its range" },
@@ -1247,6 +1312,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/conquest.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Conquest",
     "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "charge",      "text": "Charges horizontally off-screen and reappears alongside 7–8 copies of itself from the opposite end — all copies share a single health bar" },
       { "type": "homing",      "text": "Fires 4 homing projectiles in the cardinal directions" },
@@ -1262,10 +1328,11 @@
     "id": "mega_fatty",
     "name": "Mega Fatty",
     "chapters": [2],
-    "location": ["Caves", "Catacombs", "Flooded Caves"],
+    "location": ["Caves", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/mega_fatty.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Mega_Fatty",
-    "dlc": "afterbirth",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "jump",        "text": "Leaps off-screen and crashes down on Isaac's position, leaving a large red creep puddle on landing" },
       { "type": "tears_aimed", "text": "Inhales, drawing Isaac and any room enemies toward it, then vomits upward — the launched projectiles rain down continuously following Isaac's movements for a short duration" },
@@ -1281,10 +1348,11 @@
     "id": "the_frail",
     "name": "The Frail",
     "chapters": [2],
-    "location": ["Ashpit"],
+    "location": ["Catacombs", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/the_frail.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Frail",
-    "dlc": "repentance",
+    "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "Phase 1 mimics Pin's burrowing behavior but with reduced accuracy — it generally overshoots or undershoots Isaac's position rather than landing precisely" },
       { "type": "invincible",   "text": "Invulnerable while underground in both phases — only damageable during and immediately after surfacing to attack" },
@@ -1293,7 +1361,7 @@
       { "type": "tears_burst",  "text": "The jump attack in Phase 2 fires 4 diagonal projectiles that each split into 4 more mid-travel — short jumps spawn no projectiles; long jumps produce a double burst" },
       { "type": "spawns_creep", "text": "The tail-first Phase 2 attack releases a burst of white projectiles in all directions, each leaving small white creep puddles where they land" },
       { "type": "invincible",   "text": "Like its counterpart, re-enters underground from the same spot it emerged after most Phase 2 attacks — tracking the entry point narrows the search for the blinking vulnerable segment" },
-      { "type": "laser",        "text": "A two-phase burrowing worm from the alt-Chapter 2 floors — Phase 1 is an inaccurate Pin-imitation; Phase 2 reveals a skeletal form with Brimstone lasers and splitting projectiles" }
+      { "type": "laser",        "text": "A two-phase burrowing worm from the Catacombs — Phase 1 is an inaccurate Pin-imitation; Phase 2 reveals a skeletal form with Brimstone lasers and splitting projectiles" }
     ]
   },
   {
@@ -1304,6 +1372,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/hornfel.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Hornfel",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "Rides a minecart along tracks connecting all four boss doors, appearing from a random door each attack — movement is confined to the track system" },
       { "type": "explosive",    "text": "Throws 1–2 bombs during passes; occasionally throws 3 Brimstone Bombs that resemble mines with delayed detonation" },
@@ -1323,6 +1392,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/singe.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Singe",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "explosive",    "text": "Charges erratically toward Isaac or toward a spiked rock, creating an explosion on impact — short jumps help it close distance before detonating" },
       { "type": "floor_hazard", "text": "The large explosion attack — which occurs exactly twice during the fight after hitting HP thresholds — creates a cross-shaped pit on landing and spawns an additional spiked rock" },
@@ -1337,11 +1407,12 @@
   {
     "id": "sisters_vis",
     "name": "Sisters Vis",
-    "chapters": [5],
-    "location": ["Sheol"],
+    "chapters": [3],
+    "location": ["Depths", "Necropolis", "Dank Depths"],
     "image": "/images/items/boss-portraits/boss-portraits/sisters_vis.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Sisters_Vis",
-    "dlc": "repentance",
+    "dlc": "afterbirth+",
+    "intro": 7,
     "hints": [
       { "type": "laser",        "text": "After each rolling attack, fires a Mega Blast laser in the cardinal direction closest to Isaac — the laser occasionally sweeps back and forth in a wide arc" },
       { "type": "spawns_creep", "text": "The two sisters leave different creep trails during rolls: one leaves green, the other leaves brown — the trail color identifies which sister is rolling" },
@@ -1357,10 +1428,11 @@
     "id": "the_heretic",
     "name": "The Heretic",
     "chapters": [3],
-    "location": ["Gehenna"],
+    "location": ["Mausoleum"],
     "image": "/images/items/boss-portraits/boss-portraits/the_heretic.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Heretic",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Completely invulnerable in Phase 1 while incorporeal — only becomes vulnerable after all summoned Fanatics and their resulting Pacers and Gushers are defeated" },
       { "type": "summons",     "text": "Five shielded Exorcists summon the boss from a pentagram and then transform into Fanatics — the Exorcists must be cleared before the boss can be engaged at all" },
@@ -1375,11 +1447,12 @@
   {
     "id": "the_visage",
     "name": "The Visage",
-    "chapters": [2],
-    "location": ["Mines", "Ashpit"],
+    "chapters": [3],
+    "location": ["Gehenna"],
     "image": "/images/items/boss-portraits/boss-portraits/the_visage.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Visage",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "The chain connecting the mask and heart must be destroyed first — severing it separates both components and changes each one's behavior entirely for the rest of the fight" },
       { "type": "invincible",   "text": "In Phase 2, the freed mask can only be damaged by explosions, piercing shots, or direct hits to its exposed back — conventional frontal attacks have no effect" },
@@ -1394,11 +1467,12 @@
   {
     "id": "the_pile",
     "name": "The Pile",
-    "chapters": [2, 3, 4],
-    "location": ["Caves", "Depths", "Womb"],
+    "chapters": [2, 3],
+    "location": ["Necropolis", "Ashpit"],
     "image": "/images/items/boss-portraits/boss-portraits/the_pile.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Pile",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "tears_burst",  "text": "Burrows underground, reappears rapidly near Isaac, and fires a spread of 5 bone projectiles — this sequence repeats 3 times consecutively before any other attack" },
       { "type": "summons",      "text": "Generates spike walls in all four cardinal directions that start at the room's edges and move inward toward the boss — summoned obstacles, not fired projectiles" },
@@ -1414,10 +1488,11 @@
     "id": "the_shell",
     "name": "The Shell",
     "chapters": [2],
-    "location": ["Mines"],
+    "location": ["Ashpit"],
     "image": "/images/items/boss-portraits/boss-portraits/the_shell.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Shell",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Normally invulnerable — only explosives can damage armor segments; each segment requires 15 explosive damage to strip its bony exterior" },
       { "type": "flight",      "text": "Flies diagonally around the room identically to The Hollow; if Isaac is near the head, the trajectory veers slightly toward him" },
@@ -1432,11 +1507,12 @@
   {
     "id": "turdlings",
     "name": "Turdlings",
-    "chapters": [2],
-    "location": ["Mines", "Ashpit"],
+    "chapters": [1],
+    "location": ["Basement", "Burning Basement"],
     "image": "/images/items/boss-portraits/boss-portraits/turdlings.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Turdlings",
-    "dlc": "repentance",
+    "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "charge",       "text": "Each rushes toward Isaac when aligned cardinally, leaving a trail of slippery brown creep until hitting a wall" },
       { "type": "spawns_creep", "text": "The slippery brown creep persists after each rush — two independent bodies launching repeated dashes progressively cover the floor" },
@@ -1455,7 +1531,8 @@
     "location": ["Caves", "Catacombs", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/rag_mega.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Rag_Mega",
-    "dlc": "afterbirth",
+    "dlc": "afterbirth+",
+    "intro": 7,
     "hints": [
       { "type": "orbit",       "text": "Spawns with 3 immune Purple Balls that orbit it as a protective shield — the balls block shots and cannot be damaged by normal means" },
       { "type": "multi_phase", "text": "Each time approximately 25% of its HP is lost, one orbiting Purple Ball breaks off and begins chasing Isaac — this happens up to 3 times" },
@@ -1470,11 +1547,12 @@
   {
     "id": "the_stain",
     "name": "The Stain",
-    "chapters": [3],
-    "location": ["Depths", "Necropolis", "Dank Depths"],
+    "chapters": [2],
+    "location": ["Caves", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/the_stain.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Stain",
-    "dlc": "repentance",
+    "dlc": "afterbirth",
+    "intro": 7,
     "hints": [
       { "type": "invincible",   "text": "Burrows underground whenever Isaac is out of range — invulnerable while submerged, and continues tracking Isaac's movements underground before surfacing to attack" },
       { "type": "tears_ring",   "text": "Fires two successive volleys in all directions: the first starts fast and slows down; the second starts slow and speeds up — both volleys from the same surface window" },
@@ -1483,7 +1561,7 @@
       { "type": "invincible",   "text": "Only vulnerable for a brief window immediately after performing an attack — the rest of the fight it is either burrowed and invincible or mid-transition" },
       { "type": "floor_hazard", "text": "Tracks Isaac's position underground before choosing a surface point — emergence is not random but follows the player's movement while submerged" },
       { "type": "tears_ring",   "text": "The two speed-opposing volleys require different dodging approaches — the slow-then-fast second volley becomes more dangerous at close range as it accelerates after passing" },
-      { "type": "summons",      "text": "A burrowing boss from the Depths — its two-speed all-directional volley pair, tendrils leaving red creep, and movement-tracking underground behavior distinguish it from simpler burrowing bosses" }
+      { "type": "summons",      "text": "A burrowing boss from the Caves — its two-speed all-directional volleys, tendrils leaving red creep, and underground tracking set it apart from simpler burrowing bosses" }
     ]
   },
   {
@@ -1493,7 +1571,8 @@
     "location": ["Catacombs", "Flooded Caves"],
     "image": "/images/items/boss-portraits/boss-portraits/the_forsaken.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Forsaken",
-    "dlc": "repentance",
+    "dlc": "afterbirth",
+    "intro": 6,
     "hints": [
       { "type": "invincible",  "text": "Completely incorporeal while any Bony is alive — Isaac's tears pass straight through it in this state, making direct fire useless until Bonies are eliminated" },
       { "type": "laser",       "text": "Fires 3 Brimstone lasers in triangular directions with one laser always pointing opposite to Isaac's position, then rotates all three just over 180 degrees" },
@@ -1507,11 +1586,12 @@
   {
     "id": "rotgut",
     "name": "Rotgut",
-    "chapters": [3],
-    "location": ["Mausoleum", "Gehenna"],
+    "chapters": [4],
+    "location": ["Corpse"],
     "image": "/images/items/boss-portraits/boss-portraits/rotgut.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Rotgut",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "Three completely separate phases: a stationary face, an interior crawl-space maggot, and a floating heart — each phase has different attacks and mechanics with no overlap" },
       { "type": "tears_ring",   "text": "Phase 1 fires expanding rings of 8 projectiles rotating clockwise and counterclockwise alternately, along with a constant fanning wave alternating above and below the boss" },
@@ -1531,6 +1611,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/baby_plum.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Baby_Plum",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "orbit",        "text": "Floats slowly toward Isaac and tries to maintain a specific orbiting distance around him throughout the fight" },
       { "type": "tears_burst",  "text": "Spits projectiles diagonally while propelling herself backward and bouncing off walls — takes increased knockback from all sources during this attack; contains scattered larger projectiles dealing a full heart of damage" },
@@ -1546,10 +1627,11 @@
     "id": "big_horn",
     "name": "Big Horn",
     "chapters": [2],
-    "location": ["Caves", "Catacombs", "Flooded Caves"],
+    "location": ["Caves", "Flooded Caves", "Catacombs"],
     "image": "/images/items/boss-portraits/boss-portraits/big_horn.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Big_Horn",
-    "dlc": "repentance",
+    "dlc": "afterbirth+",
+    "intro": 7,
     "hints": [
       { "type": "floor_hazard", "text": "Spawns 2–3 holes in the floor from which its arms emerge to attack — arm attacks and head attacks alternate throughout the fight" },
       { "type": "explosive",    "text": "Arms throw single or triple Troll Bombs at Isaac; the echo attack sends bombs into empty holes, causing hands to re-emerge from those holes throwing the same bomb type" },
@@ -1569,6 +1651,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/chimera.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Chimera",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "At approximately 50% HP, makes a final charge then permanently separates into two independent entities — a head and a body — each with distinct attack patterns" },
       { "type": "spawns_creep", "text": "Phase 1: as it builds speed, a persistent green creep trail forms — the faster it moves, the more of the arena it covers" },
@@ -1588,6 +1671,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/clutch.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Clutch",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "invincible",  "text": "Completely immune to damage while possessing a Clickety Clack — only vulnerable during the brief window when switching hosts or when all Clickety Clacks are eliminated and it is ejected" },
       { "type": "summons",     "text": "Spawns with 3 Clickety Clacks as possession vessels; non-possessed ones are shielded; a dead Clickety Clack leaves a purple fire that periodically fires bone projectiles" },
@@ -1607,6 +1691,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/colostomia.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Colostomia",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "explosive",    "text": "Phase 1 slide attack leaves trails of explosive gas — the slide repeats until approximately 40% of the room floor is covered" },
       { "type": "floor_hazard", "text": "Butt Bomb detonations ignite gas clouds, causing chain explosions across covered floor area — the bombs and accumulated gas form a combined mine system" },
@@ -1626,6 +1711,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/clog.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Clog",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "floor_hazard", "text": "Spins to cause the room's water to circulate clockwise or counterclockwise — Isaac, Drips, Bombs, and Pickups are all caught in the current; negated by flight ability" },
       { "type": "tears_ring",   "text": "Fires 4 spiraling projectile lines in two variants: slow with small gaps or fast with large gaps — gap size inversely relates to speed" },
@@ -1641,10 +1727,11 @@
     "id": "great_gideon",
     "name": "Great Gideon",
     "chapters": [2],
-    "location": ["Mines"],
+    "location": ["Mines", "Ashpit"],
     "image": "/images/items/boss-portraits/boss-portraits/great_gideon.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Great_Gideon",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "Has no health bar — the fight consists of 6 enemy waves that must each be fully cleared; the boss deactivates like a Stone Grimace after all waves are defeated" },
       { "type": "chase",        "text": "Periodically performs a vacuum that pulls Isaac, all enemies, and projectiles toward it — contact during the vacuum deals damage to Isaac" },
@@ -1659,11 +1746,12 @@
   {
     "id": "min_min",
     "name": "Min-Min",
-    "chapters": [3],
-    "location": ["Mausoleum"],
+    "chapters": [1],
+    "location": ["Downpour"],
     "image": "/images/items/boss-portraits/boss-portraits/min_min.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Min-Min",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "orbit",        "text": "Builds an orbital ring of up to 4 Willos in Phase 1; once at capacity, the Willos periodically fire 3 projectiles outward in a coordinated burst" },
       { "type": "summons",      "text": "Continuously spits out individual Willos to replenish the ring — the coordinated burst fires continuously even if individual Willos have been killed" },
@@ -1678,11 +1766,12 @@
   {
     "id": "the_matriarch",
     "name": "The Matriarch",
-    "chapters": [2],
-    "location": ["Caves", "Catacombs"],
+    "chapters": [4],
+    "location": ["Womb", "Scarred Womb"],
     "image": "/images/items/boss-portraits/boss-portraits/the_matriarch.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Matriarch",
-    "dlc": "repentance",
+    "dlc": "afterbirth+",
+    "intro": 7,
     "hints": [
       { "type": "multi_phase",  "text": "Four distinct phases: Phase 1 spawns Fistulas from damage thresholds, Phase 2 rapidly spawns short-lived Fistuloids, Phase 3 uses only direct attacks, Phase 4 transforms into a charging Chub" },
       { "type": "summons",      "text": "Continuously spawns Fistuloids up to 4 at once — only 1 chases Isaac at a time; others orbit and occasionally fire; a large blood projectile can kill the active chaser" },
@@ -1691,7 +1780,7 @@
       { "type": "tears_ring",   "text": "The Chubber jump attack launches 8 Chubber projectiles in all directions, which then rebound back toward the boss — the returning shots create hazard in the space between Isaac and the boss" },
       { "type": "summons",      "text": "Phase 1 spawns 2 small Fistulas after 140 damage, then 2 more every 100 damage afterward — the Fistula count in the arena grows throughout Phase 1" },
       { "type": "spawns_creep", "text": "A large blood projectile fires toward Isaac leaving red creep — can kill the actively chasing Fistuloid if it is in the path" },
-      { "type": "tears_aimed",  "text": "A multi-phase cave boss that spawns Fistulas on taking damage, fires Fistuloid swarms in Phase 2, and transforms into a Chub in Phase 4 — the Chubber orbit-back mechanic distinguishes her from other summon bosses" }
+      { "type": "tears_aimed",  "text": "A multi-phase Womb boss that spawns Fistulas on taking damage, sends out Fistuloid swarms in Phase 2, and transforms into a Chub in Phase 4" }
     ]
   },
   {
@@ -1702,6 +1791,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_scourge.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Scourge",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "homing",       "text": "Primary attack is a large fast cluster projectile that homes slightly on Isaac — on wall impact it explodes into projectiles, green creep, and maggots; below 50% HP fires 3 smaller clusters instead" },
       { "type": "floor_hazard", "text": "Embeds a single tendril into a wall, then drags it along the wall surface, shooting projectiles, creep, and maggots out of the wall as it sweeps" },
@@ -1721,6 +1811,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_siren.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Siren",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "summons",      "text": "Charms up to 3 of Isaac's familiars, turning them against him — charmed familiars retain 60 HP and return to Isaac only when defeated" },
       { "type": "invincible",   "text": "Sinks into the floor to chase Isaac while invulnerable, leaving a trail of slowing black creep — reappears with a swipe that fires 5 projectiles" },
@@ -1740,6 +1831,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/turdlet.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Turdlet",
     "dlc": "repentance",
+    "intro": 6,
     "hints": [
       { "type": "spawns_creep", "text": "Constantly leaves a trail of slippery brown creep everywhere it moves — the entire fight area accumulates creep progressively throughout the encounter" },
       { "type": "charge",       "text": "After 7 seconds of normal movement, huddles its body and launches tail-first toward Isaac, straightening out mid-launch — transitions immediately into the spinning wall-bounce phase" },
@@ -1758,6 +1850,7 @@
     "image": "/images/items/boss-portraits/boss-portraits/the_horny_boys.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Horny_Boys",
     "dlc": "repentance",
+    "intro": 7,
     "hints": [
       { "type": "summons",     "text": "First attack in the fixed 5-attack cycle summons a Boom Fly orbited by 3 pink Eternal Fly Bombs" },
       { "type": "explosive",   "text": "Second attack juggles 3 bombs and throws them toward Isaac — can have Hot Bombs or Sad Bombs effects" },
@@ -1773,10 +1866,11 @@
     "id": "blastocyst",
     "name": "Blastocyst",
     "chapters": [4],
-    "location": ["Womb", "Utero", "Scarred Womb"],
+    "location": ["Womb", "Scarred Womb"],
     "image": "/images/items/boss-portraits/boss-portraits/blastocyst.png",
     "wiki": "https://bindingofisaacrebirth.wiki.gg/wiki/Blastocyst",
-    "dlc": "repentance",
+    "dlc": "rebirth",
+    "intro": 7,
     "hints": [
       { "type": "jump",        "text": "When the player is close, it hops in place and the instant it lands sends a disorganized burst of large projectiles in every direction" },
       { "type": "jump",        "text": "When the player is far away, it leaps off-screen entirely and crashes straight down onto their position" },

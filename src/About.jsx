@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Room, SiteFooter, SiteHeader } from './Room';
 
 export default function About() {
@@ -38,7 +39,8 @@ export default function About() {
             movement, and arena behavior — one clue at a time, without ever naming it.
             You get six guesses to identify the boss purely from its combat behavior.
             It's a test of how well you actually know each fight, not just what the
-            sprite looks like.
+            sprite looks like. To study first, read the{' '}
+            <Link to="/boss-guide">boss guide</Link>, which contains spoilers for the puzzle.
           </p>
         </section>
 
@@ -59,14 +61,16 @@ export default function About() {
           <p>
             All three games track a daily streak in your browser, and all three let
             you step backward through the last two weeks of past puzzles if you want
-            to catch up or replay a day you missed. Nothing is stored on a server tied
-            to your identity — your progress lives in your browser's local storage.
+            to catch up or replay a day you missed. Your streaks and
+            progress live in your browser's local storage. Guess the Item also sends
+            today's result to our database without your name or an account, so we can
+            show how many players solved it.
           </p>
         </section>
 
         <section>
           <h2>FAQ</h2>
-          <p><strong>Do I need an account?</strong> No. Everything runs locally in your browser.</p>
+          <p><strong>Do I need an account?</strong> No. Your progress is saved in your browser.</p>
           <p><strong>When does a new puzzle drop?</strong> Midnight UTC, every day, for all three games.</p>
           <p><strong>Will my streak survive a browser change?</strong> No — streaks and progress are stored per-browser, not per-account.</p>
           <p><strong>More games coming?</strong> We're actively adding to the boss and item pools and may add more daily modes over time.</p>

@@ -8,6 +8,7 @@ const Home          = lazy(() => import('./Home'))
 const GuessTheItem  = lazy(() => import('./GuessTheItem'))
 const BossFinder    = lazy(() => import('./BossFinder'))
 const ColorMatch    = lazy(() => import('./ColorMatch'))
+const BossGuide     = lazy(() => import('./BossGuide'))
 const PrivacyPolicy = lazy(() => import('./PrivacyPolicy'))
 const About         = lazy(() => import('./About'))
 const NotFound      = lazy(() => import('./NotFound'))
@@ -39,6 +40,7 @@ export function AppRoutes() {
           element={<Suspense fallback={null}><BossFinder /></Suspense>}
         />
         <Route path="/color-match" element={<Suspense fallback={null}><ColorMatch /></Suspense>} />
+        <Route path="/boss-guide" element={<Suspense fallback={null}><BossGuide /></Suspense>} />
         <Route path="/privacy" element={<Suspense fallback={null}><PrivacyPolicy /></Suspense>} />
         <Route path="/about" element={<Suspense fallback={null}><About /></Suspense>} />
         <Route path="*" element={<Suspense fallback={null}><NotFound /></Suspense>} />

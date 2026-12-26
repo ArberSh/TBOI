@@ -1,0 +1,90 @@
+.guide {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.guide-warning {
+  max-width: 68ch;
+  padding: 0.75rem 1rem;
+  border-left: 8px solid var(--blood);
+  background: rgba(26, 18, 16, 0.6);
+}
+
+.guide a {
+  color: var(--tear);
+}
+
+.guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.guide-nav a {
+  padding: 0.35rem 0;
+}
+
+.guide-chapter {
+  scroll-margin-top: 1rem;
+}
+
+.guide-chapter > h2 {
+  margin-top: 1rem;
+  font-family: var(--pixel);
+  font-size: 1.75rem;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+.guide-chapter > p {
+  max-width: 68ch;
+  margin-top: 0.5rem;
+}
+
+.guide-boss {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+  scroll-margin-top: 1rem;
+}
+
+.guide-boss > div {
+  grid-column: 2;
+  max-width: 68ch;
+}
+
+.guide-boss img {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.guide-boss h3 {
+  font-family: var(--pixel);
+  font-size: 1.3rem;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.guide-where {
+  color: var(--bone-dim);
+}
+
+.guide-boss ul {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+@media (max-width: 720px) {
+  .guide-boss {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .guide-boss img {
+    width: 64px;
+    height: 64px;
+  }
+}

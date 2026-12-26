@@ -23,6 +23,11 @@ export const ROUTES = {
     title: 'Color Match: Daily Binding of Isaac Color Puzzle',
     description: 'One color is missing from a Binding of Isaac item. Repaint it from memory with three sliders and see how close you got.',
   },
+  '/boss-guide': {
+    source: 'src/BossGuide.jsx',
+    title: 'Binding of Isaac Boss Guide: Where Bosses Appear and How They Fight',
+    description: 'All 94 bosses from Boss Finder by chapter: the floors they appear on, their attacks, and how each fight changes. Contains puzzle spoilers.',
+  },
   '/about': {
     source: 'src/About.jsx',
     title: 'About Isaac Arcade: How the Daily Puzzles Work',
