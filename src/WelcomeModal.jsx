@@ -14,13 +14,14 @@ export default function WelcomeModal() {
 
         <h2 className="wm-title">Welcome to Isaac Arcade</h2>
         <p className="wm-text">
-          Two free daily puzzles for <em>The Binding of Isaac</em> fans — a new
-          item and a new boss to identify every day, reset at midnight UTC.
+          Three free daily puzzles for <em>The Binding of Isaac</em> fans — a new
+          item, boss, and color challenge every day, reset at midnight UTC.
         </p>
 
         <ul className="wm-list">
           <li><strong>Guess the Item</strong> — name the daily item before it fully sharpens from a pixelated blur.</li>
           <li><strong>Boss Finder</strong> — name the daily boss from clues about how it fights, not what it looks like.</li>
+          <li><strong>Color Match</strong> — guess the daily item's real colors before they're revealed.</li>
         </ul>
 
         <p className="wm-text">Miss a day? The last two weeks are always in the archive.</p>

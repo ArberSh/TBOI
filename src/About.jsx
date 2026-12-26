@@ -12,14 +12,14 @@ export default function About() {
         <Link to="/" className="ab-back">← Back to Isaac Arcade</Link>
 
         <h1 className="ab-title">About Isaac Arcade</h1>
-        <p className="ab-updated">Two free daily puzzles for Binding of Isaac fans</p>
+        <p className="ab-updated">Three free daily puzzles for Binding of Isaac fans</p>
 
         <section className="ab-section">
           <h2 className="ab-heading">What is this?</h2>
           <p>
             Isaac Arcade is a small collection of daily browser puzzles built around
-            <em> The Binding of Isaac</em>. Instead of one big game, we run two short
-            challenges that reset every day at midnight UTC — play either one in under
+            <em> The Binding of Isaac</em>. Instead of one big game, we run three short
+            challenges that reset every day at midnight UTC — play any one in under
             a minute, or dig into the archive to catch up on days you missed.
           </p>
         </section>
@@ -48,19 +48,31 @@ export default function About() {
         </section>
 
         <section className="ab-section">
+          <h2 className="ab-heading">Color Match</h2>
+          <p>
+            Each day one color is missing from an item. Set its hue,
+            vividness and lightness with three bars (the gray area repaints
+            live as you drag) and lock in your guess to reveal the real one.
+            Scoring is computed straight from the sprite's own pixels, so
+            there's a real, objective answer behind every percentage, not a
+            vibe check.
+          </p>
+        </section>
+
+        <section className="ab-section">
           <h2 className="ab-heading">Streaks &amp; the archive</h2>
           <p>
-            Both games track a daily streak in your browser, and both let you step
-            backward through the last two weeks of past puzzles if you want to catch up
-            or replay a day you missed. Nothing is stored on a server tied to your
-            identity — your progress lives in your browser's local storage.
+            All three games track a daily streak in your browser, and all three let
+            you step backward through the last two weeks of past puzzles if you want
+            to catch up or replay a day you missed. Nothing is stored on a server tied
+            to your identity — your progress lives in your browser's local storage.
           </p>
         </section>
 
         <section className="ab-section">
           <h2 className="ab-heading">FAQ</h2>
           <p><strong>Do I need an account?</strong> No. Everything runs locally in your browser.</p>
-          <p><strong>When does a new puzzle drop?</strong> Midnight UTC, every day, for both games.</p>
+          <p><strong>When does a new puzzle drop?</strong> Midnight UTC, every day, for all three games.</p>
           <p><strong>Will my streak survive a browser change?</strong> No — streaks and progress are stored per-browser, not per-account.</p>
           <p><strong>More games coming?</strong> We're actively adding to the boss and item pools and may add more daily modes over time.</p>
         </section>

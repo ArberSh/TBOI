@@ -5,6 +5,7 @@ import ALL_BOSSES from './bosses.json';
 import firegif from './assets/fire.webp';
 import fireimg from './assets/fireimg.png';
 import DailyProgress from './DailyProgress';
+import GameGuide from './GameGuide';
 import BfIntroModal from './BfIntroModal';
 import './BossFinder.css';
 
@@ -134,12 +135,6 @@ export default function BossFinder() {
     [boss, selectedDateKey]
   );
   const earliestKey = useMemo(() => shiftDate(todayKey, -15), [todayKey]);
-
-  useEffect(() => {
-    const prev = document.title;
-    document.title = 'Boss Finder — Isaac Arcade';
-    return () => { document.title = prev; };
-  }, []);
 
   const init = loadState(todayKey);
   const [wrongGuesses, setWrongGuesses] = useState(init?.wrongGuesses ?? []);
@@ -466,12 +461,15 @@ export default function BossFinder() {
                 </button>
               )}
               <p className="bf-also-play">
-                Also try <Link className="bf-also-link" to="/">Guess The Item</Link>
+                Also try <Link className="bf-also-link" to="/guess-the-item">Guess The Item</Link>
+                {' '}and <Link className="bf-also-link" to="/color-match">Color Match</Link>
               </p>
             </div>
           )}
         </div>
       </div>
+
+      <GameGuide game="bf" />
 
       {/* ── Ko-fi ── */}
       <div className="bf-buttons-container">

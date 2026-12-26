@@ -6,6 +6,7 @@ import firegif from "./assets/fire.webp"
 import fireimg from "./assets/fireimg.png"
 import { supabase } from './supabase';
 import DailyProgress from './DailyProgress';
+import GameGuide from './GameGuide';
 import GtiIntroModal from './GtiIntroModal';
 
 const PIXEL_STEPS = [4, 8, 12, 16, 24, 32, 64];
@@ -826,6 +827,8 @@ useEffect(() => {
         </ul>
       )}
       </div>
+
+      <GameGuide game="gti" />
 
       <div className="Buttons_Container">
         <div className="gti-footer-links">

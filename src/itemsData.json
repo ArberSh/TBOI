@@ -438,7 +438,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 51,
@@ -879,7 +879,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 102,
@@ -1140,7 +1140,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 131,
@@ -1545,7 +1545,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 176,
@@ -1599,7 +1599,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 182,
@@ -1653,7 +1653,7 @@
     "difficulty": "easy",
     "type": "Familiar",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 188,
@@ -1688,7 +1688,7 @@
     "image": "/images/items/collectibles_191_3dollarbill.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -1751,7 +1751,7 @@
     "image": "/images/items/collectibles_198_box.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -1760,7 +1760,7 @@
     "image": "/images/items/collectibles_199_momskey.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -1815,7 +1815,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 206,
@@ -1833,7 +1833,7 @@
     "difficulty": "medium",
     "type": "Familiar",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 208,
@@ -1850,7 +1850,7 @@
     "image": "/images/items/collectibles_209_buttbombs.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -1868,7 +1868,7 @@
     "image": "/images/items/collectibles_211_spiderbaby.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -1877,7 +1877,7 @@
     "image": "/images/items/collectibles_212_guppyscollar.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -1931,7 +1931,7 @@
     "image": "/images/items/collectibles_218_placenta.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -1949,7 +1949,7 @@
     "image": "/images/items/collectibles_220_sadbombs.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -1959,7 +1959,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 222,
@@ -1994,7 +1994,7 @@
     "image": "/images/items/collectibles_225_gimpy.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2003,7 +2003,7 @@
     "image": "/images/items/collectibles_226_blacklotus.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2012,7 +2012,7 @@
     "image": "/images/items/collectibles_227_piggybank.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2030,7 +2030,7 @@
     "image": "/images/items/collectibles_229_monstroslung.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2066,7 +2066,7 @@
     "image": "/images/items/collectibles_233_tinyplanet.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -2093,7 +2093,7 @@
     "image": "/images/items/collectibles_237_deathstouch.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 4,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -2103,7 +2103,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 0,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 239,
@@ -2112,7 +2112,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 0,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 240,
@@ -2121,7 +2121,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 241,
@@ -2147,7 +2147,7 @@
     "image": "/images/items/collectibles_243_trinityshield.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2175,7 +2175,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 247,
@@ -2183,7 +2183,7 @@
     "image": "/images/items/collectibles_247_bffs.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2192,7 +2192,7 @@
     "image": "/images/items/collectibles_248_hivemind.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2202,7 +2202,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 250,
@@ -2210,7 +2210,7 @@
     "image": "/images/items/collectibles_250_bogobombs.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2228,8 +2228,8 @@
     "image": "/images/items/collectibles_252_littlebaggy.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 0,
+    "unlockable": true
   },
   {
     "id": 253,
@@ -2255,7 +2255,7 @@
     "image": "/images/items/collectibles_255_screw.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -2264,7 +2264,7 @@
     "image": "/images/items/collectibles_256_hotbombs.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2301,7 +2301,7 @@
     "difficulty": "hard",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 261,
@@ -2318,7 +2318,7 @@
     "image": "/images/items/collectibles_262_missingpage2.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -2345,7 +2345,7 @@
     "image": "/images/items/collectibles_266_juicysack.png",
     "difficulty": "medium",
     "type": "Familiar",
-    "quality": 1,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2355,7 +2355,7 @@
     "difficulty": "medium",
     "type": "Familiar",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 268,
@@ -2391,7 +2391,7 @@
     "difficulty": "easy",
     "type": "Familiar",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 272,
@@ -2417,7 +2417,7 @@
     "image": "/images/items/collectibles_274_bestbud.png",
     "difficulty": "easy",
     "type": "Familiar",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -2426,7 +2426,7 @@
     "image": "/images/items/collectibles_275_lilbrimstone.png",
     "difficulty": "medium",
     "type": "Familiar",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2444,7 +2444,7 @@
     "image": "/images/items/collectibles_277_lilhaunt.png",
     "difficulty": "medium",
     "type": "Familiar",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2507,7 +2507,7 @@
     "image": "/images/items/collectibles_284_d4.png",
     "difficulty": "easy",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -2516,7 +2516,7 @@
     "image": "/images/items/collectibles_285_d10.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 0,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2525,7 +2525,7 @@
     "image": "/images/items/collectibles_286_blankcard.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -2534,8 +2534,8 @@
     "image": "/images/items/collectibles_287_bookofsecrets.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 288,
@@ -2552,7 +2552,7 @@
     "image": "/images/items/collectibles_289_redcandle.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -2561,7 +2561,7 @@
     "image": "/images/items/collectibles_290_thejar.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -2580,7 +2580,7 @@
     "difficulty": "hard",
     "type": "Active",
     "quality": 4,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 293,
@@ -2589,7 +2589,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 294,
@@ -2597,8 +2597,8 @@
     "image": "/images/items/collectibles_294_butterbean.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 0,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 295,
@@ -2606,7 +2606,7 @@
     "image": "/images/items/collectibles_295_magicfingers.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2625,7 +2625,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 298,
@@ -2633,7 +2633,7 @@
     "image": "/images/items/collectibles_298_unicornstump.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2642,7 +2642,7 @@
     "image": "/images/items/collectibles_299_taurus.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2669,7 +2669,7 @@
     "image": "/images/items/collectibles_302_leo.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2687,7 +2687,7 @@
     "image": "/images/items/collectibles_304_libra.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2714,7 +2714,7 @@
     "image": "/images/items/collectibles_307_capricorn.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 4,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -2741,8 +2741,8 @@
     "image": "/images/items/collectibles_310_evesmascara.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 3,
+    "unlockable": true
   },
   {
     "id": 311,
@@ -2751,7 +2751,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 312,
@@ -2760,7 +2760,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 313,
@@ -2769,7 +2769,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 4,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 314,
@@ -2777,7 +2777,7 @@
     "image": "/images/items/collectibles_314_thunderthighs.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2786,7 +2786,7 @@
     "image": "/images/items/collectibles_315_strangeattractor.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -2795,7 +2795,7 @@
     "image": "/images/items/collectibles_316_cursedeye.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -2804,7 +2804,7 @@
     "image": "/images/items/collectibles_317_mysteriousliquid.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -2813,7 +2813,7 @@
     "image": "/images/items/collectibles_318_gemini.png",
     "difficulty": "medium",
     "type": "Familiar",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2822,8 +2822,8 @@
     "image": "/images/items/collectibles_319_cainseye.png",
     "difficulty": "easy",
     "type": "Familiar",
-    "quality": 1,
-    "unlockable": false
+    "quality": 2,
+    "unlockable": true
   },
   {
     "id": 320,
@@ -2832,7 +2832,7 @@
     "difficulty": "easy",
     "type": "Familiar",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 321,
@@ -2841,7 +2841,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 322,
@@ -2859,7 +2859,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 324,
@@ -2867,8 +2867,8 @@
     "image": "/images/items/collectibles_324_undefined.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
-    "unlockable": false
+    "quality": 2,
+    "unlockable": true
   },
   {
     "id": 325,
@@ -2877,7 +2877,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 326,
@@ -2904,7 +2904,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 329,
@@ -2912,7 +2912,7 @@
     "image": "/images/items/collectibles_329_theludovicotechnique.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -2939,8 +2939,8 @@
     "image": "/images/items/collectibles_332_lazarusrags.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 333,
@@ -2948,8 +2948,8 @@
     "image": "/images/items/collectibles_333_mind.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 4,
-    "unlockable": false
+    "quality": 3,
+    "unlockable": true
   },
   {
     "id": 334,
@@ -2957,8 +2957,8 @@
     "image": "/images/items/collectibles_334_body.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 4,
-    "unlockable": false
+    "quality": 3,
+    "unlockable": true
   },
   {
     "id": 335,
@@ -2966,8 +2966,8 @@
     "image": "/images/items/collectibles_335_soul.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 4,
-    "unlockable": false
+    "quality": 3,
+    "unlockable": true
   },
   {
     "id": 336,
@@ -2975,7 +2975,7 @@
     "image": "/images/items/collectibles_336_deadonion.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -2984,7 +2984,7 @@
     "image": "/images/items/collectibles_337_brokenwatch.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -2993,7 +2993,7 @@
     "image": "/images/items/collectibles_338_boomerang.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3002,7 +3002,7 @@
     "image": "/images/items/collectibles_339_safetypin.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3011,7 +3011,7 @@
     "image": "/images/items/collectibles_340_caffeinepill.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3075,7 +3075,7 @@
     "difficulty": "hard",
     "type": "Active",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 348,
@@ -3083,8 +3083,8 @@
     "image": "/images/items/collectibles_348_placebo.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 349,
@@ -3092,7 +3092,7 @@
     "image": "/images/items/collectibles_349_woodennickel.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -3111,7 +3111,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 352,
@@ -3119,8 +3119,8 @@
     "image": "/images/items/collectibles_352_glasscannon.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 353,
@@ -3128,7 +3128,7 @@
     "image": "/images/items/collectibles_353_bomberboy.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3164,7 +3164,7 @@
     "image": "/images/items/collectibles_357_pandorasbox.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -3173,7 +3173,7 @@
     "image": "/images/items/collectibles_358_thewiz.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -3227,7 +3227,7 @@
     "image": "/images/items/collectibles_364_friendzone.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3237,7 +3237,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 366,
@@ -3245,7 +3245,7 @@
     "image": "/images/items/collectibles_366_scatterbombs.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3263,7 +3263,7 @@
     "image": "/images/items/collectibles_368_epiphora.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3290,7 +3290,7 @@
     "image": "/images/items/collectibles_371_curseofthetower.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -3300,7 +3300,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 373,
@@ -3344,7 +3344,7 @@
     "image": "/images/items/collectibles_377_burstingsack.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3389,8 +3389,8 @@
     "image": "/images/items/collectibles_382_friendlyball.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 383,
@@ -3398,8 +3398,8 @@
     "image": "/images/items/collectibles_383_teardetonator.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 384,
@@ -3407,8 +3407,8 @@
     "image": "/images/items/collectibles_384_lilgurdy.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 385,
@@ -3416,8 +3416,8 @@
     "image": "/images/items/collectibles_385_bumbo.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 386,
@@ -3425,7 +3425,7 @@
     "image": "/images/items/collectibles_386_d12.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -3434,7 +3434,7 @@
     "image": "/images/items/collectibles_387_censer.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -3443,7 +3443,7 @@
     "image": "/images/items/collectibles_388_keybum.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 0,
     "unlockable": true
   },
   {
@@ -3462,7 +3462,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 391,
@@ -3471,7 +3471,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 392,
@@ -3479,8 +3479,8 @@
     "image": "/images/items/collectibles_392_zodiac.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 393,
@@ -3515,8 +3515,8 @@
     "image": "/images/items/collectibles_396_ventriclerazor.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 397,
@@ -3533,7 +3533,7 @@
     "image": "/images/items/collectibles_398_godsflesh.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3551,7 +3551,7 @@
     "image": "/images/items/collectibles_400_spearofdestiny.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3578,7 +3578,7 @@
     "image": "/images/items/collectibles_403_spidermod.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3587,8 +3587,8 @@
     "image": "/images/items/collectibles_404_fartbaby.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 405,
@@ -3596,7 +3596,7 @@
     "image": "/images/items/collectibles_405_gbbug.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -3605,7 +3605,7 @@
     "image": "/images/items/collectibles_406_d8.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -3641,8 +3641,8 @@
     "image": "/images/items/collectibles_410_evileye.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": false
+    "quality": 2,
+    "unlockable": true
   },
   {
     "id": 411,
@@ -3651,7 +3651,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 412,
@@ -3678,7 +3678,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 415,
@@ -3687,7 +3687,7 @@
     "difficulty": "hard",
     "type": "Passive",
     "quality": 4,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 416,
@@ -3695,7 +3695,7 @@
     "image": "/images/items/collectibles_416_deeppockets.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -3713,7 +3713,7 @@
     "image": "/images/items/collectibles_418_fruitcake.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3731,7 +3731,7 @@
     "image": "/images/items/collectibles_420_blackpowder.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3741,7 +3741,7 @@
     "difficulty": "easy",
     "type": "Active",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 422,
@@ -3758,7 +3758,7 @@
     "image": "/images/items/collectibles_423_circleofprotection.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3785,8 +3785,8 @@
     "image": "/images/items/collectibles_426_obsessedfan.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 0,
+    "unlockable": false
   },
   {
     "id": 427,
@@ -3794,8 +3794,8 @@
     "image": "/images/items/collectibles_427_minecrafter.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 428,
@@ -3812,8 +3812,8 @@
     "image": "/images/items/collectibles_429_headofthekeeper.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 430,
@@ -3821,8 +3821,8 @@
     "image": "/images/items/collectibles_430_papafly.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 431,
@@ -3830,8 +3830,8 @@
     "image": "/images/items/collectibles_431_multidimensionalbaby.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 432,
@@ -3839,7 +3839,7 @@
     "image": "/images/items/collectibles_432_glitterbombs.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3857,7 +3857,7 @@
     "image": "/images/items/collectibles_434_jarofflies.png",
     "difficulty": "easy",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3866,8 +3866,8 @@
     "image": "/images/items/collectibles_435_lilloki.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 436,
@@ -3875,7 +3875,7 @@
     "image": "/images/items/collectibles_436_milk.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3884,8 +3884,8 @@
     "image": "/images/items/collectibles_437_d7.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 438,
@@ -3894,7 +3894,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 439,
@@ -3902,7 +3902,7 @@
     "image": "/images/items/collectibles_439_momsbox.png",
     "difficulty": "easy",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3920,7 +3920,7 @@
     "image": "/images/items/collectibles_441_megasatansbreath.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 1,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -3956,7 +3956,7 @@
     "image": "/images/items/collectibles_445_dogtooth.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -3965,7 +3965,7 @@
     "image": "/images/items/collectibles_446_deadtooth.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3974,7 +3974,7 @@
     "image": "/images/items/collectibles_447_lingerbean.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -3983,7 +3983,7 @@
     "image": "/images/items/collectibles_448_shardofglass.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -3992,7 +3992,7 @@
     "image": "/images/items/collectibles_449_metalplate.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4019,7 +4019,7 @@
     "image": "/images/items/collectibles_452_varicoseveins.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4029,7 +4029,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 454,
@@ -4037,7 +4037,7 @@
     "image": "/images/items/collectibles_454_polydactyly.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -4046,7 +4046,7 @@
     "image": "/images/items/collectibles_455_dadslostcoin.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -4055,7 +4055,7 @@
     "image": "/images/items/collectibles_456_moldybread.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4064,7 +4064,7 @@
     "image": "/images/items/collectibles_457_conehead.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -4073,7 +4073,7 @@
     "image": "/images/items/collectibles_458_bellybutton.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -4091,7 +4091,7 @@
     "image": "/images/items/collectibles_460_glaucoma.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4118,7 +4118,7 @@
     "image": "/images/items/collectibles_463_sulfuricacid.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -4127,8 +4127,8 @@
     "image": "/images/items/collectibles_464_glyphofbalance.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": false
+    "quality": 2,
+    "unlockable": true
   },
   {
     "id": 465,
@@ -4154,7 +4154,7 @@
     "image": "/images/items/collectibles_467_finger.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4163,8 +4163,8 @@
     "image": "/images/items/collectibles_468_shade.png",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 0,
+    "unlockable": true
   },
   {
     "id": 469,
@@ -4172,7 +4172,7 @@
     "image": "/images/items/collectibles_469_depression.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4181,8 +4181,8 @@
     "image": "/images/items/collectibles_470_hushy.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 0,
+    "unlockable": true
   },
   {
     "id": 471,
@@ -4190,8 +4190,8 @@
     "image": "/images/items/collectibles_471_lilmonstro.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 472,
@@ -4199,8 +4199,8 @@
     "image": "/images/items/collectibles_472_kingbaby.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 473,
@@ -4208,7 +4208,7 @@
     "image": "/images/items/collectibles_473_bigchubby.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": false
   },
   {
@@ -4216,8 +4216,8 @@
     "name": "Broken Glass Cannon",
     "image": "/images/items/collectibles_474_brokenglasscannon.png",
     "difficulty": "hard",
-    "type": "Passive",
-    "quality": 2,
+    "type": "Active",
+    "quality": 0,
     "unlockable": false
   },
   {
@@ -4226,7 +4226,7 @@
     "image": "/images/items/collectibles_475_planc.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 2,
+    "quality": 0,
     "unlockable": true
   },
   {
@@ -4235,7 +4235,7 @@
     "image": "/images/items/collectibles_476_d1.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -4244,7 +4244,7 @@
     "image": "/images/items/collectibles_477_void.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -4253,8 +4253,8 @@
     "image": "/images/items/collectibles_478_pause.png",
     "difficulty": "easy",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 479,
@@ -4271,8 +4271,8 @@
     "image": "/images/items/collectibles_480_compost.png",
     "difficulty": "easy",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 481,
@@ -4280,8 +4280,8 @@
     "image": "/images/items/collectibles_481_dataminer.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 1,
-    "unlockable": true
+    "quality": 0,
+    "unlockable": false
   },
   {
     "id": 482,
@@ -4289,8 +4289,8 @@
     "image": "/images/items/collectibles_482_clicker.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 0,
+    "unlockable": false
   },
   {
     "id": 483,
@@ -4299,7 +4299,7 @@
     "difficulty": "medium",
     "type": "Active",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 484,
@@ -4308,7 +4308,7 @@
     "difficulty": "easy",
     "type": "Active",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 485,
@@ -4316,7 +4316,7 @@
     "image": "/images/items/collectibles_485_crookedpenny.png",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -4325,7 +4325,7 @@
     "image": "/images/items/collectibles_486_dullrazor.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -4334,8 +4334,8 @@
     "image": "/images/items/collectibles_487_potatopeeler.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 488,
@@ -4343,7 +4343,7 @@
     "image": "/images/items/collectibles_488_metronome.png",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -4369,8 +4369,8 @@
     "name": "Acid Baby",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true,
+    "quality": 2,
+    "unlockable": false,
     "image": "/images/items/collectibles_491_acidbaby.png"
   },
   {
@@ -4379,7 +4379,7 @@
     "difficulty": "easy",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_492_yolisten.png"
   },
   {
@@ -4388,7 +4388,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_493_adderline.png"
   },
   {
@@ -4397,7 +4397,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_494_jacobsladder.png"
   },
   {
@@ -4406,7 +4406,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_495_ghostpepper.png"
   },
   {
@@ -4423,8 +4423,8 @@
     "name": "Camo Undies",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true,
+    "quality": 3,
+    "unlockable": false,
     "image": "/images/items/collectibles_497_camoundies.png"
   },
   {
@@ -4432,7 +4432,7 @@
     "name": "Duality",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_498_duality.png"
   },
@@ -4459,7 +4459,7 @@
     "name": "Greed's Gullet",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_501_greedsgullet.png"
   },
@@ -4468,8 +4468,8 @@
     "name": "Large Zit",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true,
+    "quality": 1,
+    "unlockable": false,
     "image": "/images/items/collectibles_502_largezit.png"
   },
   {
@@ -4478,7 +4478,7 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_503_littlehorn.png"
   },
   {
@@ -4486,7 +4486,7 @@
     "name": "Brown Nugget",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 0,
     "unlockable": true,
     "image": "/images/items/collectibles_504_brownnugget.png"
   },
@@ -4494,9 +4494,9 @@
     "id": 505,
     "name": "Poke Go",
     "difficulty": "medium",
-    "type": "Active",
+    "type": "Passive",
     "quality": 2,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_505_pokego.png"
   },
   {
@@ -4505,25 +4505,25 @@
     "difficulty": "medium",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_506_backstabber.png"
   },
   {
     "id": 507,
     "name": "Sharp Straw",
     "difficulty": "medium",
-    "type": "Passive",
-    "quality": 3,
-    "unlockable": true,
+    "type": "Active",
+    "quality": 2,
+    "unlockable": false,
     "image": "/images/items/collectibles_507_sharpstraw.png"
   },
   {
     "id": 508,
     "name": "Mom's Razor",
     "difficulty": "medium",
-    "type": "Active",
+    "type": "Passive",
     "quality": 2,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_508_momsrazor.png"
   },
   {
@@ -4531,8 +4531,8 @@
     "name": "Bloodshot Eye",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true,
+    "quality": 1,
+    "unlockable": false,
     "image": "/images/items/collectibles_509_bloodshoteye.png"
   },
   {
@@ -4594,7 +4594,7 @@
     "name": "Sprinkler",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_516_sprinkler.png"
   },
@@ -4603,7 +4603,7 @@
     "name": "Fast Bombs",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_517_fastbombs.png"
   },
@@ -4611,7 +4611,7 @@
     "id": 518,
     "name": "Buddy Box",
     "difficulty": "medium",
-    "type": "Active",
+    "type": "Passive",
     "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_518_buddybox.png"
@@ -4621,7 +4621,7 @@
     "name": "Lil Delirium",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_519_lildelirium.png"
   },
@@ -4638,8 +4638,8 @@
     "id": 521,
     "name": "Coupon",
     "difficulty": "easy",
-    "type": "Passive",
-    "quality": 3,
+    "type": "Active",
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_521_cerealcutout.png"
   },
@@ -4648,7 +4648,7 @@
     "name": "Telekinesis",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_522_telekinesis.png"
   },
@@ -4657,7 +4657,7 @@
     "name": "Moving Box",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_523_movingbox.png"
   },
@@ -4675,7 +4675,7 @@
     "name": "Leprosy",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_525_leprosy.png"
   },
@@ -4684,7 +4684,7 @@
     "name": "7 Seals",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_526_7seals.png"
   },
@@ -4711,7 +4711,7 @@
     "name": "Pop!",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_529_pop.png"
   },
@@ -4738,7 +4738,7 @@
     "name": "Lachryphagy",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_532_lachryphagy.png"
   },
@@ -4765,7 +4765,7 @@
     "name": "Blanket",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_535_blanket.png"
   },
@@ -4774,7 +4774,7 @@
     "name": "Sacrificial Altar",
     "difficulty": "medium",
     "type": "Active",
-    "quality": 1,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_536_sacrificialaltar.png"
   },
@@ -4783,7 +4783,7 @@
     "name": "Lil Spewer",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_537_lilspewer.png"
   },
@@ -4792,7 +4792,7 @@
     "name": "Marbles",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_538_marbles.png"
   },
@@ -4801,7 +4801,7 @@
     "name": "Mystery Egg",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_539_mysteryegg.png"
   },
@@ -4810,7 +4810,7 @@
     "name": "Flat Stone",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true,
     "image": "/images/items/collectibles_540_flatstone.png"
   },
@@ -4819,7 +4819,7 @@
     "name": "Marrow",
     "difficulty": "easy",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_541_marrow.png"
   },
@@ -4837,7 +4837,7 @@
     "name": "Hallowed Ground",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_543_hallowedground.png"
   },
@@ -4881,8 +4881,8 @@
     "id": 548,
     "name": "Jaw Bone",
     "difficulty": "medium",
-    "type": "Active",
-    "quality": 2,
+    "type": "Passive",
+    "quality": 1,
     "unlockable": true,
     "image": "/images/items/collectibles_548_jawbone.png"
   },
@@ -4891,7 +4891,7 @@
     "name": "Brittle Bones",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true,
     "image": "/images/items/collectibles_549_brittlebones.png"
   },
@@ -4900,17 +4900,17 @@
     "name": "Broken Shovel",
     "difficulty": "hard",
     "type": "Active",
-    "quality": 1,
-    "unlockable": true,
+    "quality": 4,
+    "unlockable": false,
     "image": "/images/items/collectibles_550_shovelpiece1.png"
   },
   {
     "id": 551,
     "name": "Broken Shovel",
     "difficulty": "hard",
-    "type": "Active",
-    "quality": 1,
-    "unlockable": true,
+    "type": "Passive",
+    "quality": 4,
+    "unlockable": false,
     "image": "/images/items/collectibles_551_shovelpiece2.png"
   },
   {
@@ -4919,24 +4919,24 @@
     "difficulty": "hard",
     "type": "Active",
     "quality": 4,
-    "unlockable": true,
+    "unlockable": false,
     "image": "/images/items/collectibles_552_momsshovel.png"
   },
   {
     "id": 553,
     "name": "Mucormycosis",
     "image": "/images/items/collectibles_553_mucormycosis.png",
-    "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "type": "Passive",
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 554,
     "name": "2Spooky",
     "image": "/images/items/collectibles_554_2spooky.png",
     "type": "Passive",
-    "quality": 0,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 555,
@@ -4951,16 +4951,16 @@
     "name": "Sulfur",
     "image": "/images/items/collectibles_556_sulfur.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 557,
     "name": "Fortune Cookie",
     "image": "/images/items/collectibles_557_fortunecookie.png",
     "type": "Active",
-    "quality": 1,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 558,
@@ -4968,7 +4968,7 @@
     "image": "/images/items/collectibles_558_eyesore.png",
     "type": "Passive",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 559,
@@ -4976,30 +4976,30 @@
     "image": "/images/items/collectibles_559_120volt.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 560,
     "name": "It Hurts",
     "image": "/images/items/collectibles_560_ithurts.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 561,
     "name": "Almond Milk",
     "image": "/images/items/collectibles_561_almondmilk.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 562,
     "name": "Rock Bottom",
     "image": "/images/items/collectibles_562_rockbottom.png",
     "type": "Passive",
-    "quality": 4,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5008,22 +5008,22 @@
     "image": "/images/items/collectibles_563_enigmabombs.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 564,
     "name": "Bar of Soap",
     "image": "/images/items/collectibles_564_barofsoap.png",
     "type": "Passive",
-    "quality": 1,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 565,
     "name": "Blood Puppy",
     "image": "/images/items/collectibles_565_bloodpuppy.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -5032,7 +5032,7 @@
     "image": "/images/items/collectibles_566_dreamcatcher.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 567,
@@ -5040,14 +5040,14 @@
     "image": "/images/items/collectibles_567_paschalcandle.png",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 568,
     "name": "Divine Intervention",
     "image": "/images/items/collectibles_568_divineintervention.png",
-    "type": "Active",
-    "quality": 1,
+    "type": "Passive",
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -5056,7 +5056,7 @@
     "image": "/images/items/collectibles_569_bloodoath.png",
     "type": "Passive",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 570,
@@ -5064,15 +5064,15 @@
     "image": "/images/items/collectibles_570_playdohcookie.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 571,
     "name": "Orphan Socks",
     "image": "/images/items/collectibles_571_socks.png",
     "type": "Passive",
-    "quality": 1,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 572,
@@ -5080,7 +5080,7 @@
     "image": "/images/items/collectibles_572_occulteye.png",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 573,
@@ -5088,7 +5088,7 @@
     "image": "/images/items/collectibles_573_immaculateheart.png",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 574,
@@ -5096,45 +5096,45 @@
     "image": "/images/items/collectibles_574_monstrance.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 575,
     "name": "The Intruder",
     "image": "/images/items/collectibles_575_theintruder.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 576,
     "name": "Dirty Mind",
     "image": "/images/items/collectibles_576_dirtymind.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true
   },
   {
     "id": 577,
     "name": "Damocles",
     "image": "/images/items/collectibles_577_damocles.png",
-    "type": "Passive",
-    "quality": 3,
+    "type": "Active",
+    "quality": 2,
     "unlockable": true
   },
   {
     "id": 578,
     "name": "Free Lemonade",
     "image": "/images/items/collectibles_578_freelemonade.png",
-    "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "type": "Active",
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 579,
     "name": "Spirit Sword",
     "image": "/images/items/collectibles_579_spiritsword.png",
-    "type": "Active",
+    "type": "Passive",
     "quality": 3,
     "unlockable": true
   },
@@ -5143,7 +5143,7 @@
     "name": "Red Key",
     "image": "/images/items/collectibles_580_secretkey.png",
     "type": "Active",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5151,24 +5151,24 @@
     "name": "Psy Fly",
     "image": "/images/items/collectibles_581_psyfly.png",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 4,
+    "unlockable": false
   },
   {
     "id": 582,
     "name": "Wavy Cap",
     "image": "/images/items/collectibles_582_wavycap.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 583,
     "name": "Rocket in a Jar",
     "image": "/images/items/collectibles_583_rocketinajar.png",
-    "type": "Active",
+    "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 584,
@@ -5183,7 +5183,7 @@
     "name": "Alabaster Box",
     "image": "/images/items/collectibles_585_alabasterbox.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -5191,7 +5191,7 @@
     "name": "The Stairway",
     "image": "/images/items/collectibles_586_jacobsladder.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5199,7 +5199,7 @@
     "name": "Sol",
     "image": "/images/items/collectibles_588_sol.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -5223,7 +5223,7 @@
     "name": "Venus",
     "image": "/images/items/collectibles_591_venus.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -5239,7 +5239,7 @@
     "name": "Mars",
     "image": "/images/items/collectibles_593_mars.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -5247,7 +5247,7 @@
     "name": "Jupiter",
     "image": "/images/items/collectibles_594_jupiter.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -5255,7 +5255,7 @@
     "name": "Saturnus",
     "image": "/images/items/collectibles_595_saturnus.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -5279,7 +5279,7 @@
     "name": "Pluto",
     "image": "/images/items/collectibles_598_pluto.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -5287,24 +5287,24 @@
     "name": "Voodoo Head",
     "image": "/images/items/collectibles_599_voodoohead.png",
     "type": "Passive",
-    "quality": 1,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 600,
     "name": "Eye Drops",
     "image": "/images/items/collectibles_600_eyedrops.png",
-    "type": "Active",
-    "quality": 1,
-    "unlockable": true
+    "type": "Passive",
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 601,
     "name": "Act of Contrition",
     "image": "/images/items/collectibles_601_actofcontrition.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 602,
@@ -5318,41 +5318,41 @@
     "id": 603,
     "name": "Battery Pack",
     "image": "/images/items/collectibles_603_batterypack.png",
-    "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "type": "Passive",
+    "quality": 0,
+    "unlockable": false
   },
   {
     "id": 604,
     "name": "Mom's Bracelet",
     "image": "/images/items/collectibles_604_momsbracelet.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 605,
     "name": "The Scooper",
     "image": "/images/items/collectibles_605_thescooper.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 606,
     "name": "Ocular Rift",
     "image": "/images/items/collectibles_606_oculusrift.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 607,
     "name": "Boiled Baby",
     "image": "/images/items/collectibles_607_boiledbaby.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 608,
@@ -5360,7 +5360,7 @@
     "image": "/images/items/collectibles_608_freezerbaby.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 609,
@@ -5375,7 +5375,7 @@
     "name": "Bird Cage",
     "image": "/images/items/collectibles_610_birdcage.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -5383,7 +5383,7 @@
     "name": "Larynx",
     "image": "/images/items/collectibles_611_larynx.png",
     "type": "Active",
-    "quality": 1,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -5391,7 +5391,7 @@
     "name": "Lost Soul",
     "image": "/images/items/collectibles_612_lostsoul.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -5399,24 +5399,24 @@
     "name": "Blood Bombs",
     "image": "/images/items/collectibles_614_bloodbombs.png",
     "type": "Passive",
-    "quality": 1,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 615,
     "name": "Lil Dumpy",
     "image": "/images/items/collectibles_615_lildumpy.png",
     "type": "Passive",
-    "quality": 1,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 616,
     "name": "Bird's Eye",
     "image": "/images/items/collectibles_616_birdseye.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 617,
@@ -5424,15 +5424,15 @@
     "image": "/images/items/collectibles_617_lodestone.png",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 618,
     "name": "Rotten Tomato",
     "image": "/images/items/collectibles_618_rottentomato.png",
-    "type": "Active",
-    "quality": 0,
-    "unlockable": true
+    "type": "Passive",
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 619,
@@ -5440,13 +5440,13 @@
     "image": "/images/items/collectibles_619_birthright.png",
     "type": "Passive",
     "quality": 3,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 621,
     "name": "Red Stew",
     "image": "/images/items/collectibles_621_redstew.png",
-    "type": "Active",
+    "type": "Passive",
     "quality": 2,
     "unlockable": true
   },
@@ -5464,7 +5464,7 @@
     "image": "/images/items/collectibles_623_sharpkey.png",
     "type": "Active",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 624,
@@ -5479,7 +5479,7 @@
     "name": "Mega Mush",
     "image": "/images/items/collectibles_625_megamush.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -5511,15 +5511,15 @@
     "name": "Bot Fly",
     "image": "/images/items/collectibles_629_botfly.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 631,
     "name": "Meat Cleaver",
     "image": "/images/items/collectibles_631_meatcleaver.png",
     "type": "Active",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -5528,47 +5528,47 @@
     "image": "/images/items/collectibles_632_evilcharm.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 633,
     "name": "Dogma",
     "image": "/images/items/collectibles_633_dogma.png",
     "type": "Passive",
-    "quality": 4,
+    "quality": 3,
     "unlockable": false
   },
   {
     "id": 634,
     "name": "Purgatory",
     "image": "/images/items/collectibles_634_purgatory.png",
-    "type": "Active",
-    "quality": 3,
+    "type": "Passive",
+    "quality": 2,
     "unlockable": true
   },
   {
     "id": 635,
     "name": "Stitches",
     "image": "/images/items/collectibles_635_stitches.png",
-    "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "type": "Active",
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 636,
     "name": "R Key",
     "image": "/images/items/collectibles_636_rkey.png",
     "type": "Active",
-    "quality": 3,
-    "unlockable": true
+    "quality": 4,
+    "unlockable": false
   },
   {
     "id": 637,
     "name": "Knockout Drops",
     "image": "/images/items/collectibles_637_knockoutdrops.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 638,
@@ -5576,13 +5576,13 @@
     "image": "/images/items/collectibles_638_eraser.png",
     "type": "Active",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 639,
     "name": "Yuck Heart",
     "image": "/images/items/collectibles_639_yuckheart.png",
-    "type": "Passive",
+    "type": "Active",
     "quality": 1,
     "unlockable": true
   },
@@ -5591,7 +5591,7 @@
     "name": "Urn of Souls",
     "image": "/images/items/collectibles_640_urnofsouls.png",
     "type": "Active",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5615,7 +5615,7 @@
     "name": "Revelation",
     "image": "/images/items/collectibles_643_revelation.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -5647,8 +5647,8 @@
     "name": "4.5 Volt",
     "image": "/images/items/collectibles_647_assaultbattery.png",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 648,
@@ -5663,8 +5663,8 @@
     "name": "Fruity Plum",
     "image": "/images/items/collectibles_649_fruityplum.png",
     "type": "Passive",
-    "quality": 0,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 650,
@@ -5672,7 +5672,7 @@
     "image": "/images/items/collectibles_650_plumflute.png",
     "type": "Active",
     "quality": 1,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 651,
@@ -5688,7 +5688,7 @@
     "image": "/images/items/collectibles_652_cubebaby.png",
     "type": "Passive",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 653,
@@ -5704,39 +5704,39 @@
     "image": "/images/items/collectibles_654_falsephd.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 655,
     "name": "Spin to Win",
     "image": "/images/items/collectibles_655_spintowin.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 657,
     "name": "Vasculitis",
     "image": "/images/items/collectibles_657_vasculitis.png",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 658,
     "name": "Giant Cell",
     "image": "/images/items/collectibles_658_giantcell.png",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 659,
     "name": "Tropicamide",
     "image": "/images/items/collectibles_659_tropicamide.png",
-    "type": "Active",
+    "type": "Passive",
     "quality": 1,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 660,
@@ -5744,15 +5744,15 @@
     "image": "/images/items/collectibles_660_cardreading.png",
     "type": "Passive",
     "quality": 3,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 661,
     "name": "Quints",
     "image": "/images/items/collectibles_661_quints.png",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": true
+    "quality": 2,
+    "unlockable": false
   },
   {
     "id": 663,
@@ -5760,15 +5760,15 @@
     "image": "/images/items/collectibles_663_toothandnail.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 664,
     "name": "Binge Eater",
     "image": "/images/items/collectibles_664_bingeeater.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 4,
+    "unlockable": false
   },
   {
     "id": 665,
@@ -5799,8 +5799,8 @@
     "name": "Sausage",
     "image": "/images/items/collectibles_669_sausage.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 670,
@@ -5815,16 +5815,16 @@
     "name": "Candy Heart",
     "image": "/images/items/collectibles_671_candyheart.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 672,
     "name": "Pound of Flesh",
     "image": "/images/items/collectibles_672_poundofflesh.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 673,
@@ -5832,7 +5832,7 @@
     "image": "/images/items/collectibles_673_redemption.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 674,
@@ -5840,23 +5840,23 @@
     "image": "/images/items/collectibles_674_spiritshackles.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 675,
     "name": "Cracked Orb",
     "image": "/images/items/collectibles_675_crackedorb.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 676,
     "name": "Empty Heart",
     "image": "/images/items/collectibles_676_emptyheart.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 677,
@@ -5864,15 +5864,15 @@
     "image": "/images/items/collectibles_677_astralprojection.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 678,
     "name": "C Section",
     "image": "/images/items/collectibles_678_csection.png",
     "type": "Passive",
-    "quality": 3,
-    "unlockable": false
+    "quality": 4,
+    "unlockable": true
   },
   {
     "id": 679,
@@ -5880,30 +5880,30 @@
     "image": "/images/items/collectibles_679_lilabaddon.png",
     "type": "Passive",
     "quality": 2,
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 680,
     "name": "Montezuma's Revenge",
     "image": "/images/items/collectibles_680_montezumasrevenge.png",
     "type": "Passive",
-    "quality": 1,
-    "unlockable": false
+    "quality": 2,
+    "unlockable": true
   },
   {
     "id": 681,
     "name": "Lil Portal",
     "image": "/images/items/collectibles_681_lilportal.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": false
+    "quality": 1,
+    "unlockable": true
   },
   {
     "id": 682,
     "name": "Worm Friend",
     "image": "/images/items/collectibles_682_wormfriend.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5935,15 +5935,15 @@
     "name": "Soul Locket",
     "image": "/images/items/collectibles_686_soullocket.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
     "id": 687,
     "name": "Friend Finder",
     "image": "/images/items/collectibles_687_friendfinder.png",
-    "type": "Passive",
-    "quality": 2,
+    "type": "Active",
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5951,7 +5951,7 @@
     "name": "Inner Child",
     "image": "/images/items/collectibles_688_innerchild.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -5967,7 +5967,7 @@
     "name": "Belly Jelly",
     "image": "/images/items/collectibles_690_bellyjelly.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -5975,7 +5975,7 @@
     "name": "Sacred Orb",
     "image": "/images/items/collectibles_691_sacredorb.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -5983,7 +5983,7 @@
     "name": "Sanguine Bond",
     "image": "/images/items/collectibles_692_sanguinebond.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -5991,7 +5991,7 @@
     "name": "The Swarm",
     "image": "/images/items/collectibles_693_theswarm.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -5999,7 +5999,7 @@
     "name": "Heartbreak",
     "image": "/images/items/collectibles_694_heartbreak.png",
     "type": "Passive",
-    "quality": 1,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -6007,7 +6007,7 @@
     "name": "Bloody Gust",
     "image": "/images/items/collectibles_695_bloodygust.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -6023,7 +6023,7 @@
     "name": "Vanishing Twin",
     "image": "/images/items/collectibles_697_vanishingtwin.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -6031,15 +6031,15 @@
     "name": "Twisted Pair",
     "image": "/images/items/collectibles_698_twistedpair.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
     "id": 699,
     "name": "Azazel's Rage",
     "image": "/images/items/collectibles_699_azazelsrage.png",
-    "type": "Active",
-    "quality": 3,
+    "type": "Passive",
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -6055,7 +6055,7 @@
     "name": "Isaac's Tomb",
     "image": "/images/items/collectibles_701_isaacstomb.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -6063,7 +6063,7 @@
     "name": "Vengeful Spirit",
     "image": "/images/items/collectibles_702_bloodsoul.png",
     "type": "Passive",
-    "quality": 3,
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -6071,7 +6071,7 @@
     "name": "Esau Jr.",
     "image": "/images/items/collectibles_703_esaujr.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -6079,7 +6079,7 @@
     "name": "Berserk!",
     "image": "/images/items/collectibles_704_berserk.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -6087,7 +6087,7 @@
     "name": "Dark Arts",
     "image": "/images/items/collectibles_705_darkarts.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 2,
     "unlockable": true
   },
   {
@@ -6095,7 +6095,7 @@
     "name": "Abyss",
     "image": "/images/items/collectibles_706_abyss.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -6103,16 +6103,16 @@
     "name": "Supper",
     "image": "/images/items/collectibles_707_supper.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 1,
+    "unlockable": false
   },
   {
     "id": 708,
     "name": "Stapler",
     "image": "/images/items/collectibles_708_stapler.png",
     "type": "Passive",
-    "quality": 2,
-    "unlockable": true
+    "quality": 3,
+    "unlockable": false
   },
   {
     "id": 709,
@@ -6135,7 +6135,7 @@
     "name": "Flip",
     "image": "/images/items/collectibles_711_flip.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -6151,7 +6151,7 @@
     "name": "Sumptorium",
     "image": "/images/items/collectibles_713_sumptorium.png",
     "type": "Active",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -6159,23 +6159,23 @@
     "name": "Recall",
     "image": "/images/items/collectibles_714_recall.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 0,
+    "unlockable": false
   },
   {
     "id": 715,
     "name": "Hold",
     "image": "/images/items/collectibles_715_hold.png",
     "type": "Active",
-    "quality": 2,
-    "unlockable": true
+    "quality": 0,
+    "unlockable": false
   },
   {
     "id": 716,
     "name": "Keeper's Sack",
     "image": "/images/items/collectibles_716_keeperssack.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -6199,7 +6199,7 @@
     "name": "Everything Jar",
     "image": "/images/items/collectibles_720_everythingjar.png",
     "type": "Active",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -6207,7 +6207,7 @@
     "name": "T.M. Trainer",
     "image": "/images/items/collectibles_721_tmtrainer.png",
     "type": "Passive",
-    "quality": 2,
+    "quality": 0,
     "unlockable": true
   },
   {
@@ -6215,7 +6215,7 @@
     "name": "Anima Sola",
     "image": "/images/items/collectibles_722_animasola.png",
     "type": "Active",
-    "quality": 2,
+    "quality": 3,
     "unlockable": true
   },
   {
@@ -6223,7 +6223,7 @@
     "name": "Spin Down Dice",
     "image": "/images/items/collectibles_723_spindowndice.png",
     "type": "Active",
-    "quality": 3,
+    "quality": 4,
     "unlockable": true
   },
   {
@@ -6239,15 +6239,15 @@
     "name": "IBS",
     "image": "/images/items/collectibles_725_ibs.png",
     "type": "Passive",
-    "quality": 1,
+    "quality": 0,
     "unlockable": true
   },
   {
     "id": 726,
     "name": "Hemoptysis",
     "image": "/images/items/collectibles_726_hemoptysis.png",
-    "type": "Active",
-    "quality": 3,
+    "type": "Passive",
+    "quality": 1,
     "unlockable": true
   },
   {
@@ -6262,15 +6262,15 @@
     "id": 728,
     "name": "Gello",
     "image": "/images/items/collectibles_728_gello.png",
-    "type": "Passive",
-    "quality": 2,
+    "type": "Active",
+    "quality": 3,
     "unlockable": true
   },
   {
     "id": 729,
     "name": "Decap Attack",
     "image": "/images/items/collectibles_729_decapattack.png",
-    "type": "Passive",
+    "type": "Active",
     "quality": 2,
     "unlockable": true
   },
@@ -6280,7 +6280,7 @@
     "image": "/images/items/collectibles_730_glasseye.png",
     "difficulty": "medium",
     "type": "Passive",
-    "quality": 2,
+    "quality": 3,
     "unlockable": false
   },
   {
@@ -6289,7 +6289,7 @@
     "image": "/images/items/collectibles_731_stye.png",
     "difficulty": "hard",
     "type": "Passive",
-    "quality": 1,
+    "quality": 2,
     "unlockable": false
   },
   {
@@ -6307,7 +6307,7 @@
     "image": "/images/items/trinket_001_swallowedpenny.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 734,
@@ -6403,7 +6403,7 @@
     "image": "/images/items/trinket_013_storecredit.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 746,
@@ -6419,7 +6419,7 @@
     "image": "/images/items/trinket_015_luckyrock.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 748,
@@ -6435,7 +6435,7 @@
     "image": "/images/items/trinket_017_blacklipstick.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 750,
@@ -6467,7 +6467,7 @@
     "image": "/images/items/trinket_021_mysteriouspaper.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 754,
@@ -6475,7 +6475,7 @@
     "image": "/images/items/trinket_022_daemonstail.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 755,
@@ -6523,7 +6523,7 @@
     "image": "/images/items/trinket_028_brokenankh.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 761,
@@ -6579,7 +6579,7 @@
     "image": "/images/items/trinket_035_curvedhorn.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 768,
@@ -6635,7 +6635,7 @@
     "image": "/images/items/trinket_042_luckytoe.png",
     "difficulty": "easy",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 775,
@@ -6691,7 +6691,7 @@
     "image": "/images/items/trinket_049_bloodypenny.png",
     "difficulty": "hard",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 782,
@@ -6699,7 +6699,7 @@
     "image": "/images/items/trinket_050_burntpenny.png",
     "difficulty": "hard",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 783,
@@ -6715,7 +6715,7 @@
     "image": "/images/items/trinket_052_counterfeitpenny.png",
     "difficulty": "hard",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 785,
@@ -6835,7 +6835,7 @@
     "image": "/images/items/trinket_067_crackeddice.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 800,
@@ -6891,7 +6891,7 @@
     "image": "/images/items/trinket_074_studfinder.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 807,
@@ -6907,7 +6907,7 @@
     "image": "/images/items/trinket_076_pokerchip.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 809,
@@ -6939,7 +6939,7 @@
     "image": "/images/items/trinket_080_blackfeather.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 813,
@@ -6947,7 +6947,7 @@
     "image": "/images/items/trinket_081_blindrage.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 814,
@@ -6963,7 +6963,7 @@
     "image": "/images/items/trinket_083_storekey.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 816,
@@ -6971,7 +6971,7 @@
     "image": "/images/items/trinket_084_ribofgreed.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 817,
@@ -6979,7 +6979,7 @@
     "image": "/images/items/trinket_085_karma.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 818,
@@ -7027,7 +7027,7 @@
     "image": "/images/items/trinket_091_meconium.png",
     "difficulty": "hard",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 824,
@@ -7035,7 +7035,7 @@
     "image": "/images/items/trinket_092_crackedcrown.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 825,
@@ -7147,7 +7147,7 @@
     "image": "/images/items/trinket_106_lostcork.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": true
+    "unlockable": false
   },
   {
     "id": 839,
@@ -7155,7 +7155,7 @@
     "image": "/images/items/trinket_107_crowheart.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 840,
@@ -7179,7 +7179,7 @@
     "image": "/images/items/trinket_110_silverdollar.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 843,
@@ -7187,7 +7187,7 @@
     "image": "/images/items/trinket_111_bloodycrown.png",
     "difficulty": "medium",
     "type": "Trinket",
-    "unlockable": false
+    "unlockable": true
   },
   {
     "id": 844,

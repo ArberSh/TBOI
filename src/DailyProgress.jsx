@@ -20,6 +20,12 @@ const GAMES = [
     to: '/boss-finder',
     icon: '/images/items/boss-portraits/boss-portraits/monstro.png',
   },
+  {
+    id: 'cm',
+    label: 'Color Match',
+    to: '/color-match',
+    icon: '/images/items/collectibles_174_rainbowbaby.png',
+  },
 ];
 
 function readGtiState(todayKey) {
@@ -42,13 +48,22 @@ function readBfState(todayKey) {
   } catch { return { done: false, won: false }; }
 }
 
-export default function DailyProgress({ currentPage, gtiOverride, bfOverride }) {
+function readCmState(todayKey) {
+  try {
+    const s = JSON.parse(localStorage.getItem(`colorMatchState_${todayKey}`) || '{}');
+    if (s.date !== todayKey) return { done: false, won: false };
+    return { done: s.submitted === true, won: (s.finalScore ?? 0) >= 70 };
+  } catch { return { done: false, won: false }; }
+}
+
+export default function DailyProgress({ currentPage, gtiOverride, bfOverride, cmOverride }) {
   const todayKey = getTodayKey();
   const gtiState = gtiOverride ?? readGtiState(todayKey);
   const bfState  = bfOverride  ?? readBfState(todayKey);
+  const cmState  = cmOverride  ?? readCmState(todayKey);
 
-  const stateMap = { gti: gtiState, bf: bfState };
-  const completed = (gtiState.done ? 1 : 0) + (bfState.done ? 1 : 0);
+  const stateMap = { gti: gtiState, bf: bfState, cm: cmState };
+  const completed = (gtiState.done ? 1 : 0) + (bfState.done ? 1 : 0) + (cmState.done ? 1 : 0);
 
   return (
     <div className="dp-wrap">
@@ -82,7 +97,7 @@ export default function DailyProgress({ currentPage, gtiOverride, bfOverride }) 
             : <Link key={game.id} className={cls} to={game.to}>{inner}</Link>;
         })}
       </div>
-      <p className="dp-count">{completed} / 2 completed</p>
+      <p className="dp-count">{completed} / 3 completed</p>
     </div>
   );
 }

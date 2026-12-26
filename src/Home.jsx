@@ -27,6 +27,14 @@ function readBfState(todayKey) {
   } catch { return { done: false, won: false }; }
 }
 
+function readCmState(todayKey) {
+  try {
+    const s = JSON.parse(localStorage.getItem(`colorMatchState_${todayKey}`) || '{}');
+    if (s.date !== todayKey) return { done: false, won: false };
+    return { done: s.submitted === true, won: (s.finalScore ?? 0) >= 70 };
+  } catch { return { done: false, won: false }; }
+}
+
 const GAMES = [
   {
     id: 'gti',
@@ -42,23 +50,31 @@ const GAMES = [
     name: 'Boss Finder',
     desc: 'Figure out the daily Isaac boss from a series of hints',
   },
+  {
+    id: 'cm',
+    to: '/color-match',
+    icon: '/images/items/collectibles_174_rainbowbaby.png',
+    name: 'Color Match',
+    desc: 'Guess the daily item’s real colors before they’re revealed',
+  },
 ];
 
 export default function Home() {
   const todayKey = getTodayKey();
   const gtiState = readGtiState(todayKey);
   const bfState = readBfState(todayKey);
-  const stateMap = { gti: gtiState, bf: bfState };
-  const completed = (gtiState.done ? 1 : 0) + (bfState.done ? 1 : 0);
+  const cmState = readCmState(todayKey);
+  const stateMap = { gti: gtiState, bf: bfState, cm: cmState };
+  const completed = (gtiState.done ? 1 : 0) + (bfState.done ? 1 : 0) + (cmState.done ? 1 : 0);
 
   return (
     <div className="home-page">
       <div className="home-content">
         <img className="home-logo" src="/logo.png" alt="Isaac Arcade" />
-        <p className="home-subtitle">Daily Isaac Challenges</p>
+        <h1 className="home-subtitle">Daily Isaac Challenges</h1>
         <p className="home-intro">
-          Two free daily puzzles for <em>The Binding of Isaac</em> fans — a new
-          item and a new boss to identify every day, reset at midnight UTC.
+          Three free daily puzzles for <em>The Binding of Isaac</em> fans — a new
+          item, boss, and color challenge every day, reset at midnight UTC.
           Miss a day? The last two weeks are always in the archive.
         </p>
 
@@ -88,7 +104,7 @@ export default function Home() {
           })}
         </div>
 
-        <p className="home-count">{completed} / 2 completed today</p>
+        <p className="home-count">{completed} / 3 completed today</p>
       </div>
 
       <div className="home-kofi">
