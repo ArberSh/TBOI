@@ -12,7 +12,7 @@ export default function DailyProgress({ currentPage, current }) {
     <nav className="minimap" aria-label={`Today's puzzles, ${done} of 3 done`}>
       {GAMES.map(({ id, to, icon, name, short }) => {
         const { done, won } = state[id];
-        const result = done ? (won ? 'solved' : 'missed') : 'not played yet';
+        const result = done ? (won ? 'solved' : 'lost') : 'not played yet';
         return (
           <Link
             key={id}

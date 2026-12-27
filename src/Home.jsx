@@ -34,7 +34,7 @@ export default function Home() {
                   <span className="home-game-name">{game.name}</span>
                   <span className="home-game-desc">{game.desc}</span>
                   {done
-                    ? <span className={`home-result ${won ? 'won' : 'lost'}`}>{won ? 'Solved today' : 'Missed today'}</span>
+                    ? <span className={`home-result ${won ? 'won' : 'lost'}`}>{won ? 'Solved today' : 'Lost today'}</span>
                     : <span className="btn">Play</span>}
                 </span>
               </Link>
