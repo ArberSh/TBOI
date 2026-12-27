@@ -4,6 +4,8 @@ import { explainGuess, hexToRgb, hslToRgb, loadColorPuzzle, rgbToHex, scoreSingl
 import HslPicker from './HslPicker';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import HelpButton from './HelpButton';
+import ShareButton from './ShareButton';
+import { scoreGrid, shareMessage } from './share';
 import { GuideRoom } from './GameGuide';
 import CmIntroModal from './CmIntroModal';
 import './ColorMatch.css';
@@ -119,7 +121,6 @@ export default function ColorMatch() {
   const [hue, setHue] = useState(DEFAULT_HUE);
   const [saturation, setSaturation] = useState(DEFAULT_SATURATION);
   const [lightness, setLightness] = useState(DEFAULT_LIGHTNESS);
-  const [copied, setCopied] = useState(false);
   const [showConfetti, setShowConfetti] = useState(false);
   const [countdown, setCountdown] = useState(getTimeUntilMidnightUTC);
 
@@ -159,7 +160,6 @@ export default function ColorMatch() {
     setSaturation(DEFAULT_SATURATION);
     setLightness(DEFAULT_LIGHTNESS);
     setShowConfetti(false);
-    setCopied(false);
   };
 
   const goToDate = (dateKey) => {
@@ -298,21 +298,14 @@ export default function ColorMatch() {
     }
   };
 
-  const handleShare = () => {
-    const text = [
-      `🎨 Color Match — ${selectedDateKey}`,
-      '',
-      `${finalScore}% accuracy — ${scoreLabel(finalScore)}`,
-      streak > 0 ? `🔥 ${streak} day streak.` : '',
-      '',
-      'https://isaacarcade.com',
-    ].filter(Boolean).join('\n');
-    navigator.clipboard.writeText(text)
-      .then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); })
-      .catch(() => {});
-  };
-
   const won = finalScore !== null && finalScore >= WIN_THRESHOLD;
+
+  const shareText = () => shareMessage({
+    icon: '🎨', game: 'Color Match', path: '/color-match', dateKey: selectedDateKey,
+    result: `${finalScore}%`,
+    grid: scoreGrid(finalScore, won),
+    comment: scoreLabel(finalScore), streak: isToday ? streak : 0, won,
+  });
 
   return (
     <div className="page">
@@ -396,9 +389,7 @@ export default function ColorMatch() {
                   {puzzle && guess && <p>{explainGuess(puzzle.color, hexToRgb(guess))}</p>}
                   {isToday && <p>Next item in <strong>{countdown}</strong></p>}
                   <div className="btn-row">
-                    <button ref={endRef} className="btn" onClick={handleShare}>
-                      {copied ? 'Copied' : 'Copy result'}
-                    </button>
+                    <ShareButton ref={endRef} getText={shareText} />
                     <button className="btn btn--quiet" onClick={() => navigateDay(-1)} disabled={selectedDateKey <= earliestKey}>
                       Previous day
                     </button>

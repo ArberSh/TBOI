@@ -4,6 +4,8 @@ import { HINT_ICONS } from './BossHintIcons';
 import ALL_BOSSES from './bosses.json';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import HelpButton from './HelpButton';
+import ShareButton from './ShareButton';
+import { guessGrid, shareMessage } from './share';
 import { createDailyPicker } from './dailyOrder';
 import { selectDailyHints } from './bossClues';
 import { GuideRoom } from './GameGuide';
@@ -102,7 +104,6 @@ export default function BossFinder() {
   const [input, setInput]               = useState('');
   const [hlIndex, setHlIndex]           = useState(-1);
   const [shake, setShake]               = useState(false);
-  const [copied, setCopied]             = useState(false);
   const [countdown, setCountdown]       = useState(getTimeUntilMidnightUTC);
   const [showConfetti, setShowConfetti] = useState(false);
 
@@ -253,21 +254,18 @@ export default function BossFinder() {
     if (next >= earliestKey && next <= todayKey) setSelectedDateKey(next);
   };
 
-  const handleShare = () => {
-    const total = wrongGuesses.length + (won ? 1 : 0);
-    const grid = [
-      ...wrongGuesses.map(() => '🟥'),
-      ...(won ? ['🟩'] : ['💀']),
-    ].join(' ');
-    const resultLine = won
-      ? wrongGuesses.length === 0 ? `First try. isaac god.`
-        : wrongGuesses.length <= 2 ? `${total}/${MAX_GUESSES} — solid.`
-        : `${total}/${MAX_GUESSES} — needed most of the hints.`
-      : `X/${MAX_GUESSES} — fully revealed and still clueless.`;
-    const streakLine = streak > 0 ? `🔥 ${streak} day streak.` : '';
-    navigator.clipboard.writeText(
-      [`👹 TBOI Boss Finder — ${selectedDateKey}`, '', resultLine, ...(streakLine ? [streakLine] : []), '', grid, '', 'https://isaacarcade.com'].join('\n')
-    ).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); });
+  const shareText = () => {
+    const total = wrongGuesses.length + 1;
+    const comment = !won ? 'Read every clue. Still clueless.'
+      : total === 1 ? 'One clue was enough. Isaac god.'
+      : total <= 3 ? 'Solid. I have died to this boss before.'
+      : 'Needed most of the clues. We move on.';
+    return shareMessage({
+      icon: '👹', game: 'Boss Finder', path: '/boss-finder', dateKey: selectedDateKey,
+      result: `${won ? total : 'X'}/${MAX_GUESSES}`,
+      grid: guessGrid(wrongGuesses.length, won, MAX_GUESSES),
+      comment, streak: isToday ? streak : 0, won,
+    });
   };
 
   return (
@@ -313,9 +311,7 @@ export default function BossFinder() {
                 <p className="answer">{boss.name}</p>
                 {isToday && <p>Next boss in <strong>{countdown}</strong></p>}
                 <div className="btn-row">
-                  <button ref={endRef} className="btn" onClick={handleShare}>
-                    {copied ? 'Copied' : 'Copy result'}
-                  </button>
+                  <ShareButton ref={endRef} getText={shareText} />
                   <a className="btn btn--quiet" href={boss.wiki} target="_blank" rel="noreferrer">Wiki page</a>
                   <button className="btn btn--quiet" onClick={() => navigateDay(-1)} disabled={selectedDateKey <= earliestKey}>
                     Previous day

@@ -4,6 +4,8 @@ import ITEMS_DATABASE from "./itemsData.json";
 import { supabase } from './supabase';
 import { DateNav, Pedestal, Room, SiteFooter, SiteHeader } from './Room';
 import HelpButton from './HelpButton';
+import ShareButton from './ShareButton';
+import { guessGrid, shareMessage } from './share';
 import { createDailyPicker } from './dailyOrder';
 import { GuideRoom } from './GameGuide';
 import GtiIntroModal from './GtiIntroModal';
@@ -112,7 +114,6 @@ function GuessTheItem() {
     const stored = JSON.parse(localStorage.getItem('tboiStreak') || '{}');
     return stored.lastPlayedDate === todayKey;
   });
-  const [copied, setCopied] = useState(false);
   const [countdown, setCountdown] = useState(getTimeUntilMidnightUTC());
   const [guessStats, setGuessStats] = useState({ wins: 0, total: 0 }); // ✅ moved inside component
 
@@ -506,49 +507,20 @@ useEffect(() => {
 
   const attemptsLeft = PIXEL_STEPS.length - 1 - stepIndex;
 
-  const handleShare = () => {
-  const totalAttempts = wrongGuesses.length + (hasGuessedCorrectly ? 1 : 0);
-  const maxAttempts = PIXEL_STEPS.length - 1;
-
-  const grid = wrongGuesses.map(() => '🟥').concat(hasGuessedCorrectly ? ['🟩'] : []).join(' ');
-
-  const streakLine = streak > 1
-    ? `🔥 ${streak} days in a row. touch grass.`
-    : streak === 1
-    ? `day 1. don't get excited.`
-    : `💀 streak: DEAD. embarrassing.`;
-
-  const hardTag = hardMode ? ` [BLACK & WHITE — certified nerd 🧠]` : ``;
-
-  const resultLine = hasGuessedCorrectly
-    ? totalAttempts === 1
-      ? `1/${maxAttempts-1} — recognized it fully pixelated. actual isaac nerd.${hardTag}`
-      : totalAttempts === 2
-      ? `2/${maxAttempts-1} — needed one hint. respectable i guess.${hardTag}`
-      : totalAttempts <= 4
-      ? `${totalAttempts}/${maxAttempts} — needed it half unblurred. casual detected.${hardTag}`
-      : `${totalAttempts}/${maxAttempts} — waited until it was basically a photo. embarrassing.${hardTag}`
-   : `X/${maxAttempts} — fully revealed and still clueless. do you even play this game?${hardTag}`;
-
-  const text = [
-    `🎮 Guess the TBOI Item — Daily Challenge`,
-    ``,
-    resultLine,
-    streakLine,
-    ``,
-    grid,
-    ``,
-    `think you can do better? doubt it.`,
-    `https://isaacarcade.com/`,
-  ].join('\n');
-
-  navigator.clipboard.writeText(text)
-    .then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    })
-    .catch(() => {});
-
+  const shareText = () => {
+    const max = PIXEL_STEPS.length - 1;
+    const total = wrongGuesses.length + 1;
+    const comment = !hasGuessedCorrectly ? 'Saw the whole picture. Still clueless.'
+      : total === 1 ? 'Knew it from a few blurry blocks. Actual Isaac nerd.'
+      : total === 2 ? 'Only needed one more look. Respectable.'
+      : total <= 4 ? 'Needed it half unblurred. Casual detected.'
+      : 'It was basically a photo by then. Embarrassing.';
+    return shareMessage({
+      icon: '🧩', game: 'Guess the Item', path: '/guess-the-item', dateKey: selectedDateKey,
+      result: `${hasGuessedCorrectly ? total : 'X'}/${max}${hardMode ? ' in Hard mode 🧠' : ''}`,
+      grid: guessGrid(wrongGuesses.length, hasGuessedCorrectly, max),
+      comment, streak: isToday ? streak : 0, won: hasGuessedCorrectly,
+    });
   };
 
   const finished = hasGuessedCorrectly || gameOver;
@@ -604,9 +576,7 @@ useEffect(() => {
                 )}
                 {isToday && <p>Next item in <strong>{countdown}</strong></p>}
                 <div className="btn-row">
-                  <button ref={endRef} className="btn" onClick={handleShare}>
-                    {copied ? 'Copied' : 'Copy result'}
-                  </button>
+                  <ShareButton ref={endRef} getText={shareText} />
                   <button className="btn btn--quiet" onClick={() => navigateDay(-1)} disabled={selectedDateKey <= earliestKey}>
                     Previous day
                   </button>
