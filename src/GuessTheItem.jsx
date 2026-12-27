@@ -469,6 +469,12 @@ useEffect(() => {
 
   
 
+  // Moves the highlight and scrolls the list so it stays in view.
+  const highlight = (index) => {
+    setHighlightedIndex(index);
+    suggestionsRef.current?.children[index]?.scrollIntoView({ block: 'nearest' });
+  };
+
   const handleKeyDown = (e) => {
     if (suggestions.length === 0) {
       if (e.key === 'Enter') handleCheckGuess();
@@ -476,10 +482,10 @@ useEffect(() => {
     }
     if (e.key === 'ArrowDown') {
       e.preventDefault();
-      setHighlightedIndex(prev => (prev + 1) % suggestions.length);
+      highlight((highlightedIndex + 1) % suggestions.length);
     } else if (e.key === 'ArrowUp') {
       e.preventDefault();
-      setHighlightedIndex(prev => (prev <= 0 ? suggestions.length - 1 : prev - 1));
+      highlight(highlightedIndex <= 0 ? suggestions.length - 1 : highlightedIndex - 1);
     } else if (e.key === 'Enter') {
       const typed = userGuess.trim().toLowerCase();
       setUserGuess("");
@@ -612,7 +618,8 @@ useEffect(() => {
                           key={item.id}
                           className={`option${i === highlightedIndex ? ' option--on' : ''}`}
                           onMouseDown={() => handleCheckGuess(item.name)}
-                          onMouseEnter={() => setHighlightedIndex(i)}
+                          // Only a real move counts, not the list scrolling under the mouse.
+                          onMouseMove={(e) => { if (e.movementX || e.movementY) setHighlightedIndex(i); }}
                         >
                           <img src={item.image} alt="" className="gti-option-img" />
                           {item.name}

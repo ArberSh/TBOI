@@ -120,6 +120,7 @@ export default function BossFinder() {
   const confettiRef = useRef(null);
   const rafRef = useRef(null);
   const endRef = useRef(null);
+  const optionsRef = useRef(null);
 
   useEffect(() => {
     const s = loadState(selectedDateKey);
@@ -228,9 +229,15 @@ export default function BossFinder() {
     setHlIndex(-1);
   };
 
+  // Moves the highlight and scrolls the list so it stays in view.
+  const highlight = (index) => {
+    setHlIndex(index);
+    optionsRef.current?.children[index]?.scrollIntoView({ block: 'nearest' });
+  };
+
   const handleKeyDown = (e) => {
-    if (e.key === 'ArrowDown') { e.preventDefault(); setHlIndex(i => Math.min(i + 1, suggestions.length - 1)); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); setHlIndex(i => Math.max(i - 1, -1)); }
+    if (e.key === 'ArrowDown') { e.preventDefault(); highlight(Math.min(hlIndex + 1, suggestions.length - 1)); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); highlight(Math.max(hlIndex - 1, -1)); }
     else if (e.key === 'Enter') {
       e.preventDefault();
       if (hlIndex >= 0 && suggestions[hlIndex]) {
@@ -334,7 +341,7 @@ export default function BossFinder() {
                   spellCheck={false}
                 />
                 {suggestions.length > 0 && (
-                  <ul className="options">
+                  <ul className="options" ref={optionsRef}>
                     {suggestions.map((b, i) => (
                       <li
                         key={b.id}
